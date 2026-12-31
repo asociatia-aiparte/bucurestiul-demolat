@@ -1,6 +1,6 @@
 // Setările paginii. Formularul „Ai locuit aici?” apare doar dacă completezi una din primele două.
 window.CONFIG={
-  email:'',        // adresa la care vin mesajele, de exemplu 'amintiri@exemplu.ro'; va fi vizibilă public
+  email:'contact@aiparte.ro', // adresa la care vin mesajele; este vizibilă public
   formular:'',     // adresa scriptului de pe serverul tău, de exemplu '/bucurestiul-demolat/amintiri'
   // Miniaturi ale fotografiilor protejate, puse de editorul site-ului pe răspunderea lui.
   // Copiază fișierul în folderul miniaturi/ și adaugă un rând, de exemplu:

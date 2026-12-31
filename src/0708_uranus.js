@@ -4,7 +4,7 @@
 const [UX,UZ,UD_,UNX,UNZ,UH]=UD.h,STA=[-1476,-60,-.42];
 // platoul continuă și dincolo de insulele pe care au fost citite curbele de nivel din 1911: fără groapa de cotă zero din Piața Puișor și fără faleza de la marginea de sud
 {const at=(x,j)=>UH[j*UNX+Math.round((x-UX)/UD_)],J=z=>Math.round((z-UZ)/UD_);for(let j=0;j<UNZ;j++)for(let i=0;i<UNX;i++){const x=UX+i*UD_,z=UZ+j*UD_;if(z>750)UH[j*UNX+i]=UH[J(750)*UNX+i];if(x<-1560&&z>=90)UH[j*UNX+i]=14.8;else if(x<-1620&&z<90)UH[j*UNX+i]=at(-1620,j)}}
-function Hh(x,z){const a=(x-UX)/UD_,b=(z-UZ)/UD_,i=Math.floor(a),j=Math.floor(b);if(i<0||j<0||i>=UNX-1||j>=UNZ-1)return 0;const s=t=>t*t*(3-2*t)*.5+t*.5,u=s(a-i),v=s(b-j),g=(p,q)=>UH[q*UNX+p];let h=(g(i,j)*(1-u)+g(i+1,j)*u)*(1-v)+(g(i,j+1)*(1-u)+g(i+1,j+1)*u)*v;
+function Hh(x,z){if(x<-1430&&z>1040)return 0;const a=(x-UX)/UD_,b=(z-UZ)/UD_,i=Math.floor(a),j=Math.floor(b);if(i<0||j<0||i>=UNX-1||j>=UNZ-1)return 0;const s=t=>t*t*(3-2*t)*.5+t*.5,u=s(a-i),v=s(b-j),g=(p,q)=>UH[q*UNX+p];let h=(g(i,j)*(1-u)+g(i+1,j)*u)*(1-v)+(g(i,j+1)*(1-u)+g(i+1,j+1)*u)*v;
   {const dx=x-STA[0],dz=z-STA[1],c=Math.cos(STA[2]),n=Math.sin(STA[2]),p=(dx*c+dz*n)/104,q=(-dx*n+dz*c)/76,r=Math.hypot(p,q);if(r<1.35){const t=Math.max(0,Math.min(1,(1.35-r)/.32));h=h*(1-t)+6.5*t}}
   // taluzul Arhivelor Statului: platformă în jurul aripilor, apoi pantă abruptă până la trotuar, ca în fotografia interbelică
   if(x>-900&&x<-700&&z>-562&&z<-436&&h<6.2){const e=dPol(x,z,MVB,1);if(e>0){const d=dPol(x,z,MVA,0);if(d<=0)return 6.2;const D=Math.min(d+e,25),t=Math.max(0,Math.min(1,(d-1.6)/Math.max(.5,D-1.6)));h+=(6.2-h)*(1-t*t*(3-2*t)*.35-t*.65)}}return h}
