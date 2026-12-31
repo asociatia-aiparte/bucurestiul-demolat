@@ -44,7 +44,7 @@ const LOC=[
 ['puisor','uranus','Piața Puișor','','d',-1812,352,-1,30,28,'puisor','Răscrucea dintre Calea 13 Septembrie și strada Puișor, cu tramvai, alimentară cu autoservire și poștă. Strada Puișor cobora de aici spre Izvor. Azi e Piața Arsenalului, în fața hotelului Marriott.','anii 1980'],
 ['posta-p','uranus','Poșta Puișor','','e',-1771,329,-1,6,16,'posta-p','Singura clădire rămasă din vechea Piață Puișor.',''],
 ['antim-m','antim','Mănăstirea Antim','1713-1715','e',-556,159,-1,12,30,'antim','Intri pe sub turnul-clopotniță de cărămidă și ai biserica în față, cu chilii pe laturi. Biserica a rămas pe loc, dar bulevardul a tăiat o parte din ansamblu, iar blocurile o ascund de tot.','',['antim-curte']],
-['sinod','antim','Palatul Sfântului Sinod','începutul secolului XX','m',-589,207,-1,30,20,'sinod','Palat neoromânesc, cu portal adânc, ferestre în acoladă și acoperișuri de olane puse în trepte. Stătea chiar lângă intrarea la Antim și a fost mutat din calea bulevardului.','mutat în anii 1980'],
+['sinod','antim','Palatul Sfântului Sinod','începutul secolului XX','m',-575,216,-1,30,20,'sinod','Palat neoromânesc, cu portal adânc, ferestre în acoladă și acoperișuri de olane puse în trepte. Stătea chiar lângă intrarea la Antim și a fost mutat din calea bulevardului.','mutat în anii 1980'],
 ['catedrala','antim','Catedrala Patriarhală','1656-1658','e',-224,352,36,5,20,'catedrala','Era biserica Mitropoliei, ridicată de Constantin Șerban. Între 1960 și 1962 a fost readusă la forma veche, cu pridvorul deschis. Înainte de blocuri, dealul se vedea din toată piața.','',['catedrala-est','mitropolia']],
 ['camera','antim','Palatul Camerei Deputaților','1907','e',-232,398,-1,5,34,'camera','Proiectat de Dimitrie Maimarolu. Aici s-a ținut Parlamentul, apoi Marea Adunare Națională. Azi este Palatul Patriarhiei.',''],
 ['resedinta','antim','Reședința patriarhală','1932-1936','e',-290,372,-1,6,34,'resedinta','Palat neoromânesc cu turn, pe marginea de apus a dealului. Se ascunde în spatele catedralei și privește spre Calea Rahovei.',''],
@@ -68,8 +68,8 @@ const LOC=[
 ['flacara','dudesti','Cinematograful Flacăra, nr. 22','','d',1194,198,-1,12,14,'flacara','Cinematograf de cartier, retras într-o curte. S-a numit pe rând Rex, Rio și Flacăra; unele surse îl leagă și de vechiul Edison.','1985-1987'],
 ['policlinica','dudesti','Policlinica Bradului, nr. 24','','d',1212,230,-1,12,17,'policlinica','Aici a avut sediul Comunitatea Evreilor, cu redacția „Curierului israelit”. După război clădirea a devenit policlinică.','1985-1987'],
 ['gang','dudesti','Casa cu gang, nr. 15','','d',1258,188,-1,12,13,'gang','Două case legate printr-o loggie peste gang, cu balcoane de fier. La parter erau farmacia Rex și magazinul Pincu Penchas, devastate în ianuarie 1941.','1985-1987'],
-['electrice','dudesti','Magazinul „Electrice”, nr. 28','','d',1303,240,-1,12,16,'electrice','Clădirea cu cupolă de pe colțul cu strada Asău, fosta Crucea de Piatră. A fost farmacie, apoi magazin de mobilă și, în anii 1970, de radio-TV și electrocasnice.','1985-1987'],
-['alimentara','dudesti','Alimentara, nr. 46','','d',1415,289,-1,15,14,'alimentara','Bloc mic interbelic, cu magazinul alimentar al străzii la parter.','1985-1987'],
+['electrice','dudesti','Magazinul „Electrice”, nr. 28','','d',1301,238,-1,12,16,'electrice','Clădirea cu cupolă de pe colțul cu strada Asău, fosta Crucea de Piatră. A fost farmacie, apoi magazin de mobilă și, în anii 1970, de radio-TV și electrocasnice.','1985-1987'],
+['alimentara','dudesti','Alimentara, nr. 46','','d',1452,290,-1,15,12,'alimentara','Casă îngustă cu etaj și două bovindouri, cu magazinul alimentar al străzii la parter.','1985-1987'],
 ['atelier','dudesti','Atelierul foto, nr. 79','','d',1609,319,-1,15,10,'atelier','Întâi farmacia Handman, mai târziu atelier fotografic. Stătea chiar lângă biserica Sfânta Treime.','1987'],
 ['treime','dudesti','Biserica Sfânta Treime-Dudești','1804','d',1652,314,-1,10,18,'treime','Biserica de la nr. 81-83, cu două turle octogonale. În față avea o cruce veche de piatră, de la care și-a luat numele mahalaua. O biserică nouă îi poartă azi hramul, în apropiere. Nu avem nicio fotografie a ei, așa că forma din model este presupusă.','9 octombrie 1987'],
 ['alee','dudesti','Aleea de la nr. 74-76','','d',1633,366,-1,15,16,'alee','Două case simetrice cu etaj, față în față peste o alee îngustă care intra adânc în curte.','1987'],
@@ -139,9 +139,9 @@ const TURURI=[
 ['olteni','s','Biserica Olteni, neogotică, cu turnulețe la colțuri. A fost demolată în iunie 1987.'],
 ['sfvineri','s','Încheiem la Sfânta Vineri. A fost dărâmată în câteva zile, tot în iunie 1987.']]},
 {id:'dudesti',n:'Pe Calea Dudești',img:'dudesti',t:'Prăvălii, cinematografe și capătul de la Vitan.',p:[
-['edison','s','Prima casă de pe Calea Dudești, cu farmacia Edison.'],
+['edison','s','Prima casă de pe Calea Dudești, unde fusese o tipografie.'],
 ['flacara','s','Cinematograful Flacăra, retras într-o curte. Înainte se numise Rex și Rio.'],
 ['electrice','s','Casa cu cupolă de pe colțul cu strada Asău. În anii 1970 vindea televizoare și electrocasnice.'],
-['treime','s','Biserica Sfânta Treime, cu două turle octogonale și o cruce veche de piatră în față.'],
+['treime','s','Biserica Sfânta Treime, cu două turle inegale și o cruce veche de piatră în față.'],
 ['farmacia44','s','La capătul străzii, piațeta cu farmacia art deco. De aici începeau Theodor Speranția și Calea Vitan.']]}];
 TURURI.splice(1,0,TUR19);
