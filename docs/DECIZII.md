@@ -36,3 +36,7 @@ Orașul este cel din jurul anului 1984. Excepții: Templul Spaniol apare ca îna
 | 31.12.2026 | Palatul Sfântului Sinod stătea peste strada Justiției | captură trimisă de utilizatori | mutat pe insulă, lângă Antim; poziția de dinaintea translării rămâne aproximativă |
 | 31.12.2026 | „Electrice”, Dudești 28 | fotografia lui Cristian Popescu, în articolul despre Dudești | refăcută: colț tăiat, cupolă în opt laturi, așezare pe unghiul real cu strada Asău |
 | 31.12.2026 | Calea Moșilor și Calea Griviței | surse în `site/surse.js` | zone noi, `mos` și `gri`, cu grilă proprie de mers |
+| 31.12.2026 | Calea Moșilor, comparată imagine cu imagine cu articolul din 2010 al sitului Bucureștii Vechi și Noi | fotografii Dan Vartanian (1976), Hans Oerlemans (1973), Cristian Popescu (1981), Gh. Leahu | fire de tramvai, șirul ruinat de la stația 21 cu blocul din spate, grădina de lângă Venerei, Biserica Olari cu țiglă și turle în opt laturi, merceria mutată pe partea corectă; blocul-lamă de la Obor e așezat aproximativ, din perspectivă |
+| 31.12.2026 | Vitrinele caselor cu prăvălie aveau partea de jos acoperită de soclu, în toate zonele | comparația cu fotografiile | soclu scund și ușă până la trotuar |
+| 31.12.2026 | Tramvaiul V54 și Dacia 1300 | fotografii Wikimedia Commons | refăcute; numerele de parc, interiorul și poziția exactă a ușilor sunt presupuse |
+| 31.12.2026 | Cinema Marconi | Wikipedia, ARCEN | refăcut cu turn de colț și litere; restaurare începută în 2026 |

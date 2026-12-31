@@ -11,3 +11,7 @@
 | three.js | MIT |
 
 Imaginile CC BY-SA cer ca modificările lor să fie distribuite sub aceeași licență.
+
+## Texturi fotografice
+
+`site/tex/` conține texturi derivate din Poly Haven (https://polyhaven.com, licență CC0, domeniu public): cobblestone_square, clay_roof_tiles_03, grey_roof_01, blue_plaster_weathered, rusty_metal_sheet. Au fost redimensionate, uniformizate ca lumină și aduse la culorile modelului.
