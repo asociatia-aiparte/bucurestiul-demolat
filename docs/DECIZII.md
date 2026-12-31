@@ -43,3 +43,4 @@ Orașul este cel din jurul anului 1984. Excepții: Templul Spaniol apare ca îna
 | 31.12.2026 | Piațetă goală în fața Bisericii Olteni | semnalat de utilizatori; fusese pusă ca să rămână liber unghiul fotografiei interbelice | înlocuită cu o străduță, ca pe planul din 1911, și front de case tipice |
 | 31.12.2026 | Pavaj gol și dungă neagră lângă Sf. Vineri, la întâlnirea a două zone | semnalat de utilizatori | insulă cu case tipice între bulevardul 1848 și Sf. Vineri; iarba din curtea bisericii scoasă din stradă |
 | 31.12.2026 | Zonele se construiesc pe un fir separat (Web Worker) | pagina îngheța cât se construia o zonă | dacă browserul nu îngăduie, se construiește ca înainte |
+| 31.12.2026 | Biserica Enei, zonă nouă | fotografii Willy Pragher (6 mai 1944, CC BY 4.0) și Radu Ștefănescu (aprilie 1977, domeniu public); contururi OpenStreetMap | dimensiuni măsurate pe fotografie, eroare estimată 10-15%; fațada de vest, locul exact și Blocul Dunărea sunt aproximative |

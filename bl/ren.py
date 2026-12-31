@@ -21,7 +21,7 @@ def material(m,semn=None):
     if semn:
         t=n.new('ShaderNodeTexImage');t.image=img(semn);L.new(t.outputs[0],p.inputs['Base Color']);L.new(t.outputs[1],p.inputs['Alpha']);p.inputs['Roughness'].default_value=.9;return M
     col=lin(LK['CULORI'].get(m,0x888888));p.inputs['Roughness'].default_value=min(1,LK['RUG'].get(m,.88));p.inputs['Metallic'].default_value=min(1,LK['MET'].get(m,0)*1.0)
-    col=[a*b for a,b in zip(col,{'olane':(.74,.6,.52),'scoarta':(.55,.5,.48),'bronz':(.42,.38,.34),'bronzP':(.45,.42,.4)}.get(m,(1,1,1)))]
+    col=[a*b for a,b in zip(col,{'olane':(.74,.6,.52),'scoarta':(.55,.5,.48),'bronz':(.42,.38,.34),'bronzP':(.45,.42,.4),'tramR':(.62,.3,.3),'dac1':(.62,.35,.32),'dac3':(.7,.8,1)}.get(m,(1,1,1)))]
     geo=n.new('ShaderNodeNewGeometry')
     def noise(scale,det=6,vec=None,rough=.6):
         q=n.new('ShaderNodeTexNoise');q.inputs['Scale'].default_value=scale;q.inputs['Detail'].default_value=det;q.inputs['Roughness'].default_value=rough;L.new(vec or geo.outputs['Position'],q.inputs['Vector']);return q.outputs[0]
@@ -51,6 +51,13 @@ def material(m,semn=None):
         return q.outputs[0]
     def scal(s):
         q=n.new('ShaderNodeVectorMath');q.operation='MULTIPLY';L.new(geo.outputs['Position'],q.inputs[0]);q.inputs[1].default_value=s;return q.outputs[0]
+    def foto(f,vec,lin_=0,cutie=0):
+        q=n.new('ShaderNodeTexImage')
+        if f not in IMG:IMG[f]=bpy.data.images.load(os.path.abspath('bl/tex/foto/'+f))
+        q.image=IMG[f]
+        if lin_:q.image.colorspace_settings.name='Non-Color'
+        if cutie:q.projection='BOX';q.projection_blend=.2
+        L.new(vec,q.inputs['Vector']);return q.outputs[0]
     MD=C.get('mod') or ''
     def emis(c,k):
         p.inputs['Emission Color'].default_value=(*c,1);p.inputs['Emission Strength'].default_value=k
@@ -71,7 +78,8 @@ def material(m,semn=None):
         r=n.new('ShaderNodeRampColor') if False else None;isl=geo.outputs['Random Per Island'];c1=mixc(isl,(.045,.095,.018),(.13,.19,.035));c2=mul(c1,grey(mp(noise(.7,2),.3,.7,.7,1.25)));t=n.new('ShaderNodeBsdfTranslucent');L.new(mul(c2,(1.5,1.7,.7)),t.inputs[0]);L.new(c2,p.inputs['Base Color']);p.inputs['Roughness'].default_value=.42;mx=n.new('ShaderNodeMixShader');mx.inputs[0].default_value=.42;L.new(p.outputs[0],mx.inputs[1]);L.new(t.outputs[0],mx.inputs[2]);L.new(mx.outputs[0],o.inputs[0]);return M
     nr=None;c=col
     if m in('piatraP',):
-        v=n.new('ShaderNodeTexVoronoi');v.feature='DISTANCE_TO_EDGE';v.inputs['Scale'].default_value=7.6;v.inputs['Randomness'].default_value=.55;v2=n.new('ShaderNodeTexVoronoi');v2.inputs['Scale'].default_value=7.6;v2.inputs['Randomness'].default_value=.55;w=scal((1,1,0));L.new(w,v.inputs['Vector']);L.new(w,v2.inputs['Vector']);h=mp(v.outputs[0],0,.2,0,1);sep=n.new('ShaderNodeSeparateColor');L.new(v2.outputs['Color'],sep.inputs[0]);st=mixc(sep.outputs[0],(.105,.098,.092),(.25,.225,.195));st=mul(st,grey(mp(noise(.35,4),.3,.7,.72,1.2)));c=mixc(mp(v.outputs[0],.015,.075,0,1),(.045,.038,.03),st);nr=bump(noise(45,4),.006,.4,bump(h,.03,.9));p.inputs['Roughness'].default_value=.6
+        # piatră cubică din fotografie (Poly Haven, CC0), cu relief; variația mare ascunde repetarea
+        k=1/2.4;w=scal((k,k,0));t=foto('pavaj_c.jpg',w);hh=foto('pavaj_h.jpg',w,1);rr=foto('pavaj_r.jpg',w,1);c=mul(t,(.60,.615,.64));c=mul(c,grey(mp(noise(.33,5),.3,.7,.7,1.22)));c=mul(c,grey(mp(noise(2.1,4),.3,.7,.88,1.1)));L.new(mp(rr,0,1,.35,.95),p.inputs['Roughness']);nr=bump(noise(60,4),.002,.4,bump(hh,.045,1.0))
     elif m in('trotuar','dalaG'):
         b=n.new('ShaderNodeTexBrick');b.offset=.5;b.inputs['Scale'].default_value=1;b.inputs['Brick Width'].default_value=.6;b.inputs['Row Height'].default_value=.6;b.inputs['Mortar Size'].default_value=.008;b.inputs['Color1'].default_value=(.36,.34,.31,1);b.inputs['Color2'].default_value=(.27,.255,.235,1);b.inputs['Mortar'].default_value=(.07,.062,.05,1);L.new(scal((1,1,0)),b.inputs['Vector']);c=mul(b.outputs[0],grey(mp(noise(.6,8),.3,.72,.62,1.18)));nr=bump(noise(38,5),.005,.5,bump(b.outputs[1],-.01,.8))
     elif m in('asfalt','asfaltB'):
@@ -91,7 +99,14 @@ def material(m,semn=None):
         if m in PL or T in('olane','tabla','solzi','sindrila','caramida','carG'):
             c=mul(c,grey(mp(noise(.45,8),.28,.74,.78,1.1)));c=mul(c,grey(mp(noise(1,6,scal((2.6,2.6,.22))),.42,.75,1.03,.8)))
             ao=n.new('ShaderNodeAmbientOcclusion');ao.samples=4;ao.inputs['Distance'].default_value=.55;c=mul(c,mixc(mp(ao.outputs[1],.35,.95,0,1),(.55,.49,.41),(1,1,1)))
-            nr=bump(noise(55,6,rough=.7),.006,.45,bump(noise(3.2,3),.012,.35,nr))
+            if m=='olane' and HQ:
+                q=n.new('ShaderNodeUVMap');q.uv_map='UV';z=n.new('ShaderNodeVectorMath');z.operation='MULTIPLY';L.new(q.outputs[0],z.inputs[0]);z.inputs[1].default_value=(1/2.4,1/2.7,1);c=mul(foto('olane_c.jpg',z.outputs[0]),(.86,.74,.68));c=mul(c,grey(mp(noise(.4,6),.3,.7,.75,1.2)));nr=bump(foto('olane_h.jpg',z.outputs[0],1),.06,1.0)
+            elif T in('piatra','buciard') or m in PL:
+                w=scal((1/3.1,)*3);t=foto('tenc_c.jpg',w,1,1);c=mul(c,grey(mp(t,.3,.72,.72,1.2)));nr=bump(foto('tenc_h.jpg',w,1,1),.012,.7,nr)
+                if m in('casa1','casa2','casa3','casa4','casa5','casa6'):
+                    # tencuială căzută pe alocuri: se vede cărămida
+                    u=n.new('ShaderNodeUVMap');u.uv_map='UV';z=n.new('ShaderNodeVectorMath');z.operation='MULTIPLY';L.new(u.outputs[0],z.inputs[0]);z.inputs[1].default_value=(1/1.04,1/1.22,1);b=n.new('ShaderNodeTexImage');b.image=img('caramida');L.new(z.outputs[0],b.inputs[0]);f=mp(noise(.42,9,rough=.66),.655,.672,0,1);c=mixc(f,c,mul(b.outputs[0],(.62,.55,.5)));nr=bump(f,-.02,.9,nr)
+            nr=bump(noise(55,6,rough=.7),.004,.35,bump(noise(3.2,3),.012,.35,nr))
         elif m not in('perdea','camera','negru'):nr=bump(noise(30,3),.003,.25,nr)
     if isinstance(c,(list,tuple)):p.inputs['Base Color'].default_value=(*c[:3],1)
     else:L.new(c,p.inputs['Base Color'])
@@ -202,7 +217,7 @@ if HQ: # placa video (Mac: Metal) și calcul mai fin
             for d in pr.devices:d.use=d.type==tip
             cy.device='GPU';gpu=D[0].name;break
     print('placa video:',gpu or 'nu am găsit, folosesc procesorul',flush=True)
-    cy.adaptive_threshold=.012;cy.max_bounces=8;cy.diffuse_bounces=4;cy.glossy_bounces=4;cy.transparent_max_bounces=12;cy.sample_clamp_indirect=8;cy.denoising_prefilter='ACCURATE'
+    cy.adaptive_threshold=.02;cy.max_bounces=8;cy.diffuse_bounces=4;cy.glossy_bounces=4;cy.transparent_max_bounces=12;cy.sample_clamp_indirect=8;cy.denoising_prefilter='ACCURATE'
 sc.render.resolution_x=W;sc.render.resolution_y=H;sc.render.image_settings.file_format='JPEG';sc.render.image_settings.quality=92;sc.view_settings.view_transform='AgX'
 for l in('AgX - Medium High Contrast','AgX - Punchy'):
     try:sc.view_settings.look=l;break
