@@ -1,0 +1,13 @@
+# Drepturi și licențe
+
+| Ce | Regim |
+|---|---|
+| Codul, modelul 3D și imaginile calculate din el | Asociația AI Parte; licența publică nu a fost aleasă încă |
+| Fotografiile din `site/doc/` | libere: domeniu public sau Creative Commons. Autorul, licența și adresa fiecăreia sunt în [fotografii.csv](fotografii.csv) și trebuie afișate lângă imagine |
+| Planul din 1911 (`site/plan1911.png`) | domeniu public, Serviciul Geografic al Armatei, prin Wikimedia Commons |
+| Contururile din OpenStreetMap (`0709_azi.js`, `070865_suddate.js`, parțial `070855_duddate.js` și `0706_nordest.js`) | © contribuitorii OpenStreetMap, ODbL: atribuire obligatorie |
+| EU-DEM (`date/eudem.txt`) | Copernicus, Uniunea Europeană |
+| Fotografiile marcate „protejată, doar legată” | drepturi de autor; nu se urcă în repository |
+| three.js | MIT |
+
+Imaginile CC BY-SA cer ca modificările lor să fie distribuite sub aceeași licență.

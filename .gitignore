@@ -1,0 +1,22 @@
+node_modules/
+pub/
+pachet/
+*.zip
+site/model.js
+hm/tm*
+hm/occ*
+hm/v.jpg
+hm/strazi_*.json
+bl/ies/
+bl/out/
+bl/jurnal.txt
+bl/gata.txt
+bl/tex/s*.png
+!bl/tex/sindrila.png
+!bl/tex/solzi.png
+__pycache__/
+.DS_Store
+# fotografiile protejate nu intră în repository
+site/miniaturi/
+.env
+node_modules

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><title>Casa Alimănișteanu în 3D</title>
+<meta name="claude:search" content="Reconstituire 3D interactivă a Casei Alimănișteanu, clădire dispărută de la colțul străzilor Colței și Doamnei din București. Modelul se rotește, trece din 1907 în 1936 și din zi în seară și arată ce este documentat și ce este presupus. Sub model sunt randări, dimensiuni estimate și surse.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f5f0,#131a18);--ink:light-dark(#1c2624,#eae6db);--mut:light-dark(#55615d,#a9b3ae);--cu:light-dark(#2f5a4c,#8fbfae);--br:light-dark(#a63f28,#e88a6c);--ln:light-dark(#d5d0c4,#33403c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Old Standard TT",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(30px,4vw,44px)}
+.w{max-width:1240px;margin:auto;padding:0 20px}a{color:var(--cu)}p{margin:0 0 1em;max-width:62ch}
+button{font:600 15px/1.2 "Hanken Grotesk",system-ui,sans-serif;min-height:44px;cursor:pointer}:focus-visible{outline:3px solid var(--br);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Old+Standard+TT&display=swap"></head><body>
+<style>
+#st{position:relative;height:min(86svh,900px);min-height:480px;background:#a9c0d2 url(randari/colt-1907.jpg) 50% 45%/cover}
+#st canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .8s;cursor:grab}#st.on canvas{opacity:1}#st canvas:active{cursor:grabbing}
+#ti{position:absolute;left:0;top:0;background:#1f3d34;color:#f5f0e2;padding:20px 26px 18px;max-width:min(430px,calc(100% - 76px));pointer-events:none}
+#ti h1{font-size:clamp(29px,3.4vw,42px)}#ti p{margin:8px 0 0;font-size:16px;line-height:1.45}
+#wait{position:absolute;right:16px;top:16px;background:#1f3d34;color:#f5f0e2;padding:10px 14px;font-size:15px}#st.on #wait{display:none}
+#zm{position:absolute;right:16px;top:16px;display:grid;gap:6px}#zm button{width:44px;font-size:22px;border:0;background:#f7f5f0;color:#1c2624}
+#ct{background:#1f3d34;color:#f5f0e2}#ct .w{display:flex;flex-wrap:wrap;gap:14px 34px;padding-block:16px;align-items:end}
+#ct fieldset{border:0;margin:0;padding:0}#ct legend{padding:0 0 6px;font-size:14px;color:#c3d3ca}.r{display:flex;flex-wrap:wrap;gap:4px}
+#ct button{border:0;background:#32594d;color:#f5f0e2;padding:0 15px}#ct button:hover{background:#3f6d5f}#ct button[aria-pressed=true]{background:#f5f0e2;color:#1f3d34}
+#key{flex-basis:100%;display:none;gap:6px 22px;flex-wrap:wrap;font-size:15px}#key.v{display:flex}#key i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-1px}
+@media(max-width:700px){#st{height:62svh;min-height:380px}#ti{padding:14px 18px}#ti p{font-size:15px}}
+</style>
+<section id="st" aria-label="Model 3D interactiv"><div id="ti"><h1>Casa Alimănișteanu</h1><p>Strada Colței colț cu Strada Doamnei, București. Demolată în jurul anului 1937, reconstruită aici după fotografii și planul din 1911.</p></div>
+<div id="wait" role="status">Se construiește modelul…</div><div id="zm"><button id="zp" aria-label="Apropie">+</button><button id="zo" aria-label="Depărtează">−</button></div></section>
+<section id="ct"><div class="w">
+<fieldset><legend>Punct de vedere</legend><div class="r" id="vw"></div></fieldset>
+<fieldset><legend>Anul</legend><div class="r" id="an"><button data-v="1907" aria-pressed="true">1907</button><button data-v="1936" aria-pressed="false">1936</button></div></fieldset>
+<fieldset><legend>Lumina</legend><div class="r" id="lu"><button data-v="zi" aria-pressed="true">Zi</button><button data-v="seara" aria-pressed="false">Seară</button></div></fieldset>
+<fieldset><legend>Sursa formei</legend><div class="r"><button id="ce" aria-pressed="false">Arată ce e documentat</button></div></fieldset>
+<div id="key"><span><i style="background:#3f8f74"></i>vizibil în fotografii</span><span><i style="background:#e3b7a0"></i>dedus prin simetrie</span><span><i style="background:#b0472f"></i>presupus</span><span><i style="background:#c9c9c4"></i>context schematic</span></div>
+</div></section>
+
+<style>#in{padding:64px 0 56px}#in .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px 64px;align-items:start}#in p{margin-top:18px}
+dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px}dt{font-size:15px;color:var(--mut);line-height:1.4}dd{margin:0;font:400 clamp(38px,5vw,60px)/1 "Old Standard TT",Georgia,serif;color:var(--cu)}dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:6px}
+@media(max-width:820px){#in .w{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="in"><div class="w"><div><h2>Un colț de Paris pe Strada Colței</h2><p>Casa avea parter cu prăvălii, un etaj nobil și o rotondă încheiată cu balustradă, lucarne ovale și cupolă cu lanternou. La parter funcționau Ceasornicăria Colței și Societatea Creditul Rural.</p><p>Istoricul Emanuel Bădescu o descrie ca pe o clădire eclectică, în gustul parizian al epocii, ridicată pe locul Hanului Colței. Arhitectul nu apare în niciuna dintre sursele găsite.</p></div>
+<dl><div><dt>fațada pe Strada Doamnei</dt><dd>~55 m</dd></div><div><dt>fațada pe Strada Colței</dt><dd>~37 m</dd></div><div><dt>de la trotuar la cornișă</dt><dd>~12 m</dd></div><div><dt>până în vârful cupolei</dt><dd>~22 m</dd></div></dl></div></section>
+
+<style>#ga{background:#1f3d34;color:#f5f0e2;padding:60px 0 64px}#ga figure{margin:0}#ga img{width:100%;height:100%;object-fit:cover;display:block}#ga figcaption{padding-top:8px;font-size:15px;line-height:1.4;color:#d5dfd8}
+.g{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 18px;margin-top:28px}.g figure{display:flex;flex-direction:column}.g .im{flex:1;overflow:hidden}
+.a{grid-column:span 6}.a .im{aspect-ratio:16/9}.b{grid-column:span 3}.b .im{aspect-ratio:7/5}.c{grid-column:span 2}.c .im{aspect-ratio:4/3}
+@media(max-width:700px){.b,.c{grid-column:span 6}}</style>
+<section id="ga"><div class="w"><h2>Randări cu lumină simulată fizic</h2><div class="g">
+<figure class="a"><div class="im"><img loading="lazy" onerror="this.closest('figure').remove()" src="randari/seara-1907.jpg" alt="Colțul casei seara, cu vitrinele luminate"></div><figcaption>Seara, în 1907. Iluminarea este o interpretare.</figcaption></figure>
+<figure class="b"><div class="im"><img loading="lazy" onerror="this.closest('figure').remove()" src="randari/colt-1907.jpg" alt="Colțul casei ziua, în 1907"></div><figcaption>Din locul în care a stat fotograful cărții poștale din 1907.</figcaption></figure>
+<figure class="b"><div class="im"><img loading="lazy" onerror="this.closest('figure').remove()" src="randari/colt-1936.jpg" alt="Casa în 1936, cu firmele de fierărie"></div><figcaption>Din locul fotografiei din 1936, cu firmele de atunci.</figcaption></figure>
+<figure class="b"><div class="im"><img loading="lazy" onerror="this.closest('figure').remove()" src="randari/arcade.jpg" alt="Figuri alegorice pe arcadele rotondei"></div><figcaption>Figurile alegorice culcate pe arcadele rotondei.</figcaption></figure>
+<figure class="b"><div class="im"><img loading="lazy" onerror="this.closest('figure').remove()" src="randari/ferestre.jpg" alt="Ferestrele cu frontoane de pe Strada Doamnei"></div><figcaption>Frontoane cu palmete și ghirlande, capiteluri compozite, lucarne.</figcaption></figure>
+<figure class="c"><div class="im"><img loading="lazy" onerror="this.closest('figure').remove()" src="randari/cupola.jpg" alt="Cupola, balustrada și cariatidele"></div><figcaption>Cupola, cu lucarne ovale și cariatide între ferestre.</figcaption></figure>
+<figure class="c"><div class="im"><img loading="lazy" onerror="this.closest('figure').remove()" src="randari/ceasornicaria.jpg" alt="Vitrina Ceasornicăriei Colței"></div><figcaption>Ceasornicăria Colței, la numărul 31.</figcaption></figure>
+<figure class="c"><div class="im"><img loading="lazy" onerror="this.closest('figure').remove()" src="randari/vedere-de-sus.jpg" alt="Vedere de sus asupra casei și a curții"></div><figcaption>De sus se vede curtea, cu conturul din planul din 1911.</figcaption></figure>
+<figure class="a"><div class="im"><img loading="lazy" onerror="this.closest('figure').remove()" src="randari/strada-doamnei.jpg" alt="Fațada de pe Strada Doamnei"></div><figcaption>Fațada de pe Strada Doamnei, cu rezalitul central și gangul spre curte.</figcaption></figure>
+</div></div></section>
+
+<style>#ho{padding:64px 0}.t{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px}.t>div{padding:24px 26px 14px;color:#fff}.t h3{margin:0 0 8px;font-size:20px;line-height:1.25}.t p{font-size:16px;line-height:1.5}
+#so{border-top:1px solid var(--ln);padding:44px 0 70px}#so .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 64px}#so ul{margin:0;padding:0;list-style:none}#so li{padding:12px 0;border-bottom:1px solid var(--ln);line-height:1.45}
+@media(max-width:820px){.t,#so .w{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="ho"><div class="w"><h2>Cât de fidel este modelul</h2><div class="t">
+<div style="background:#2f6f5a"><h3>Vizibil în fotografii</h3><p>Rotonda, cele două fațade până la capătul zonei fotografiate, ritmul ferestrelor, balcoanele, aticele, lucarnele, firmele principale. Poziția aparatului a fost calculată pentru ambele fotografii, iar proporțiile au fost corectate până când reperele principale s-au suprapus la câțiva pixeli distanță.</p></div>
+<div style="background:#8a5f4a"><h3>Dedus prin simetrie</h3><p>Capătul dinspre vest al fațadei de pe Strada Doamnei, abia vizibil în 1936, și detaliile acoperișului. Am presupus că repetă partea dinspre colț.</p></div>
+<div style="background:#a63f28"><h3>Presupus</h3><p>Fațadele spre curte, gangul, fântâna, spatele rotondei și interioarele vitrinelor. Culorile sunt o interpretare, fiindcă fotografiile originale sunt alb-negru. La sculpturi, poziția și silueta vin din fotografii, dar chipurile și faldurile sunt interpretate: în cadrul din 1936, un pixel acoperă circa 4 cm. Dimensiunile vin din proporții și pot greși cu circa 10%.</p></div>
+</div></div></section>
+<section id="so"><div class="w"><div><h2>Surse</h2><p style="margin-top:16px">Data construcției este incertă: casa apare deja pe planul din 1895-1899. A fost înlocuită de un bloc în care a funcționat cinematograful Luceafărul; arhitectul State Baloșin are în lista lucrărilor un Palat Alimănișteanu la același colț.</p></div><ul>
+<li><a href="https://ouatib.blogspot.com/2026/10/casa-alimanisteanu.html">Once Upon A Time in Bucharest</a>: fotografii din 1907 și 1936, planurile din 1899 și 1911, istoricul adreselor</li>
+<li><a href="https://www.zf.ro/ziarul-de-duminica/fotoistoria-bucurestilor-misterele-casei-alimanisteanu-4972497">Emanuel Bădescu, Ziarul de Duminică</a>: stil, amplasament, demolare</li>
+<li><a href="https://ceasuripentruromania.ro/articles/110-ceasornicaria-coltei.html">Ceasuri pentru România</a>: cartea poștală din 1907 și Ceasornicăria Colței</li>
+<li><a href="https://arhitectura-1906.ro/2013/08/state-balosin/">Arhitectura 1906</a>: State Baloșin și Palatul Alimănișteanu</li></ul></div></section>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script src="look.js"></script><script src="model.js"></script>
+<script type="module">
+import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+const $=i=>document.getElementById(i),st=$('st');
+try{
+await new Promise(r=>setTimeout(r,60));
+const small=matchMedia('(max-width:700px)').matches,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});R.setPixelRatio(Math.min(devicePixelRatio,small?1.5:2));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.NeutralToneMapping;R.info.autoReset=true;
+st.prepend(R.domElement);R.domElement.setAttribute('aria-label','Modelul 3D al casei. Trage pentru a roti.');
+const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.3,700),b=buildCasa(THREE,small?2.7:1.9),T=texturi();
+const tx=(c,s)=>{const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.colorSpace='srgb';t.repeat.set(s,s);t.anisotropy=8;return t},tP=tx(T.piatra,.25),tV=tx(T.pavaj,.22);
+// ferestre aprinse aleator
+const lc=document.createElement('canvas');lc.width=lc.height=32;{const g=lc.getContext('2d');let s=5;for(let i=0;i<1024;i++){s=s*16807%2147483647;const v=s/2147483647,k=v<.38?18:120+v*135;g.fillStyle=`rgb(${k},${k},${k})`;g.fillRect(i%32,i>>5,1,1)}}const tL=tx(lc,1/96);tL.magFilter=THREE.NearestFilter;tL.repeat.set(1/83,1/160);
+// cerul
+const sky=new THREE.Mesh(new THREE.SphereGeometry(500,32,24),new THREE.ShaderMaterial({side:1,depthWrite:false,uniforms:{a:{value:new THREE.Color()},b:{value:new THREE.Color()}},vertexShader:'varying vec3 p;void main(){p=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:`uniform vec3 a,b;varying vec3 p;float h(vec3 q){return fract(sin(dot(q,vec3(12.9,78.2,37.7)))*43758.5);}float n(vec3 q){vec3 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);return mix(mix(mix(h(i),h(i+vec3(1,0,0)),f.x),mix(h(i+vec3(0,1,0)),h(i+vec3(1,1,0)),f.x),f.y),mix(mix(h(i+vec3(0,0,1)),h(i+vec3(1,0,1)),f.x),mix(h(i+vec3(0,1,1)),h(i+vec3(1,1,1)),f.x),f.y),f.z);}
+void main(){vec3 q=normalize(p),c=mix(a,b,smoothstep(-.02,.75,q.y));vec3 r=q*vec3(2.6,9.,2.6)+3.;float f=0.,w=.5;for(int i=0;i<5;i++){f+=w*n(r);r=r*2.03+1.7;w*=.52;}c=mix(c,a*1.12,smoothstep(.5,.82,f)*smoothstep(0.,.12,q.y)*.75);gl_FragColor=vec4(c,1.);
+#include <tonemapping_fragment>
+#include <colorspace_fragment>
+}`}));sky.renderOrder=-1;S.add(sky);
+const M={},met={fier:.5,zinc:.55,zincI:.4,alama:.9,sina:.8,tabla:.4};
+const mat=n=>M[n]||(M[n]=(()=>{const st_=['piatra','ornament','soclu','tencuiala','trotuar','bordura','lanterna','context','alb'].includes(n),m=new THREE.MeshStandardMaterial({color:CULORI[n]??0x888888,roughness:RUG[n]??.88,metalness:met[n]||0,side:2,shadowSide:2,map:st_?tP:n==='pavaj'?tV:null});
+ if(n==='pavaj'){m.color.set(0xc9c6c0);m.bumpMap=tV;m.bumpScale=1.5}if(st_){m.bumpMap=tP;m.bumpScale=.8}if(n==='geam'){m.transparent=true;m.opacity=.42;m.depthWrite=false}if(n==='camera'){m.emissive.set(0xffa95a);m.emissiveMap=tL}if(n==='felinar')m.emissive.set(0xffb868);if(n==='interior'||n==='tavan')m.emissive.set(0x7a4a20);return m})());
+const cer={sigur:0x3f8f74,simetrie:0xe3b7a0,presupus:0xb0472f,context:0xc9c9c4},cm={};for(const k in cer)cm[k]=new THREE.MeshStandardMaterial({color:cer[k],roughness:.9,side:2,shadowSide:2});
+const ms=[];for(const p of b.parts){const o=new THREE.Mesh(p.g,mat(p.mat));o.castShadow=!['pavaj','geam','perdea'].includes(p.mat);o.receiveShadow=p.mat!=='geam';o.userData={e:p.era,c:p.cert,m:o.material,n:p.mat};ms.push(o);S.add(o)}
+for(const s of b.signs){const t=new THREE.CanvasTexture(firma(s.id,s.ratio));t.colorSpace='srgb';t.anisotropy=8;const m=new THREE.MeshStandardMaterial({map:t,roughness:.6,side:2,emissive:0xffffff,emissiveMap:t,emissiveIntensity:0}),o=new THREE.Mesh(s.g,m);o.receiveShadow=true;o.userData={e:s.era,c:'sigur',m,n:'firma'};ms.push(o);S.add(o)}
+const hemi=new THREE.HemisphereLight(0xffffff,0x9a8f7e,1),sun=new THREE.DirectionalLight(0xffffff,1),dome=new THREE.DirectionalLight(0xffffff,0);
+const mid=new THREE.Vector3(-20,4,-6);for(const l of [sun,dome]){l.castShadow=true;const c=l.shadow.camera;c.left=c.bottom=-50;c.right=c.top=50;c.near=1;c.far=220;l.shadow.mapSize.set(small?2048:4096,small?2048:4096);l.shadow.normalBias=.03;l.shadow.bias=-.0004;l.target.position.copy(mid);S.add(l,l.target)}S.add(hemi);dome.visible=false;
+const night=[];const PL=(p,i,d)=>{const l=new THREE.PointLight(0xffb066,i,d,1.6);l.position.set(...p);l.visible=false;S.add(l);night.push(l)};b.lamps.slice(0,6).forEach(p=>PL([p[0],p[1]+.1,p[2]],26,18));PL([b.bi[0]*1.2,3.5,b.bi[1]*1.2],22,16);b.shops.forEach((p,i)=>{if([0,3,6].includes(i))PL([p[0]-(i<3?b.n1:i<6?b.n2:b.bi)[0]*2.4,3,p[2]-(i<3?b.n1:i<6?b.n2:b.bi)[1]*2.4],30,9)});
+const pm=new THREE.PMREMGenerator(R);let env;
+const {bi,tt}=b,rel=(o,t,y)=>new THREE.Vector3(bi[0]*o+tt[0]*t,y,bi[1]*o+tt[1]*t);
+const V=[['Ca în 1907',rel(32,-4.45,4.1),rel(-3,-2.4,7.6),44],['Ca în 1936',rel(50.7,-2,3.8),rel(-3,-9.5,8),42],['Cupola',rel(15,-6,15.5),rel(-3.6,0,17),46],['Balconul',rel(11,4.5,5.2),rel(0,0,7.6),46],['Ceasornicăria',rel(10,9.6,1.8),rel(-1.5,5.6,3.6),50],['Strada Doamnei',rel(10,-36,4),rel(-13.5,-24,7.5),58],['De sus',rel(40,-12,40),rel(-14,-5,4),46],['Curtea',new THREE.Vector3(-50,36,-36),new THREE.Vector3(-32,2,-7),42]];
+const O=new OrbitControls(cam,R.domElement);O.enableDamping=!calm;O.dampingFactor=.08;O.minDistance=3;O.maxDistance=110;O.maxPolarAngle=Math.PI*.515;O.enableZoom=false;R.domElement.addEventListener('pointerdown',()=>O.enableZoom=true);R.domElement.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')O.enableZoom=false});
+let era='1907',lum='zi',cert=false,n=0,last=0,tw=null,vi=0;const SD=new THREE.Vector3(bi[0]*.55-tt[0]*.62,.72,bi[1]*.55-tt[1]*.62).normalize();let sky0=1;
+const fovFor=f=>cam.aspect>1.35?f:Math.min(88,2*Math.atan(Math.tan(f*Math.PI/360)*1.35/cam.aspect)*180/Math.PI);
+function apply(){const z=lum==='zi';for(const o of ms){const u=o.userData;o.visible=(u.e==='ambele'||u.e===era)&&!(cert&&(u.n==='geam'||u.n==='firma'));o.material=cert?cm[u.c]:u.m;if(u.n==='firma')u.m.emissiveIntensity=z?0:.16}
+ mat('cupola').color.set(era==='1907'?0x64796f:0x43484c);mat('zincI').color.set(era==='1907'?0x778c82:0x54595b);
+ sky.material.uniforms.a.value.set(z?0xd3d8d6:0x5f5564);sky.material.uniforms.b.value.set(z?0x4d80b8:0x1d2a45);if(!z){sky.material.uniforms.a.value.multiplyScalar(.8)}
+ sun.color.set(z?0xfff0dc:0x8fa6d8);sun.intensity=z?3.3:.18;hemi.color.set(z?0xd6e2f2:0x7680a0);hemi.groundColor.set(z?0xb3a999:0x5b4a3e);sky0=hemi.userData.i=z?1.75:.62;dome.color.copy(hemi.color);
+ mat('camera').emissiveIntensity=z?0:1.5;mat('felinar').emissiveIntensity=z?0:5;mat('interior').emissiveIntensity=mat('tavan').emissiveIntensity=z?.12:1.3;night.forEach(l=>l.visible=!z);R.toneMappingExposure=z?1.32:1.75;
+ const e=new THREE.Scene();const s2=sky.clone();s2.scale.setScalar(.1);e.add(s2);const g=new THREE.Mesh(new THREE.CircleGeometry(60,24),new THREE.MeshBasicMaterial({color:z?0x8d857a:0x1c1a1e}));g.rotation.x=-Math.PI/2;g.position.y=-3;e.add(g);env?.dispose();const tm=R.toneMapping;R.toneMapping=0;env=pm.fromScene(e,0,.1,200);R.toneMapping=tm;
+ for(const k of ['geam','geamOp','fier','zinc','zincI','alama','sina','cupola','tabla','lemn','lemnInchis','verde','visiniu','negru']){const m=mat(k);m.envMap=env.texture;m.envMapIntensity=k==='geam'?1.5:.7;m.needsUpdate=true}reset()}
+// acumulare progresivă: umbre moi și ocluzie reală când imaginea stă pe loc
+const okF=R.capabilities.isWebGL2&&(R.extensions.has('EXT_color_buffer_float')||R.extensions.has('EXT_color_buffer_half_float'));let A,B,C;const qs=new THREE.Scene(),qc=new THREE.OrthographicCamera(-1,1,1,-1,0,1),vs='varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}';
+const mix=new THREE.ShaderMaterial({uniforms:{p:{value:null},c:{value:null},k:{value:1}},vertexShader:vs,fragmentShader:'uniform sampler2D p,c;uniform float k;varying vec2 u;void main(){gl_FragColor=vec4(mix(texture2D(p,u).rgb,min(texture2D(c,u).rgb,vec3(30.)),k),1.);}',depthTest:false}),
+out=new THREE.ShaderMaterial({uniforms:{p:{value:null}},vertexShader:vs,fragmentShader:'uniform sampler2D p;varying vec2 u;void main(){gl_FragColor=vec4(texture2D(p,u).rgb,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}',depthTest:false}),q=new THREE.Mesh(new THREE.PlaneGeometry(2,2),mix);q.frustumCulled=false;qs.add(q);
+const hal=(i,b)=>{let f=1,r=0;while(i){f/=b;r+=f*(i%b);i=Math.floor(i/b)}return r},NM=small?64:128;let W=0,H=0;
+function size(){const w=st.clientWidth,h=st.clientHeight;if(w===W&&h===H)return;W=w;H=h;R.setSize(w,h,false);cam.aspect=w/h;cam.fov=fovFor(V[vi][3]);cam.updateProjectionMatrix();const d=R.getDrawingBufferSize(new THREE.Vector2());for(const t of [A,B,C])t?.dispose();const o={type:THREE.HalfFloatType,depthBuffer:false};A=new THREE.WebGLRenderTarget(d.x,d.y,{...o,type:R.extensions.has('EXT_color_buffer_float')?THREE.FloatType:THREE.HalfFloatType});B=A.clone();C=new THREE.WebGLRenderTarget(d.x,d.y,{type:THREE.HalfFloatType});reset()}
+function reset(){n=0;last=performance.now()}
+function live(){cam.clearViewOffset();hemi.intensity=sky0;dome.visible=false;sun.position.copy(mid).addScaledVector(SD,100);R.setRenderTarget(null);R.render(S,cam)}
+function accum(){n++;const i=n,d=R.getDrawingBufferSize(new THREE.Vector2());cam.setViewOffset(d.x,d.y,hal(i,2)-.5,hal(i,3)-.5,d.x,d.y);
+ const y=hal(i,2)*.96+.04,a=hal(i,3)*6.2832,r=Math.sqrt(1-y*y);dome.visible=true;dome.position.set(mid.x+r*Math.cos(a)*100,mid.y+y*100,mid.z+r*Math.sin(a)*100);dome.intensity=sky0*2*.72;hemi.intensity=sky0*.28;
+ sun.position.copy(mid).addScaledVector(SD,100);sun.position.x+=(hal(i,5)-.5)*2.2;sun.position.z+=(hal(i,7)-.5)*2.2;
+ R.setRenderTarget(C);R.render(S,cam);q.material=mix;mix.uniforms.p.value=A.texture;mix.uniforms.c.value=C.texture;mix.uniforms.k.value=1/n;R.setRenderTarget(B);R.render(qs,qc);[A,B]=[B,A];cam.clearViewOffset();if(n>=6||n===NM){q.material=out;out.uniforms.p.value=A.texture;R.setRenderTarget(null);R.render(qs,qc)}}
+function go(i,fast){vi=i;$('vw').querySelectorAll('button').forEach((e,j)=>e.setAttribute('aria-pressed',j===i));const [,p,t,f]=V[i];const k=cam.aspect<.9&&i<2?1.25:1,P=t.clone().add(p.clone().sub(t).multiplyScalar(k));if(k>1)P.y=Math.max(2,P.y);if(fast||calm){cam.position.copy(P);O.target.copy(t);cam.fov=fovFor(f);cam.updateProjectionMatrix();O.update();reset()}else tw={t0:performance.now(),p0:cam.position.clone(),q0:O.target.clone(),f0:cam.fov,p:P,q:t,f:fovFor(f)}}
+$('vw').innerHTML=V.map((v,i)=>`<button data-i="${i}" aria-pressed="${!i}">${v[0]}</button>`).join('');$('vw').onclick=e=>{const i=e.target.dataset.i;if(i!=null){if(i==1)setY('1936');if(i==0||i==4)setY('1907');go(+i)}};
+const pick=(id,v)=>$(id).querySelectorAll('button').forEach(e=>e.setAttribute('aria-pressed',e.dataset.v===v));function setY(v){if(v===era)return;era=v;pick('an',v);apply()}
+$('an').onclick=e=>{if(e.target.dataset.v)setY(e.target.dataset.v)};$('lu').onclick=e=>{const v=e.target.dataset.v;if(v){lum=v;pick('lu',v);apply()}};$('ce').onclick=()=>{cert=!cert;$('ce').setAttribute('aria-pressed',cert);$('key').classList.toggle('v',cert);apply()};
+const zoom=k=>{const v=cam.position.clone().sub(O.target);v.setLength(Math.min(110,Math.max(3,v.length()*k)));cam.position.copy(O.target).add(v);tw=null;reset()};$('zp').onclick=()=>zoom(.8);$('zo').onclick=()=>zoom(1.25);
+O.addEventListener('change',reset);O.addEventListener('start',()=>{tw=null});let seen=true,vio=new IntersectionObserver(e=>{seen=e[0].isIntersecting});vio.observe(st);
+size();apply();go(0,true);
+function frame(now){requestAnimationFrame(frame);if(!seen||document.hidden)return;size();if(tw){const k=Math.min(1,(now-tw.t0)/1500),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;cam.position.lerpVectors(tw.p0,tw.p,e);cam.position.y+=Math.sin(Math.PI*e)*Math.min(5,tw.p0.distanceTo(tw.p)*.12);O.target.lerpVectors(tw.q0,tw.q,e);cam.fov=tw.f0+(tw.f-tw.f0)*e;cam.updateProjectionMatrix();cam.lookAt(O.target);reset();if(k===1){tw=null}}else O.update();if(cam.position.y<.5){cam.position.y=.5}
+ if(now-last<180||!okF)live();else if(n<NM)accum()}
+live();st.classList.add('on');requestAnimationFrame(frame);window.__casa={go,get n(){return n},setY,apply,V};
+}catch(e){console.error(e);$('wait').textContent='Browserul nu poate afișa modelul 3D. Imaginile randate sunt mai jos.'}
+</script></body></html>

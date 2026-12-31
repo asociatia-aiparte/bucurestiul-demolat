@@ -1,0 +1,49 @@
+Bucureștiul demolat: site-ul, gata de pus pe un server
+
+Ce e în arhivă
+  site/     fișierele site-ului; urcă tot ce e înăuntru
+  server/   un script opțional, care primește formularul „Ai locuit aici?”
+
+INSTALARE
+1. Urcă fișierele din folderul site într-un folder de pe site-ul tău, de exemplu aiparte.ro/bucurestiul-demolat/
+2. Folosește HTTPS. Fără el, telefonul nu dă acces la GPS, cameră și busolă, iar instalarea pe telefon nu merge.
+3. Deschide adresa în browser. Dacă deschizi index.html cu dublu clic, site-ul nu merge; are nevoie de un server.
+
+PE TELEFON, CA APLICAȚIE
+Android: deschide site-ul în Chrome, apoi meniul cu trei puncte și „Instalează aplicația”.
+iPhone: deschide site-ul în Safari, apoi „Partajează” și „Adaugă pe ecranul principal”.
+După prima deschidere, pagina se încarcă și fără semnal. Zonele 3D și imaginile pe care nu le-ai deschis încă au nevoie de internet.
+Dacă nu vrei aplicație, pune instalabil:false în site/config.js.
+
+FORMULARUL „AI LOCUIT AICI?”
+Formularul este ascuns până când alegi unde ajung mesajele. Deschide site/config.js și completează una din cele două setări.
+  email      Varianta simplă. Omul scrie în formular, iar pagina îi deschide un email gata completat. Fotografiile le atașează el. Adresa este vizibilă public.
+  formular   Varianta cu script. Fotografiile se trimit direct din pagină, iar adresa ta nu apare nicăieri.
+Nimic nu se publică singur. Citești, verifici, apoi adaugi tu în pagină.
+
+SCRIPTUL DIN server/ (doar pentru a doua variantă)
+  pip install flask gunicorn
+  AMINTIRI_FOLDER=/var/lib/bucurestiul-demolat/amintiri gunicorn -b 127.0.0.1:8090 primire_amintiri:app
+Folderul cu mesaje trebuie să fie în afara site-ului public. Setările pentru emailul de anunț sunt la începutul scriptului.
+În nginx, trimite adresa formularului spre script:
+  location = /bucurestiul-demolat/amintiri {
+    proxy_pass http://127.0.0.1:8090/amintiri;
+    proxy_set_header X-Real-IP $remote_addr;
+    client_max_body_size 130m;
+  }
+Apoi pune în config.js: formular:'/bucurestiul-demolat/amintiri'
+Mesajele conțin date personale. Păstrează-le doar cât ai nevoie și șterge-le la cerere.
+
+DACĂ SERVERUL ARE REGULI DE SECURITATE
+Permissions-Policy trebuie să permită geolocation, camera, gyroscope, accelerometer și magnetometer.
+Content-Security-Policy trebuie să permită cdn.jsdelivr.net, fonts.googleapis.com și fonts.gstatic.com.
+
+CONȚINUTUL
+Locurile, textele, coordonatele și tururile sunt în site/locuri.js. Sursele sunt în site/surse.js.
+Fotografiile din site/doc vin din Wikimedia Commons. Autorii și licențele apar în pagină, la Surse. Licențele CC cer să păstrezi numele autorului și legătura spre licență.
+
+MINIATURI ALE FOTOGRAFIILOR PROTEJATE
+Pagina trimite cu o legătură la fotografiile care au drepturi de autor. Dacă vrei și miniaturi, dă dublu-clic pe „Adauga miniaturi.command” (Mac). Scriptul ia fotografiile din paginile aflate în miniaturi-lista.txt, le micșorează și completează site/miniaturi.js. Apoi urci folderul site pe server.
+Dacă Mac-ul spune că nu poate verifica fișierul: Configurări sistem, Confidențialitate și securitate, „Deschide oricum”.
+Ca să adaugi altă fotografie, scrie un rând nou în miniaturi-lista.txt: clădire|titlu|autor|an|adresa paginii.
+Ca să scoți toate miniaturile, golește lista din site/miniaturi.js: window.MINIATURI={};

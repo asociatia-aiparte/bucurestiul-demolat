@@ -1,0 +1,14 @@
+// npm run inventar: rescrie docs/cladiri.csv, docs/surse.csv și docs/fotografii.csv din site/locuri.js, site/surse.js și din model
+const T=require('three'),fs=require('fs'),path=require('path'),vm=require('vm');process.chdir(path.join(__dirname,'..'));const B=require('../site/model.js');
+global.window={};vm.runInThisContext(fs.readFileSync('site/surse.js','utf8'));const {LOC,ZONE,STARE}=vm.runInThisContext(fs.readFileSync('site/locuri.js','utf8')+';({LOC,ZONE,STARE})');const {DOV,FOTO,SRC,ORIG,COM}=window;
+const zona3d=(x,z,R)=>{const inP=(p)=>{let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++)if((p[i][1]>z)!==(p[j][1]>z)&&x<(p[j][0]-p[i][0])*(z-p[i][1])/(p[j][1]-p[i][1])+p[i][0])c=!c;return c},[,,N,E,M,D,A]=R;return z>2300?'vac':inP(D)?'dudesti':inP(E)?'est':inP(M)||inP(A)?'sud':x<-470?'uranus':inP(N)?'baza':x>1022||x>903&&z>221?'dudesti':x>462?'est':'baza'};
+const cache={},zon=z=>cache[z]??=B(T,5,0,z==='baza'?undefined:z);const REG=B(T,6,0,'gol').regiuni;
+// înălțimea maximă a pieselor de zidărie și acoperiș din jurul punctului; crucile, stâlpii și arborii nu intră
+const inalt=(l,z)=>{const m=zon(z),R=Math.max(5,l.r*.75),b=m.cota(l.x,l.y);let h=0;for(const p of m.parts){if(!['ext','sus','sus1','u76'].includes(p.era)||/^(fier|alama|frunz|lemn|sina|sticl|geam)/.test(p.mat))continue;const a=p.g.attributes.position.array;for(let i=0;i<a.length;i+=3){const dx=a[i]-l.x,dz=a[i+2]-l.y;if(dx*dx+dz*dz<R*R&&a[i+1]-b>h)h=a[i+1]-b}}return h.toFixed(1)};
+const q=v=>{const s=String(v??'');return/[",\n;]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s},scrie=(f,cap,L)=>{fs.writeFileSync('docs/'+f,'\ufeff'+[cap,...L].map(r=>r.map(q).join(',')).join('\n')+'\n');console.log(f,L.length,'rânduri')};
+const Zn=Object.fromEntries(ZONE.map(z=>[z.id,z.n]));
+scrie('cladiri.csv',['id','nume','zona_paginii','zona_3d','stare','an_constructie','disparitie','x_m','z_m','lat','lon','precizie_loc_m','raza_m','cota_teren_m','inaltime_in_model_m','fotografii_libere','fotografii_protejate_legate','surse','cum_a_fost_reconstituita'],LOC.map(l=>{const z=zona3d(l.x,l.y,REG),d=DOV[l.id]||[[],[],''];return[l.id,l.n,Zn[l.z],z,STARE[l.st],l.an,l.cand,l.x,l.y,l.gps[0],l.gps[1],l.pr,l.r,zon(z).cota(l.x,l.y).toFixed(1),inalt(l,z),d[0].join(' '),(ORIG[l.id]||[]).length,d[1].join(' '),d[2]]}));
+scrie('surse.csv',['cheie','titlu','adresa','cladiri_care_o_folosesc'],Object.entries(SRC).map(([k,s])=>[k,s[0],s[1],LOC.filter(l=>DOV[l.id]?.[1].includes(k)).map(l=>l.id).join(' ')]));
+const F=[];for(const k in FOTO){const [t,a,an,li,f]=FOTO[k];F.push([k,'liberă, reprodusă în site/doc',t,a,an,li,COM+encodeURIComponent(f).replace(/%20/g,'_'),LOC.filter(l=>DOV[l.id]?.[0].includes(k)).map(l=>l.id).join(' ')])}
+for(const k in ORIG)for(const [t,a,an,u] of ORIG[k])F.push(['','protejată, doar legată',t,a,an,'drepturi de autor',u,k]);
+scrie('fotografii.csv',['cheie','regim','titlu','autor_sau_arhiva','an','licenta','adresa','cladiri'],F);

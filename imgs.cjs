@@ -1,0 +1,1 @@
+const s=require('fs').readFileSync('pub/locuri.js','utf8');eval(s+';globalThis.L=LOC;globalThis.Z=ZONE');console.log([...new Set([...L.flatMap(l=>[l.img,...l.extra]),...Z.map(z=>z.img)].filter(Boolean))].join('\n'))

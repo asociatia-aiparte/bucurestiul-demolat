@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset=utf8><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script><script src="site/model.js"></script><script src="site/look.js"></script>
+<script type=module>import * as THREE from 'three';import {GLTFExporter} from './node_modules/three/examples/jsm/exporters/GLTFExporter.js';
+const b=buildCasa(THREE),s=new THREE.Scene(),mm={};for(const p of b.parts){const m=mm[p.mat]=mm[p.mat]||new THREE.MeshStandardMaterial({name:p.mat,color:CULORI[p.mat]??0xff00ff,roughness:RUG[p.mat]??.85,side:2});const o=new THREE.Mesh(p.g,m);o.name=[p.mat,p.cert,p.era].join('|');s.add(o)}
+for(const g of b.signs){const t=new THREE.CanvasTexture(firma(g.id,g.ratio));t.colorSpace='srgb';const o=new THREE.Mesh(g.g,new THREE.MeshStandardMaterial({name:'firma_'+g.id,map:t,roughness:.6,side:2}));o.name=['firma',g.id,g.era].join('|');s.add(o)}
+const T=texturi();window.tex={piatra:T.piatra.toDataURL('image/png'),pavaj:T.pavaj.toDataURL('image/jpeg',.9)};
+const r=await new GLTFExporter().parseAsync(s,{binary:true});let q='';const u=new Uint8Array(r);for(let i=0;i<u.length;i+=32768)q+=String.fromCharCode(...u.subarray(i,i+32768));window.out=btoa(q)</script>

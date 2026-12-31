@@ -1,0 +1,20 @@
+{
+  "name": "bucurestiul-demolat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reconstituirea 3D a Bucureștiului demolat în anii 1980",
+  "scripts": {
+    "build": "cat src/0*.js > site/model.js && node --check site/model.js",
+    "test": "npm run build && node unelte/verifica.cjs",
+    "site": "bash asam.sh",
+    "start": "python3 srv.py",
+    "pasi": "npm run build && node --max-old-space-size=6500 bake.cjs && python3 bake.py 5787 2480 && node bake_v.cjs && python3 bake_v.py",
+    "rau": "npm run build && node peste.cjs",
+    "inventar": "npm run build && node unelte/inventar.cjs",
+    "pachet": "bash asam.sh && bash zip.sh"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1",
+    "three": "^0.170.0"
+  }
+}
