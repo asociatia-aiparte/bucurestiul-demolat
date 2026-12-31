@@ -4,6 +4,7 @@ Rândurile noi se adaugă sus. Fiecare rând spune ce era greșit, cum s-a aflat
 
 | Data | Ce era greșit sau de hotărât | Cum s-a aflat | Ce s-a schimbat |
 |---|---|---|---|
+| 31.12.2026 | Arhivele Statului stăteau pe teren aproape plat, cu detalii lipsă | fotografie interbelică trimisă de Andreea | taluz plantat în jurul aripilor (`Hh` și `dPol` în `0708_uranus.js`), foișor cu coif înalt, contraforți înclinați, ferestre în grupuri de trei, gard scund |
 | 31.12.2026 | Strada Uranus trecea prin Cazarma Alexandria, iar zidul incintei intra în clădire | observație pe pagina publică | strada ocolește clădirea pe la sud; planul din 1911 și harta din 1970 diferă acolo cu circa 15 m (`0708_uranus.js`, primele rânduri) |
 | 31.12.2026 | Șase biserici foloseau același corp generic | comparație cu Fototeca Ortodoxiei Românești | refăcute separat în `07083_biserici.js`: Bradu Staicu, Sârbi, Jitnița, Izvorul Tămăduirii, Spirea Veche, Alba-Postăvari |
 | 31.12.2026 | Alimentara din Piața Puișor avea două niveluri | fotografia din anii 1980 | un singur nivel, cu literele firmei pe plăcuțe |

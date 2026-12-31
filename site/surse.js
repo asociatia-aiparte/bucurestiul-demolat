@@ -74,7 +74,7 @@ manuc:[['manuc-szathmary','manuc-2012','manuc-gang','manuc-2023'],['osm'],'Fața
 operetei:[['adriatica'],['natiuni','osm'],'Blocurile cu gloriete urmează fotografii. Volumul teatrului este o ipoteză.'],
 unirea:[['piata-legume'],['unirii','hale'],'Forma din 1976, dinaintea extinderilor. Pe locul lui erau piața de legume și hala de pește.'],
 mihaivoda:[['mihaivoda-1986','mihaivoda-azi','bucuresti-1927'],['mv','mv2','mv3','mv4','comper'],'Biserica există și azi, așa că fațadele ei se pot compara cu originalul. Locul de pe deal l-am verificat pe planul din 1911.'],
-arhive:[['bucuresti-1927','mihaivoda-1986'],['mv','mv2','mv3'],'Aripile, foișorul rotund și turnul de poartă urmează vederea din 1927 și fotografii din anii 1980.'],
+arhive:[['bucuresti-1927','mihaivoda-1986'],['mv','mv2','mv3'],'Taluzul plantat, foișorul rotund cu coif înalt, contraforții înclinați, coșurile și ferestrele în grupuri urmează o fotografie interbelică trimisă de Andreea. Aripile și turnul de poartă urmează vederea din 1927 și fotografii din anii 1980. Panta taluzului este citită din fotografie, fără o cotă măsurată.'],
 clopotnita:[['mihaivoda-azi','mihaivoda-1986'],['mv','mv3','mv4'],'Forma e cea a turnului mutat, care există și azi.'],
 dambovita:[['dambovita-1900','splai-1935'],['pizv1','pizv2','pizv3','phas'],'Arcul, parapetul ajurat și candelabrele urmează două fotografii din 1925-1939. Malurile cu iarbă și gardul de fontă urmează fotografii din 1956-1966. Deschiderea arcului este estimată.'],
 'pod-mihai':[[],['pmv','pmv2'],'Parapetul, stâlpii de piatră și felinarele urmează o fotografie interbelică. Arcul nu se vede în ea, așa că l-am desenat ca la podurile vecine.'],
