@@ -31,3 +31,8 @@ Rândurile noi se adaugă sus. Fiecare rând spune ce era greșit, cum s-a aflat
 ## Momentul reconstituit
 
 Orașul este cel din jurul anului 1984. Excepții: Templul Spaniol apare ca înainte de incendiul din 1941, curtea Hanului lui Manuc are căruțe din secolul XIX, iar biserica Văcărești apare întreagă, cu turlele din 1906.
+| 31.12.2026 | Străzile păreau blocate de clădiri (Antim, Căuzași) | semnalat de utilizatori; pavajul umplea tot golul dintre insule | insulele se recalculează din axele străzilor (`insule2.py` → `070825_insule.js`); case de umplutură pe toate fronturile, tipice, nu documentate |
+| 31.12.2026 | Groapă de 15 m în Piața Puișor | curbele din 1911 fuseseră citite numai pe insule, restul rămăsese la cota zero | platoul continuă la 14,8 m; cota este presupusă constantă |
+| 31.12.2026 | Palatul Sfântului Sinod stătea peste strada Justiției | captură trimisă de utilizatori | mutat pe insulă, lângă Antim; poziția de dinaintea translării rămâne aproximativă |
+| 31.12.2026 | „Electrice”, Dudești 28 | fotografia lui Cristian Popescu, în articolul despre Dudești | refăcută: colț tăiat, cupolă în opt laturi, așezare pe unghiul real cu strada Asău |
+| 31.12.2026 | Calea Moșilor și Calea Griviței | surse în `site/surse.js` | zone noi, `mos` și `gri`, cu grilă proprie de mers |

@@ -2,7 +2,7 @@ import json,numpy as np,cv2,sys
 from skimage.morphology import skeletonize
 from scipy import ndimage as ndi
 from insule import *
-TROT=.25
+TROT=.25;PAR=17
 def dpc(c,e):return cv2.approxPolyDP(c,e/S,True)[:,0,:].astype(float)*S+[X0,Z0]
 def linie(P2,k=9):
     P2=np.array(P2,float);n=len(P2)
@@ -10,6 +10,10 @@ def linie(P2,k=9):
     q=np.array([P2[max(0,i-min(k,i,n-1-i)):i+min(k,i,n-1-i)+1].mean(0) for i in range(n)]);return q
 def fa(z,apaidx,plaza,extra_ban=[]):
     d=D[z];R,B,U,A=zona(z)
+    if z=='uranus':
+        q=json.load(open('hm/regc.json'));cv2.fillPoly(R,[P(q['C'])],1)
+        for b in q['bl']:cv2.fillPoly(B,[P(b)],1)
+        R=cv2.morphologyEx(R,cv2.MORPH_CLOSE,np.ones((25,25),np.uint8))
     for o in D:
         if o==z:continue
         M=np.zeros((H,W),np.uint8)
@@ -39,7 +43,9 @@ def fa(z,apaidx,plaza,extra_ban=[]):
             p=min(q,key=lambda t:abs(t[0])+abs(t[1]))[2];pts.discard(p);o.append(p)
         occ=np.mean([Uo[y,x] for x,y in o]);w=np.median([dt[y,x] for x,y in o])*2
         if occ>.04 and z!='uranus' or occ>.15:continue
-        q=linie([(x*S+X0,y*S+Z0) for x,y in o],14);N.append([q,round(float(min(6,max(4,w-3.6))),1)])
+        q=linie([(x*S+X0,y*S+Z0) for x,y in o],14)
+        if np.mean([da[int((b-Z0)/S),int((a-X0)/S)]<PAR for a,b in q])>.6:continue
+        N.append([q,round(float(min(6,max(4,w-3.6))),1)])
     # capete: se leagă la cea mai apropiată stradă sau la capătul altei ramuri
     L=[[np.array(a,float),w] for a,w in d['reg']]
     def apro(p,skip):
@@ -68,6 +74,8 @@ def fa(z,apaidx,plaza,extra_ban=[]):
     for c in cs:
         ar=cv2.contourArea(c)*S*S
         if ar<90:continue
+        tm=np.zeros((H,W),np.uint8);cv2.drawContours(tm,[c],-1,1,-1);x_,y_,w_,h_=cv2.boundingRect(c)
+        if cv2.distanceTransform(cv2.copyMakeBorder(tm[y_:y_+h_,x_:x_+w_],1,1,1,1,cv2.BORDER_CONSTANT),cv2.DIST_L2,5).max()*S<4.2:continue
         p=dpc(c,.55);m=np.zeros((H,W),np.uint8);cv2.drawContours(m,[c],-1,1,-1);k=''
         if keys:
             b=np.bincount(KM[m>0],minlength=len(keys)+1);b[0]=0;k=keys[b.argmax()-1] if b.max() else ''
