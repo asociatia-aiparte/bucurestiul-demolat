@@ -4,6 +4,10 @@ Rândurile noi se adaugă sus. Fiecare rând spune ce era greșit, cum s-a aflat
 
 | Data | Ce era greșit sau de hotărât | Cum s-a aflat | Ce s-a schimbat |
 |---|---|---|---|
+| 31.12.2026 | Case, garduri și copaci stăteau pe carosabil și pe șine (Farmacia nr. 38, Str. Labirint, Str. Justiției și altele) | observația echipei, apoi `npm run strazi` pe toate zonele | axele străzilor așezate pe mijlocul culoarului dintre case (`fit.py`, `07081_axe.js`), registru comun al străzilor (`07082_drumuri.js`), contururile care intrau în stradă tăiate; Muzeul Militar, Tipografia Armatei, Școala Poenărescu, Olteni, Spirea Veche, librăria Pann, Electrice și Alimentara mutate cu 2-20 m |
+| 31.12.2026 | Sinagoga Malbim era rotită față de stradă și avea garduri de scânduri în față | fotografia color trimisă de echipă | fațada pe aliniamentul străzii, direct la trotuar; gard cu stâlpi de zidărie și fier numai pe latura din stânga |
+| 31.12.2026 | Casa cu turlă, Meteorilor 43, avea acoperișul turnului rotit cu 45 de grade | cele două fotografii de Alexandru Ivan | corp cu etaj și calcan spre stradă, turn pătrat cu acoperiș scund de țiglă; rotirea corectată la toate piramidele din model (`lathe` cu 4 laturi) |
+| 31.12.2026 | Garduri de scânduri în zona centrală | observația echipei | zidărie cu fier la stradă; scândura a rămas în Uranus, unde apare în fotografii, și între curți |
 | 31.12.2026 | Arhivele Statului stăteau pe teren aproape plat, cu detalii lipsă | fotografie interbelică trimisă de Andreea | taluz plantat în jurul aripilor (`Hh` și `dPol` în `0708_uranus.js`), foișor cu coif înalt, contraforți înclinați, ferestre în grupuri de trei, gard scund |
 | 31.12.2026 | Strada Uranus trecea prin Cazarma Alexandria, iar zidul incintei intra în clădire | observație pe pagina publică | strada ocolește clădirea pe la sud; planul din 1911 și harta din 1970 diferă acolo cu circa 15 m (`0708_uranus.js`, primele rânduri) |
 | 31.12.2026 | Șase biserici foloseau același corp generic | comparație cu Fototeca Ortodoxiei Românești | refăcute separat în `07083_biserici.js`: Bradu Staicu, Sârbi, Jitnița, Izvorul Tămăduirii, Spirea Veche, Alba-Postăvari |

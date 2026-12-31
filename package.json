@@ -10,6 +10,7 @@
     "start": "python3 srv.py",
     "pasi": "npm run build && node --max-old-space-size=6500 bake.cjs && python3 bake.py 5787 2480 && node bake_v.cjs && python3 bake_v.py",
     "rau": "npm run build && node peste.cjs",
+    "strazi": "npm run build && node --max-old-space-size=3500 drumuri.cjs",
     "inventar": "npm run build && node unelte/inventar.cjs",
     "pachet": "bash asam.sh && bash zip.sh"
   },

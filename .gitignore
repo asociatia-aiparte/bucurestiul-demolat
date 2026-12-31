@@ -20,3 +20,6 @@ __pycache__/
 site/miniaturi/
 .env
 node_modules
+hm/dr_occ
+hm/dr_sina
+hm/dr_st.json

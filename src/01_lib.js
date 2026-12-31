@@ -38,7 +38,7 @@ class K{
       for(let i=0;i<n;i++){const k=b+i*2;idx.push(k,k+1,k+2,k+1,k+3,k+2)}});this.tris(mat,pos,idx)}
   // bloc de arc (bolțar) plin
   vous(mat,cx,cy,r0,r1,a0,a1,z0,z1,n=3){const s=[];for(let i=0;i<=n;i++){const a=a0+(a1-a0)*i/n;s.push([cx+Math.cos(a)*r1,cy+Math.sin(a)*r1])}for(let i=n;i>=0;i--){const a=a0+(a1-a0)*i/n;s.push([cx+Math.cos(a)*r0,cy+Math.sin(a)*r0])}this.poly(mat,s,z0,z1)}
-  lathe(mat,pts,x,y,z,seg=12){const g=new THREE.LatheGeometry(pts.map(p=>new THREE.Vector2(p[0],p[1])),seg);g.translate(x,y,z);this.put(mat,g)}
+  lathe(mat,pts,x,y,z,seg=12){const g=new THREE.LatheGeometry(pts.map(p=>new THREE.Vector2(p[0],p[1])),seg);if(seg===4)g.rotateY(Math.PI/4);g.translate(x,y,z);this.put(mat,g)}
   blob(mat,x,y,z,rx,ry,rz,rot=0,d=1){const g=d>1?new THREE.SphereGeometry(1,14,10):new THREE.SphereGeometry(1,8,6);g.scale(rx,ry,rz);if(rot)g.rotateZ(rot);g.translate(x,y,z);this.put(mat,g)}
   tube(mat,pts,r,n,s=6){const c=new THREE.CatmullRomCurve3(pts.map(p=>new V3(...p)));this.put(mat,new THREE.TubeGeometry(c,n||pts.length*3,r,s))}
   cyl(mat,x,y,z,r,l,axis='y',seg=14){const g=new THREE.CylinderGeometry(r,r,l,seg);if(axis==='z')g.rotateX(Math.PI/2);if(axis==='x')g.rotateZ(Math.PI/2);g.translate(x,y,z);this.put(mat,g)}

@@ -4,9 +4,13 @@
 - [ ] Calea Moșilor, între Obor și bulevardul Carol; în model ar fi la x 330…1500, z -600…-1900
 - [ ] Calea Griviței și Hala Matache; în model ar fi la x -1700…-2500, z -1500…-2200
 - [ ] Biserica Sfânta Treime-Dudești: fără nicio fotografie, forma este presupusă
-- [ ] Clădirile din Dudești și Speranța, Liceul 26, Farmacia 38, Stadionul Republicii și casele cu nume din Uranus: de comparat din nou cu fotografii
+- [ ] Clădirile din Dudești și Speranța, Liceul 26, Stadionul Republicii și casele cu nume din Uranus: de comparat din nou cu fotografii
 - [ ] Poșta Puișor: portalul și soclul sunt presupuse
 - [ ] Văcărești: palatul domnesc, turnul-clopotniță, turnul de strajă și cuhnia sunt presupuse
+
+- [ ] Imaginile randate înainte de 31.12.2026, ora 17: vecinătățile s-au schimbat odată cu străzile, de randat din nou
+- [ ] Casele mutate pe 31.12.2026 au poziție aproximativă, de confirmat pe plan
+- [ ] Capetele liniilor de tramvai se opresc la marginea zonelor modelate
 
 ## Relief
 - [ ] Panta reală de la est de Piața Unirii: este nevoie de cote vechi
