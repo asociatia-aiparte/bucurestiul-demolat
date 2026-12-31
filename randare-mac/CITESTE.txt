@@ -1,0 +1,12 @@
+RANDARE PE MAC, BUCUREȘTIUL DEMOLAT
+
+1. Dezarhivează în Descărcări.
+2. Deschide aplicația Terminal, lipește linia de mai jos și apasă Enter:
+
+   bash ~/Downloads/randari-mac/porneste.command
+
+3. Prima dată descarcă motorul Blender (circa 400 MB), apoi face o imagine de probă și o deschide.
+4. Dacă îți place, scrie „da” și continuă cu celelalte.
+
+Imaginile ajung în dosarul „imagini”. Totul se instalează numai în acest dosar.
+Blender este software liber (licență GPL). Textele și modelul: asociația AI Parte.

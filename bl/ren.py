@@ -2,7 +2,8 @@
 import bpy,json,sys,numpy as np,math,os,time
 from mathutils import Vector
 SC,CAMF,OUT=sys.argv[1:4];W,H,SPP=[int(v) for v in (sys.argv[4:7] or (1600,900,64))]
-if W<1300:SPP=min(SPP,12)
+HQ=os.environ.get('HQ')
+if W<1300 and not HQ:SPP=min(SPP,12)
 J=json.load(open(SC+'.json'));LK=json.load(open('bl/look.json'));B=np.memmap(SC+'.bin',dtype=np.uint8,mode='r');C=json.load(open(CAMF)) if os.path.exists(CAMF) else json.loads(CAMF)
 bpy.ops.wm.read_factory_settings(use_empty=True);sc=bpy.context.scene
 arr=lambda q,t:np.frombuffer(B[q[0]:q[0]+q[1]*4].tobytes(),dtype=t)
@@ -73,7 +74,7 @@ def material(m,semn=None):
         v=n.new('ShaderNodeTexVoronoi');v.feature='DISTANCE_TO_EDGE';v.inputs['Scale'].default_value=7.6;v.inputs['Randomness'].default_value=.55;v2=n.new('ShaderNodeTexVoronoi');v2.inputs['Scale'].default_value=7.6;v2.inputs['Randomness'].default_value=.55;w=scal((1,1,0));L.new(w,v.inputs['Vector']);L.new(w,v2.inputs['Vector']);h=mp(v.outputs[0],0,.2,0,1);sep=n.new('ShaderNodeSeparateColor');L.new(v2.outputs['Color'],sep.inputs[0]);st=mixc(sep.outputs[0],(.105,.098,.092),(.25,.225,.195));st=mul(st,grey(mp(noise(.35,4),.3,.7,.72,1.2)));c=mixc(mp(v.outputs[0],.015,.075,0,1),(.045,.038,.03),st);nr=bump(noise(45,4),.006,.4,bump(h,.03,.9));p.inputs['Roughness'].default_value=.6
     elif m in('trotuar','dalaG'):
         b=n.new('ShaderNodeTexBrick');b.offset=.5;b.inputs['Scale'].default_value=1;b.inputs['Brick Width'].default_value=.6;b.inputs['Row Height'].default_value=.6;b.inputs['Mortar Size'].default_value=.008;b.inputs['Color1'].default_value=(.36,.34,.31,1);b.inputs['Color2'].default_value=(.27,.255,.235,1);b.inputs['Mortar'].default_value=(.07,.062,.05,1);L.new(scal((1,1,0)),b.inputs['Vector']);c=mul(b.outputs[0],grey(mp(noise(.6,8),.3,.72,.62,1.18)));nr=bump(noise(38,5),.005,.5,bump(b.outputs[1],-.01,.8))
-    elif m=='asfalt':
+    elif m in('asfalt','asfaltB'):
         c=mul((.085,.085,.088),grey(mp(noise(.35,10,rough=.72),.3,.7,.82,1.2)));c=mul(c,grey(mp(noise(90,2),.3,.7,.62,1.42)));c=mul(c,grey(mp(noise(1.1,3,scal((1,.08,1))),.55,.7,1,.8)));nr=bump(noise(140,3),.01,.9);p.inputs['Roughness'].default_value=.8
     elif m in('curte','nisa') and m=='curte':
         f=mp(noise(.55,7),.46,.62,0,1);pam=mixc(noise(3,8),(.17,.125,.08),(.33,.26,.175));c=mixc(f,pam,(.075,.105,.03));c=mul(c,grey(mp(noise(24,4),.3,.7,.75,1.2)));nr=bump(noise(16,9,rough=.7),.03,.8);p.inputs['Roughness'].default_value=.95
@@ -112,7 +113,7 @@ SOL=[]
 for m,q in J['mat'].items():
     P=arr(q['p'],np.float32);I=arr(q['i'],np.int32);U=arr(q['u'],np.float32)
     if not len(I):continue
-    if m in('piatraP','asfalt','trotuar','curte','iarba','bordura','dalaG','marcaj'):
+    if m in('piatraP','asfalt','asfaltB','trotuar','curte','iarba','bordura','dalaG','marcaj'):
         from scipy.sparse import coo_matrix;from scipy.sparse.csgraph import connected_components as CC
         V=P.reshape(-1,3);_,k=np.unique(np.round(V*500).astype(np.int64),axis=0,return_inverse=True);k=k.ravel();T=k[I.reshape(-1,3)];nn=k.max()+1;_,lb=CC(coo_matrix((np.ones(len(T)*2),(np.r_[T[:,0],T[:,1]],np.r_[T[:,1],T[:,2]])),shape=(nn,nn)),directed=False);V=V.copy();V[:,2]+=(lb[k]*7919%29)*.00035;P=V.ravel().astype(np.float32)
     if m in('iarba','curte'):SOL.append((m,P.reshape(-1,3),I.reshape(-1,3)))
@@ -192,6 +193,16 @@ if abs(pit)<math.radians(27) and not C.get('nedrept'):
 else:co.rotation_euler=d.to_track_quat('-Z','Y').to_euler()
 if C.get('dof'):cd.dof.use_dof=True;cd.dof.focus_distance=d.length;cd.dof.aperture_fstop=C['dof']
 sc.render.engine='CYCLES';cy=sc.cycles;cy.device='CPU';cy.samples=SPP;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.05;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=4;cy.diffuse_bounces=2;cy.glossy_bounces=2;cy.transparent_max_bounces=12;cy.transmission_bounces=4;cy.sample_clamp_indirect=6;cy.caustics_reflective=False;cy.caustics_refractive=False
+if HQ: # placa video (Mac: Metal) și calcul mai fin
+    pr=bpy.context.preferences.addons['cycles'].preferences;gpu=None
+    for tip in ('METAL','OPTIX','CUDA','HIP'):
+        try:pr.compute_device_type=tip;pr.get_devices();D=[d for d in pr.devices if d.type==tip]
+        except Exception:continue
+        if D:
+            for d in pr.devices:d.use=d.type==tip
+            cy.device='GPU';gpu=D[0].name;break
+    print('placa video:',gpu or 'nu am găsit, folosesc procesorul',flush=True)
+    cy.adaptive_threshold=.012;cy.max_bounces=8;cy.diffuse_bounces=4;cy.glossy_bounces=4;cy.transparent_max_bounces=12;cy.sample_clamp_indirect=8;cy.denoising_prefilter='ACCURATE'
 sc.render.resolution_x=W;sc.render.resolution_y=H;sc.render.image_settings.file_format='JPEG';sc.render.image_settings.quality=92;sc.view_settings.view_transform='AgX'
 for l in('AgX - Medium High Contrast','AgX - Punchy'):
     try:sc.view_settings.look=l;break

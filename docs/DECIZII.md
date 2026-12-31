@@ -40,3 +40,6 @@ Orașul este cel din jurul anului 1984. Excepții: Templul Spaniol apare ca îna
 | 31.12.2026 | Vitrinele caselor cu prăvălie aveau partea de jos acoperită de soclu, în toate zonele | comparația cu fotografiile | soclu scund și ușă până la trotuar |
 | 31.12.2026 | Tramvaiul V54 și Dacia 1300 | fotografii Wikimedia Commons | refăcute; numerele de parc, interiorul și poziția exactă a ușilor sunt presupuse |
 | 31.12.2026 | Cinema Marconi | Wikipedia, ARCEN | refăcut cu turn de colț și litere; restaurare începută în 2026 |
+| 31.12.2026 | Piațetă goală în fața Bisericii Olteni | semnalat de utilizatori; fusese pusă ca să rămână liber unghiul fotografiei interbelice | înlocuită cu o străduță, ca pe planul din 1911, și front de case tipice |
+| 31.12.2026 | Pavaj gol și dungă neagră lângă Sf. Vineri, la întâlnirea a două zone | semnalat de utilizatori | insulă cu case tipice între bulevardul 1848 și Sf. Vineri; iarba din curtea bisericii scoasă din stradă |
+| 31.12.2026 | Zonele se construiesc pe un fir separat (Web Worker) | pagina îngheța cât se construia o zonă | dacă browserul nu îngăduie, se construiește ca înainte |
