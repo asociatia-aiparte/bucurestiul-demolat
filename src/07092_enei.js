@@ -1,8 +1,8 @@
 /* ---------- Biserica Enei și strada ei, în 1976: demolată la 28-30 aprilie 1977, după cutremur ----------
    Biserica urmează fotografiile din 6 mai 1944 (Willy Pragher) și din aprilie 1977 (Radu Ștefănescu); dimensiunile sunt măsurate pe fotografie,
    după înălțimea oamenilor. Străzile și contururile vecinilor vin din OpenStreetMap; blocurile de după 1977 sunt scoase. */
-const REGH=[[-212,-822],[-212,-1112],[228,-1112],[228,-880],[130,-858],[80,-852],[-95,-812]];
-const EN_S=[['BD. N. BĂLCESCU',[[42,-1112],[53,-1083],[69,-1040],[86,-991],[101,-950],[117,-907],[130,-862]],22,3.6],['STR. BISERICA ENEI',[[43,-924],[43,-936],[37,-954],[27,-965],[-38,-993],[-60,-1003],[-102,-1021],[-138,-1036]],7,2.2],['STR. ACADEMIEI',[[-97,-816],[-102,-868],[-104,-890],[-106,-945],[-112,-982],[-130,-1022],[-140,-1040],[-178,-1076]],8,2.3],['STR. EDGAR QUINET',[[-211,-840],[-160,-855],[-103,-876],[-5,-910],[43,-926]],7,2.2]];
+const REGH=[[-212,-822],[-212,-1112],[228,-1112],[228,-868],[186,-860],[100,-838],[-60,-798],[-118,-784],[-140,-790]];
+const EN_S=[['BD. N. BĂLCESCU',[[42,-1112],[53,-1083],[69,-1040],[86,-991],[101,-950],[117,-907],[130,-862]],22,3.6],['STR. BISERICA ENEI',[[43,-924],[43,-936],[37,-954],[27,-965],[-38,-993],[-60,-1003],[-102,-1021],[-138,-1036]],7,2.2],['STR. ACADEMIEI',[[-97,-816],[-102,-868],[-104,-890],[-106,-945],[-112,-982],[-130,-1022],[-140,-1040],[-178,-1076]],8,2.3],['BD. REPUBLICII',[[-128,-795],[-85.4,-805.6],[94.6,-850.6],[182,-872]],15,3.4],['STR. EDGAR QUINET',[[-211,-840],[-160,-855],[-103,-876],[-5,-910],[43,-926]],7,2.2]];
 // arcadă oarbă brâncovenească: pilaștri rotunzi legați prin arce, panoul rămâne în spate
 function arcOarbe(k,x0,x1,n,y0,ys,m='stAlb',r=.055){const w=(x1-x0)/n;for(let i=0;i<=n;i++)k.lathe(m,[[r*1.5,y0],[r*1.5,y0+.1],[r,y0+.14],[r,ys-.1],[r*1.6,ys-.04],[r*1.6,ys+.02]],x0+i*w,0,.02,7);for(let i=0;i<n;i++){const R=w/2;k.arc(m,x0+(i+.5)*w,ys,[[R-r,0],[R-r,.05],[R,.085],[R+r*.6,.05],[R+r*.6,0]].reverse(),0,Math.PI,12)}}
 // brâu cu zimți: ciubuc, două rânduri de cărămizi în colț, ciubuc
@@ -43,13 +43,11 @@ function enei(){const s0=seed;seed=1977;const W=world('foto');W.slab('trotuar',R
   // curtea bisericii: pământ bătut și câțiva pomi
   {const p=[[-64,-1011.5],[-29,-996.5],[-6,-988],[-3,-1008],[8,-1016],[0,-1030],[-8,-1050],[-12,-1066],[-50,-1058],[-62,-1056],[-78,-1022]];W.slab('curte',p,-.05,.16);
    W.slab('curte',[[-58,-966],[-64,-949],[-52,-926],[-34,-921],[15,-937],[30,-934],[31,-954],[24,-960],[-38,-986.5],[-58,-995]],-.05,.16);
-   // gardul Institutului spre strada Biserica Enei și căsuțele din spatele bisericii, ca în fotografia demolării
-   for(const [a,b] of [[[-24,-980.5],[-8,-973.6]],[[-1,-970.6],[24,-960]]]){const L=Math.hypot(b[0]-a[0],b[1]-a[1]),u=[(b[0]-a[0])/L,(b[1]-a[1])/L];gardU(new K((X,Y,Z)=>[a[0]+u[0]*X-u[1]*Z,Y+.14,a[1]+u[1]*X+u[0]*Z],'context'),L,0)}
+   // căsuțele din spatele bisericii, ca în fotografia demolării
    for(const [x,z,t,w,d,T] of [[-34,-1040,.4,11,8,0],[-52,-1047,.42,9,8,0],[-19,-1051,-1.2,9,7,0]]){const k=new K((X,Y,Z)=>[x+Math.cos(t)*X-Math.sin(t)*Z,Y+.14,z+Math.sin(t)*X+Math.cos(t)*Z],'context');casaU(k,w,d,T,{});uocK(k,0,w,-d,.3)}}
   const F=bisEnei();
   // vecinii: [contur, niveluri, înălțime, culoare, opțiuni]
-  const V=[[[[-92,-871],[-51,-886],[4,-907],[43,-919],[80,-930],[96,-899],[80,-867],[20,-878],[-43,-852],[-90,-838]],3,17,'casa2',{t:'Universitatea',sp:3.6,w:1.5,wh:2.8,orn:1}],
-   [[[-66,-907],[-63,-899],[20,-927],[14,-937],[-35,-920]],3,15.5,'casa1',{t:'Institutul de Arhitectură „Ion Mincu”',sp:3.4,w:1.4,wh:2.6,orn:1,r:'olane'}],
+  const V=[[[[-66,-907],[-63,-899],[20,-927],[14,-937],[-35,-920]],3,15.5,'casa1',{sp:3.4,w:1.4,wh:2.6,orn:0,flat:1}],
    [[[-83,-915],[-107,-982],[-77,-993],[-70,-978],[-86,-971],[-68,-917]],4,18,'casa3',{sp:3.2,w:1.5,flat:1}],
    [[[-124,-959],[-114,-961],[-121,-982],[-134,-1007],[-157,-991],[-159,-974],[-136,-980],[-133,-961]],6,21,'casa4',{t:'Hotel Muntenia',shop:1,sp:3.1}],
    [[[-148,-1068],[-102,-1080],[-95,-1054],[-97,-1034],[-124,-1046]],9,31,'casa3',{t:'Hotel Union',shop:1,sp:3,flat:1}],
@@ -66,12 +64,11 @@ function enei(){const s0=seed;seed=1977;const W=world('foto');W.slab('trotuar',R
   {const p=[[1,-1006],[9,-987],[40,-999],[46,-1004],[47,-1011],[43,-1022],[12,-1012]];blocB(p,{h:36,fl:11,m:'casa1',balc:.35});REPERE.push({t:'Blocul Dunărea, prăbușit la cutremurul din 1977',c:0,p:[25,41,-1004]});UOC.push([25,-1004,[[1,-987],[47,-987],[1,-1022],[47,-1022]]])}
   // biserica Sf. Nicolae din strada Academiei
   bisSimpla('Biserica Sf. Nicolae, strada Academiei (există)',[-111,-998.5],-.36,{W:3.9,L:17,H:6.6,m:'stAlb',ac:'olane',t:[[0,-7,1.7,4.4,1.6,'br','stAlb']]});
-  // Hotelul Intercontinental, plan în trei lobi concavi, 1970; Teatrul Național, cu fațada de dinainte de 1983
-  {const c=[141,-1024],p=[];for(let i=0;i<3;i++){const t=-.35+i*2.0944,u=[Math.cos(t),Math.sin(t)],n=[-u[1],u[0]];for(const s of [-1,1])p.push([c[0]+u[0]*29+n[0]*s*7.4,c[1]+u[1]*29+n[1]*s*7.4]);const v=[Math.cos(t+1.0472),Math.sin(t+1.0472)],w=[-v[1],v[0]];for(const s of [-1,0,1])p.push([c[0]+v[0]*(s?13.2:11.2)+w[0]*s*6.2,c[1]+v[1]*(s?13.2:11.2)+w[1]*s*6.2])}blocB(p,{h:77,fl:22,m:'stAlb',balc:.9});REPERE.push({t:'Hotelul Intercontinental, 1970 (există)',c:4,p:[c[0],82,c[1]]});UOC.push([...c,[[112,-996],[170,-996],[112,-1052],[170,-1052]]])}
+  universitatea();arhitectura();intercontinental();
   {const p=[[222,-1028],[204,-1018],[185,-1003],[193,-972],[206,-946],[222,-948]];casaO(p,{h:24,fl:4,m:'stAlb',sp:5,w:2.6,wh:3.6,orn:0,flat:1,c:'releveu'},[p]);REPERE.push({t:'Teatrul Național (există, mult schimbat)',c:4,p:[204,30,-985]});UOC.push([204,-985,[[185,-946],[222,-946],[185,-1028],[222,-1028]]])}
   // pomi, oameni, mașini, stâlpi
   const L_=(P,s,o)=>{const e=pe(P,Math.max(.0001,Math.min(.9999,s/lun(P))));return[[e.p[0]-e.u[1]*o,e.p[1]+e.u[0]*o],e]};
-  for(const [x,z,s] of [[-20,-1000,1],[-13,-1008,.9],[-66,-1020,1.05],[-60,-1036,.9],[-42,-1032,1.1],[-20,-1026,.85],[-20,-945,1.1],[2,-948,.95],[-45,-960,1.05],[-30,-972,.9]]){treeP('platan',733,'foios');new K((X,Y,Z)=>[x+X,Y,z+Z],'context').inst('platan',()=>{},0,.1,0,s,s*1.15,s)}
+  for(const [x,z,s] of [[-20,-1000,1],[-13,-1008,.9],[-66,-1020,1.05],[-60,-1036,.9],[-42,-1032,1.1],[-20,-1026,.85]]){treeP('platan',733,'foios');new K((X,Y,Z)=>[x+X,Y,z+Z],'context').inst('platan',()=>{},0,.1,0,s,s*1.15,s)}
   const liberP=p=>!UOC.some(r=>Math.abs(r[0]-p[0])<60&&Math.abs(r[1]-p[1])<60&&inP(p[0],p[1],[r[2][0],r[2][1],r[2][3],r[2][2]]));
   for(const o of [-14.2,14.2])for(let s=10;s<lun(EN_S[0][1])-6;s+=11){const [p]=L_(EN_S[0][1],s,o);if(!liberP(p)||EN_S.slice(1).some(q=>{for(let t=0;t<=1;t+=.02){const e=pe(q[1],Math.min(.999,t));if(Math.hypot(e.p[0]-p[0],e.p[1]-p[1])<q[2]/2+2)return true}return false}))continue;const n='pom'+Math.floor(rnd()*3);treeP(n,101+n.charCodeAt(3)*37,'foios');const s1=.7+rnd()*.2;new K((X,Y,Z)=>[p[0]+X,Y,p[1]+Z],'context').inst(n,()=>{},0,.1,0,s1,s1,s1)}
   EN_S.forEach(([n,P,w,h],i)=>{const L=lun(P);for(let s=14;s<L-10;s+=i?26+rnd()*30:9+rnd()*14){const d=rnd()<.5?1:-1,[p,e]=L_(P,s,d*(i?w/2-1.05:2.2+rnd()*6.5)),c=['dac1','dac2','dac3','dac4','dac5'][Math.floor(rnd()*5)];atH(p,e.a+(d>0?0:Math.PI)+Math.PI,'context',.03).inst('dacia_'+c,q=>daciaG(q,c,0),0,.12,0)}
