@@ -36,6 +36,7 @@ jobs:
           LFTP_PASSWORD: ${{ secrets.FTP_PASS }}
           DOSAR: ${{ secrets.FTP_DIR }}
           CHEIE: ${{ secrets.FTP_HOSTKEY }}
+          NUME_SERVER: 'de-completat'
           PROTOCOL: ${{ vars.FTP_PROTOCOL || 'ftps' }}
         run: |
           for v in HOST:FTP_HOST UTILIZATOR:FTP_USER LFTP_PASSWORD:FTP_PASS DOSAR:FTP_DIR; do n="${v%%:*}"; [ -n "${!n}" ] && echo "${v##*:}: completat" || echo "::warning::Lipsește secretul ${v##*:}"; done
@@ -64,9 +65,14 @@ jobs:
                   for ip in $(getent ahostsv4 "$n" | awk '{print $1}' | sort -u); do grep -qxF "$ip" <<<"$IPS" && GASIT=$n; done
                   [ -n "$GASIT" ] && break
                 done
-                if [ -n "$GASIT" ]; then HOST=$GASIT; echo "Am găsit numele din certificat."; else echo "::warning::Nu am găsit un nume potrivit în certificat."; fi
+                if [ -n "$GASIT" ]; then HOST=$GASIT; echo "Am găsit numele din certificat."; else
+                  # altfel: certificatul trebuie să fie valabil și emis exact pe numele știute ale serverului (amprenta lor e mai jos)
+                  NUME=$(openssl x509 -noout -ext subjectAltName <<<"$CERT" | grep -o 'DNS:[^, ]*' | sort | sha256sum | cut -c1-40)
+                  echo "Amprenta numelor din certificat: $NUME"
+                  [ "$NUME" = "$NUME_SERVER" ] && FARA_NUME='set ssl:check-hostname false;'
+                fi
               fi
-              URL="ftp://$HOST"; SET='set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate true;' ;;
+              URL="ftp://$HOST"; SET='set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate true;'"${FARA_NUME:-}" ;;
             ftp)
               echo "::warning::FTP simplu: parola circulă necriptată. Folosește un cont cu acces numai la dosarul site-ului."
               URL="ftp://$HOST"; SET='set ftp:ssl-allow false;' ;;
