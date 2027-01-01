@@ -49,6 +49,23 @@ jobs:
               mkdir -p ~/.ssh && printf '%s\n' "$CHEIE" > ~/.ssh/known_hosts
               URL="sftp://$HOST"; SET='set sftp:connect-program "ssh -a -x -o StrictHostKeyChecking=yes";' ;;
             ftps)
+              # la găzduirea partajată certificatul e emis pe numele serverului, nu pe domeniul clientului;
+              # căutăm un nume din certificat care duce la aceeași adresă IP și îl folosim, cu verificarea completă păstrată
+              IPS=$(getent ahostsv4 "$HOST" | awk '{print $1}' | sort -u)
+              CERT=$(timeout 25 openssl s_client -starttls ftp -connect "$HOST:21" -servername "$HOST" </dev/null 2>/dev/null | openssl x509 2>/dev/null || true)
+              if [ -n "$CERT" ] && ! openssl x509 -noout -checkhost "$HOST" <<<"$CERT" | grep -q "does match"; then
+                echo "Certificatul este pe alt nume; caut numele serverului."
+                CAND=$(openssl x509 -noout -ext subjectAltName <<<"$CERT" | grep -o 'DNS:[^, ]*' | cut -d: -f2 | grep -v '^\*' || true)
+                for ip in $IPS; do CAND="$CAND $(getent hosts "$ip" | awk '{for(i=2;i<=NF;i++)print $i}')"; done
+                GASIT=
+                for n in $CAND; do
+                  echo "::add-mask::$n"
+                  openssl x509 -noout -checkhost "$n" <<<"$CERT" | grep -q "does match" || continue
+                  for ip in $(getent ahostsv4 "$n" | awk '{print $1}' | sort -u); do grep -qxF "$ip" <<<"$IPS" && GASIT=$n; done
+                  [ -n "$GASIT" ] && break
+                done
+                if [ -n "$GASIT" ]; then HOST=$GASIT; echo "Am găsit numele din certificat."; else echo "::warning::Nu am găsit un nume potrivit în certificat."; fi
+              fi
               URL="ftp://$HOST"; SET='set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate true;' ;;
             ftp)
               echo "::warning::FTP simplu: parola circulă necriptată. Folosește un cont cu acces numai la dosarul site-ului."
