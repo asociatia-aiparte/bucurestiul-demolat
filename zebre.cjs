@@ -1,0 +1,4 @@
+// Calculează o dată trecerile de pietoni (căutarea dura 47 s din 53) și le scrie în src/07049_zebre.js. Se rulează iar dacă se schimbă cvartalele din Piața Unirii.
+const fs=require('fs'),T=require('three');const S=fs.readdirSync('src').filter(f=>/^0.*\.js$/.test(f)&&f!=='07049_zebre.js').sort().map(f=>fs.readFileSync('src/'+f,'utf8')).join('').replace('const zr=ZEBRE[','const zr=null&&ZEBRE[').replace('/*ZEBRE*/','(globalThis.__Z??={})[A+"|"+B]=m?[...m.k,...m.u,m.f,m.h].map(v=>+v.toFixed(3)):0;').replace(/^/,'');
+fs.writeFileSync('zebre_tmp.cjs',S.replace('ZEBRE[A+"|"+B]','0'));require('./zebre_tmp.cjs')(T,4,0);fs.unlinkSync('zebre_tmp.cjs');
+fs.writeFileSync('src/07049_zebre.js','/* trecerile de pietoni, calculate de zebre.cjs: [x,z,ux,uz,față,spate] */\nconst ZEBRE='+JSON.stringify(globalThis.__Z)+';\n');console.log(Object.keys(globalThis.__Z).length,'treceri')
