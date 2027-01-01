@@ -54,5 +54,23 @@ jobs:
               URL="ftp://$HOST"; SET='set ftp:ssl-allow false;' ;;
             *) echo "::error::FTP_PROTOCOL trebuie să fie sftp, ftps sau ftp."; exit 1 ;;
           esac
-          # nu șterge nimic de pe server; index.html se urcă ultimul, ca pagina să nu ceară fișiere care lipsesc
-          lftp --env-password -u "$UTILIZATOR" "$URL" -e "set cmd:fail-exit true; set net:max-retries 3; set net:timeout 30; $SET mirror -R --parallel=4 --exclude-glob index.html pub '$DOSAR'; put -O '$DOSAR' pub/index.html; bye"
+          conecteaza() { timeout "$1" lftp --env-password -u "$UTILIZATOR" "$URL" -e "set cmd:fail-exit true; set net:max-retries 2; set net:timeout 20; set net:reconnect-interval-base 3; $SET $2; bye"; }
+          # 1. conexiunea; jurnalul este public, așa că nu se scriu numele fișierelor de pe server
+          if ! conecteaza 90 "cls -1 /" > /tmp/radacina.txt 2> /tmp/eroare.txt; then
+            sed -e "s/$UTILIZATOR/***/g" /tmp/eroare.txt | tail -3
+            echo "::error::Nu m-am putut conecta la server."; exit 1
+          fi
+          echo "Conexiunea merge ($PROTOCOL)."
+          # 2. dosarul: dacă există un index.html care nu e al acestui site, ne oprim
+          conecteaza 90 "mkdir -p -f '$DOSAR'" >/dev/null 2>&1 || true
+          if ! conecteaza 90 "cd '$DOSAR'; cls -1" > /tmp/dosar.txt 2> /tmp/eroare.txt; then
+            echo "::error::Conexiunea merge, dar dosarul din FTP_DIR nu poate fi deschis."; exit 1
+          fi
+          echo "Dosarul are $(wc -l < /tmp/dosar.txt) intrări."
+          if grep -qiE '(^|/)index\.(html?|php)$' /tmp/dosar.txt; then
+            rm -f /tmp/index_vechi; conecteaza 90 "cd '$DOSAR'; get index.html -o /tmp/index_vechi" >/dev/null 2>&1 || true
+            grep -q 'Bucureștiul demolat' /tmp/index_vechi 2>/dev/null || { echo "::error::În dosarul din FTP_DIR este deja alt site. Nu am urcat nimic. Alege un dosar gol."; exit 1; }
+          fi
+          # 3. urcarea: nu șterge nimic de pe server; index.html se urcă ultimul, ca pagina să nu ceară fișiere care lipsesc
+          conecteaza 1500 "mirror -R --parallel=3 --exclude-glob index.html pub '$DOSAR'; put -O '$DOSAR' pub/index.html"
+          echo "Site-ul este urcat: $(find pub -type f | wc -l) fișiere."
