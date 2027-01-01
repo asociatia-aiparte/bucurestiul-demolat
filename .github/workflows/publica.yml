@@ -23,6 +23,7 @@ jobs:
           persist-credentials: false
       - name: Asamblează site-ul
         run: |
+          cat src/0*.js > site/model.js && node --check site/model.js
           bash asam.sh
           cp pachet_extra/manifest.webmanifest pachet_extra/sw.js pachet_extra/icon-192.png pachet_extra/icon-512.png pub/
           sed -i "s/__VER__/$(date +%Y%m%d%H%M)/" pub/sw.js
