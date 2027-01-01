@@ -30,6 +30,11 @@ jobs:
           V=$(cat pub/*.js | sha256sum | cut -c1-10)
           sed -i -E "s#src=\"(locuri|surse|config|miniaturi|zone|app)\.js\"#src=\"\1.js?v=$V\"#g" pub/index.html
           sed -i -E "s#'(\./)?(look|model|vechi19|istorii|viewer)\.js'#'\1\2.js?v=$V'#g" pub/app.js
+          # la fel pentru imagini: adresa se schimbă doar când se schimbă imaginile
+          VI=$(cat pub/randari/* pub/*.png | sha256sum | cut -c1-10)
+          sed -i -E "s#(randari/[A-Za-z0-9_\$\{\}.-]+\.jpg)#\1?v=$VI#g; s#('piata'\}\.jpg)#\1?v=$VI#g" pub/app.js pub/index.html
+          sed -i -E "s#(pasi|harta)\.png#\1.png?v=$VI#g; s#\+q\.f\+'\.png'#+q.f+'.png?v=$VI'#g" pub/app.js pub/viewer.js
+          node --check --input-type=module < pub/viewer.js
           node --check pub/app.js && test "$(grep -o "js?v=$V" pub/index.html | wc -l)" = 6
           test -s pub/index.html && test -s pub/model.js && test -s pub/zone.js
       - name: Urcă fișierele
