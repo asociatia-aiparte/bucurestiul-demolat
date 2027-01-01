@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-128 de locuri, 375 de trimiteri la surse și 268 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+129 de locuri, 378 de trimiteri la surse și 269 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -3103,6 +3103,42 @@ Turnul de deasupra porții incintei mari, pe latura de vest. A dispărut în dem
 <a id="1848"></a>
 
 ## Bulevardul 1848
+
+### Judecătoria din Piața Sf. Vineri
+
+Clădire publică din mijlocul Pieței Sfânta Vineri: școală comunală, apoi Primăria Sectorului II Negru și Judecătoria Sectorului 3. A fost demolată în 1986-1987.
+
+- **Proprietar în interbelic:** Primăria Sectorului II Negru
+- **Adresă:** Piața Sfânta Vineri
+- **Demolat:** 1986-1987
+- **Azi pe loc:** carosabil, spațiu verde și o parte din complexul „Unirea”
+
+**Construcția.** Nu am găsit anul construcției și nici arhitectul. Pe harta din 1927 clădirea apare cu numele Școala Mixtă Comunală, în mijlocul unui spațiu verde. <sup>p27</sup>
+
+**Evoluția.** Între războaie a fost sediul Primăriei Sectorului II Negru. După război a devenit judecătorie, pentru raionul Tudor Vladimirescu, apoi pentru sectorul 4 și sectorul 3. <sup>s1</sup>
+
+**Povești.** Se vedea din orice colț al pieței. Chiar lângă ea era stația unde tramvaiele făceau bucla de întoarcere. <sup>s1, s2</sup>
+
+**Demolarea.** A dispărut în 1986 sau 1987, odată cu mare parte din piață. Pe loc sunt azi „Circul foamei”, carosabil și un spațiu verde cu un monument. <sup>s1, s2</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Un articol din 2014 dă demolarea în 1986, iar unul din 2022 în 1987.
+
+<details><summary>Surse</summary>
+
+- `s1` [Piața Sfânta Vineri, ieri și azi](https://bucurestiivechisinoi.ro/2014/04/piata-sfanta-vineri-ieri-si-azi/), Bucureștii Vechi și Noi, 2014
+- `s2` [Clădirea dispărută în care funcționa Judecătoria Sectorului 3](https://bucurestiivechisinoi.ro/2022/11/cladirea-disparuta-in-care-functiona-judecatoria-sectorului-3/), Cartierul Evreiesc, pe Bucureștii Vechi și Noi, 2022
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Judecătoria, cu stația de tramvai în stânga](https://bucurestiivechisinoi.ro/2022/11/cladirea-disparuta-in-care-functiona-judecatoria-sectorului-3/), colecția Mihai Oroveanu, anii 1980
+
+</details>
+
 
 ### Biserica Sfânta Vineri-Herasca
 

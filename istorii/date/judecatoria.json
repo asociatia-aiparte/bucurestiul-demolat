@@ -1,0 +1,94 @@
+{
+ "id": "judecatoria",
+ "nume": "Judecătoria din Piața Sf. Vineri",
+ "rezumat": "Clădire publică din mijlocul Pieței Sfânta Vineri: școală comunală, apoi Primăria Sectorului II Negru și Judecătoria Sectorului 3. A fost demolată în 1986-1987.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul construcției și nici arhitectul. Pe harta din 1927 clădirea apare cu numele Școala Mixtă Comunală, în mijlocul unui spațiu verde.",
+   "surse": [
+    "p27"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Între războaie a fost sediul Primăriei Sectorului II Negru. După război a devenit judecătorie, pentru raionul Tudor Vladimirescu, apoi pentru sectorul 4 și sectorul 3.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Se vedea din orice colț al pieței. Chiar lângă ea era stația unde tramvaiele făceau bucla de întoarcere.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A dispărut în 1986 sau 1987, odată cu mare parte din piață. Pe loc sunt azi „Circul foamei”, carosabil și un spațiu verde cu un monument.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "Primăria Sectorului II Negru",
+  "adresa": "Piața Sfânta Vineri",
+  "an_demolare": "1986-1987",
+  "azi_pe_loc": "carosabil, spațiu verde și o parte din complexul „Unirea”"
+ },
+ "contradictii": [
+  "Un articol din 2014 dă demolarea în 1986, iar unul din 2022 în 1987."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Piața Sfânta Vineri, ieri și azi",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2014",
+   "url": "https://bucurestiivechisinoi.ro/2014/04/piata-sfanta-vineri-ieri-si-azi/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Clădirea dispărută în care funcționa Judecătoria Sectorului 3",
+   "autor": "Cartierul Evreiesc, pe Bucureștii Vechi și Noi",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/11/cladirea-disparuta-in-care-functiona-judecatoria-sectorului-3/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2022/11/cladirea-disparuta-in-care-functiona-judecatoria-sectorului-3/",
+   "descriere": "Judecătoria, cu stația de tramvai în stânga",
+   "autor": "colecția Mihai Oroveanu",
+   "an": "anii 1980",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}
