@@ -34,7 +34,7 @@
   },
   {
    "titlu": "Ce nu se știe",
-   "text": "Nu am găsit în sursele citite arhitectul și numărul de locuri.",
+   "text": "Nu am găsit în sursele citite arhitectul și numărul de locuri. Nu am găsit nicio fotografie cu ușa de intrare.",
    "surse": [
     "s1"
    ]
@@ -130,6 +130,15 @@
     "in_randare": "Ornamente mici, fără stele vizibile",
     "imagine": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_January_1941.jpg",
     "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Intrarea",
+    "in_fotografie": "Peretele de la stradă nu are ușă; în stânga clădirii este o poartă cu stâlpi, care dă în curte.",
+    "in_randare": "În locul porții era un gard și nu se vedea nicio ușă.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/52/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_1900.jpg",
+    "stare": "rezolvat",
+    "nota": "poarta urmează fotografia; ușa din curte și portalul din spate sunt deduse"
    }
   ]
  }

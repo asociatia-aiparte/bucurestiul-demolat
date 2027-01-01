@@ -1890,7 +1890,7 @@ Sinagogă din strada Bravilor 4, în Căuzași, numită după rabinul Malbim. A 
 
 **Demolarea.** A fost dărâmată în 1987, odată cu Templul Spaniol Mic, ca să facă loc bulevardului Unirii. <sup>s1</sup>
 
-**Ce nu se știe.** Nu am găsit în sursele citite arhitectul și numărul de locuri. <sup>s1</sup>
+**Ce nu se știe.** Nu am găsit în sursele citite arhitectul și numărul de locuri. Nu am găsit nicio fotografie cu ușa de intrare. <sup>s1</sup>
 
 **Unde sursele nu se potrivesc**
 
