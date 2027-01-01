@@ -75,7 +75,7 @@ const SCR={},scr=src=>SCR[src]||=new Promise((ok,nu)=>{const s=document.createEl
 let calit='';try{calit=localStorage.getItem('calitate3d')||''}catch{}
 // la prima deschidere spunem că modelul este greu și lăsăm omul să aleagă
 // timpul de construcție, în secunde pe un procesor cu viteza 1, măsurat pe fiecare zonă; se scalează cu viteza aparatului, apoi se înlocuiește cu timpii lui reali
-const TREF={baza:[8.2,9.8],uranus:[14.5,15.5],dudesti:[5.6,6],est:[4.8,5.2],sud:[3,3.3],mos:[2.8,3],gri:[2.4,2.6],enei:[2.2,2.4],cal:[2.9,3.1],vac:[1.3,1.4],obo:[4.6,4.9]};let VIT=0;
+const TREF={baza:[7.2,8.3],uranus:[11,12],dudesti:[5.2,5.5],est:[3.9,4.3],sud:[2.4,2.7],mos:[2.2,2.4],gri:[1.9,2.1],enei:[1.7,1.9],cal:[2.3,2.5],vac:[1.1,1.2],obo:[3.4,3.7]};let VIT=0;
 const citeste=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 function viteza(){if(VIT)return VIT;const proba=()=>{const t=performance.now();let s=0;for(let r=0;r<6;r++){const M=new Map(),A=[];for(let i=0;i<9000;i++){const o={x:Math.sin(i*.37+r),y:Math.cos(i*.11),z:i%97};A.push(o);M.set(i%3001+'_'+r,o)}const f=new Float32Array(27000);A.forEach((o,i)=>{const l=Math.hypot(o.x,o.y,o.z)||1;f[i*3]=o.x/l;f[i*3+1]=o.y/l;f[i*3+2]=o.z/l});s+=f[r*7]+M.size}return performance.now()-t+(s?0:1)};proba();return VIT=Math.min(6,Math.max(.25,Math.min(proba(),proba(),proba())/PROBA))}
 const PROBA=7;
