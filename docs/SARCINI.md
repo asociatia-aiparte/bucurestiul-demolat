@@ -146,14 +146,12 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Casa de pe Minotaurului 34 `minotaurului`
 
-- [ ] **mare**: Forma acoperișului. În fotografie: Acoperiș scund în mai multe ape, din tablă, cu două coșuri. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg)
 - [ ] **medie**: Fereastra de pe latura laterală. În fotografie: Latura din stânga are o fereastră înaltă încadrată. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg)
 - [ ] **medie**: Streașina cu console. În fotografie: Console de lemn pe ambele laturi vizibile. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg)
 - [ ] **mica**: Ferestrele de demisol. În fotografie: Ferestruică de demisol la bază, în stânga. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg)
 
 ### Calea Rahovei 122 `rahovei`
 
-- [ ] **mare**: Clădirea cu prăvălii nu se regăsește. În fotografie: În dreapta, o clădire lungă cu etaj, parter plin de uși de prăvălii, fațadă cu bosaje și balcon mic de piatră. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-12.jpg)
 - [ ] **medie**: Lățimea străzii. În fotografie: Stradă îngustă, cu clădiri apropiate pe ambele părți. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-12.jpg)
 
 ### Piața Puișor `puisor`
@@ -206,7 +204,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Palatul Bragadiru `bragadiru`
 
-- [ ] **mare**: Lipsește pavilionul central marcat. În fotografie: Travee centrală ieșită, cu arc mare, balcon, statui în nișe și două frontoane decorate deasupra. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_%28Romania%29.jpg)
 - [ ] **medie**: Cupola de la capăt nu se vede în cadru. În fotografie: Cupolă mare pe tambur la capătul șirului, dominantă. [fotografia](https://upload.wikimedia.org/wikipedia/commons/1/12/Old_photo_of_Palatul_Bragadiru%2C_Bucharest.jpg)
 - [ ] **medie**: Parterul. În fotografie: Uși și vitrine înalte de lemn, între pilaștri, cu chei de boltă sculptate. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_%28Romania%29.jpg)
 - [ ] **medie**: Relația cu strada și firma de pe fațadă. În fotografie: Fațada stă direct pe trotuarul Căii Rahovei, fără firma „Casa de cultură”. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_%28Romania%29.jpg)
@@ -248,7 +245,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Biserica Sf. Nicolae-Sârbi `sarbi`
 
-- [ ] **mare**: Lipsește lanterna de pe turla mare. În fotografie: Deasupra cupolei este o lanternă înaltă și subțire, cu cupoletă și cruce. [fotografia](https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-sf-nicolae-sarbi-din-bucuresti-1312.jpg)
 - [ ] **medie**: Gardul și strada din spatele altarului. În fotografie: Gard cu soclu și grilaj, trotuar și linii de tramvai. [fotografia](https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-sf-nicolae-sarbi-din-bucuresti-1312.jpg)
 - [ ] **mica**: Fațada cu ferestre în stea nu apare în randare. În fotografie: Fronton, trei ferestre în stea și intrare arcuită. [fotografia](https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-sfantul-nicolae-sarbi/biserica-sf-nicolae-sarbi-din-bucuresti-1310.html)
 
@@ -268,7 +264,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Librăria Anton Pann `pann`
 
-- [ ] **mare**: Lipsește forma rotunjită. În fotografie: Fațada se curbează continuu, cu brâie și balcoane rotunde pe etaje. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/05/8-foto-03-e1298409584647.jpg)
 - [ ] **medie**: Aticul curb de deasupra. În fotografie: Atic rotunjit cu fereastră ovală pe colț. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/05/8-foto-03-e1298409584647.jpg)
 
 ## Calea Dudești
@@ -343,7 +338,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Vila de la Theodor Speranția 80 `vila80`
 
-- [ ] **mare**: Acoperișul are altă formă. În fotografie: Acoperiș în mai multe ape, cu două lucarne și două coșuri. [fotografia](https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg)
 - [ ] **medie**: Lipsește bradul. În fotografie: Brad înalt lângă casă. [fotografia](https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg)
 - [ ] **mica**: Gardul. În fotografie: Gard de plasă turcoaz. [fotografia](https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg)
 
@@ -381,7 +375,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### La Vulturul de Mare cu Peștele în Ghiare `vulturul`
 
-- [ ] **mare**: Lipsesc cele două frontoane curbe de pe fațade. În fotografie: Câte un fronton mare, rotunjit, pe fiecare latură, vizibil și azi. [fotografia](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHSxhQeg0hpV6lKFWnHFdKGiyMi386pz-fjTlBkNWt2tti7NqkXhHy5DXrQKN0H-e1YEIh7XVwnwmxsiiYciyhU-HOgJFulfBitMkoBXkqPP-3RH8M6AbghbbWCbex30kJgJIMf_aUKfwM/s1600/1928++ian-mai+1928%255D-casa-langhaus-baratiei-clejan-ilustratia-1928.JPG)
 - [ ] **medie**: Cupola are altă formă și culoare. În fotografie: Cupolă rotunjită, închisă la culoare (brun-roșcat azi), cu lanternă mică și catarg subțire. [fotografia](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifKwJpJZgDQVQXq3TtLREp61hcaBzfLnbUcRaR3IvLq_bi-AgLwUaD88faZt6Q0dUtIfMm9VDe8720qk1zh5ssNiWpwJkyce0kwQe9EytgQNFEgeZT38yNpMl-Cx5pCQIA2gnIr8hngM6G/s1600/2017+Vulturul+de+Mare+2017+2.jpg)
 - [ ] **medie**: Etajele de sus sunt împărțite altfel. În fotografie: Două rânduri de ferestre înalte, cornișă cu balustradă, apoi un rând de ferestre mici sub mansardă. [fotografia](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHSxhQeg0hpV6lKFWnHFdKGiyMi386pz-fjTlBkNWt2tti7NqkXhHy5DXrQKN0H-e1YEIh7XVwnwmxsiiYciyhU-HOgJFulfBitMkoBXkqPP-3RH8M6AbghbbWCbex30kJgJIMf_aUKfwM/s1600/1928++ian-mai+1928%255D-casa-langhaus-baratiei-clejan-ilustratia-1928.JPG)
 - [ ] **medie**: Golurile de sub cupolă sunt prea mari. În fotografie: Ferestre mici arcuite și lucarne rotunde. [fotografia](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifKwJpJZgDQVQXq3TtLREp61hcaBzfLnbUcRaR3IvLq_bi-AgLwUaD88faZt6Q0dUtIfMm9VDe8720qk1zh5ssNiWpwJkyce0kwQe9EytgQNFEgeZT38yNpMl-Cx5pCQIA2gnIr8hngM6G/s1600/2017+Vulturul+de+Mare+2017+2.jpg)
@@ -418,7 +411,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Prăvăliile de la stația lui 21 `mos-21`
 
-- [ ] **mare**: Calcanul ruinat și starea clădirii lipsesc. În fotografie: Calcan triunghiular cu cărămidă dezvelită, tencuială căzută, obloane de lemn. [fotografia](https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg)
 - [ ] **medie**: Blocul din spate are altă siluetă. În fotografie: Bloc îngust cu retrageri și terase la partea de sus. [fotografia](https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg)
 - [ ] **mica**: Lipsesc antenele și coșul de la capăt. În fotografie: Multe antene pe acoperiș. [fotografia](https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg)
 

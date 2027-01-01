@@ -16,4 +16,4 @@ Câmpul `forma` spune ce fel de contur este:
 
 Contururile vin din model. Casele presupuse în model sunt presupuse și aici.
 
-Se refac cu `node contururi.cjs date`, apoi `python3 contururi.py date` (după `bake.cjs` și `bake_x.cjs`).
+Se refac cu `node contururi.cjs date`, `python3 contururi.py date`, apoi `python3 centre.py date` (după `bake.cjs` și `bake_x.cjs`).

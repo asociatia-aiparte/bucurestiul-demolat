@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-123 de locuri, 356 de trimiteri la surse și 260 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+123 de locuri, 357 de trimiteri la surse și 261 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -2086,7 +2086,7 @@ Cea mai mare și mai impunătoare sinagogă a evreilor spanioli din București, 
 
 **Demolarea.** În ianuarie 1941, în timpul rebeliunii, legionarii au jefuit și au incendiat templul. Despre ce a urmat sursele nu se potrivesc. Wikipedia spune că a fost refăcut după război și demolat în 1985 pentru bulevardul Unirii. Radio România Internațional dă demolarea în 1987. <sup>s1, s2, s3, s5</sup>
 
-**Azi.** Zona a intrat în traseul bulevardului Unirii. <sup>s1</sup>
+**Azi.** Zona a intrat în traseul bulevardului Unirii. Planul din 1927 arată templul pe colțul străzilor Negru Vodă și Spaniolă, lângă Cazarma Gardelor Comunale. <sup>s1, s6</sup>
 
 **Unde sursele nu se potrivesc**
 
@@ -2101,6 +2101,7 @@ Cea mai mare și mai impunătoare sinagogă a evreilor spanioli din București, 
 - `s3` [The lost synagogues of Bucharest](https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-lost-synagogues-of-bucharest-id169477.html), Radio România Internațional
 - `s4` [Fotografia exterioară a templului, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grand_Spanish_Temple,_%22Cahal_Grande%22_synagogue,_located_on_12_Negru_Vod%C4%83_Street,_Bucharest.jpg), Mireille Marseille (încărcare)
 - `s5` [Templul evreilor spanioli după incendiu, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Templul_evreilor_spanioli_din_Bucure%C5%9Fti.jpg), 1941
+- `s6` [Harta Bucureștiului din 1927, cu fotografii așezate la locul lor](https://stjur.me/photomap-1927/), stjur.me
 
 </details>
 
@@ -2109,6 +2110,7 @@ Cea mai mare și mai impunătoare sinagogă a evreilor spanioli din București, 
 - [Fațada cu turnuri, porți și grilaj](https://commons.wikimedia.org/wiki/Category:Grand_Spanish_Temple), Mireille Marseille (încărcare), CC0 (după lista proiectului)
 - [Interiorul ars, cu legendă tipărită](https://commons.wikimedia.org/wiki/File:Templul_evreilor_spanioli_din_Bucure%C5%9Fti.jpg), 1941
 - [Interiorul după incendiu](https://commons.wikimedia.org/wiki/Category:Grand_Spanish_Temple), ianuarie 1941
+- [Templul văzut din strada Negru Vodă, cu grilajul, cele trei copertine și corpul scund din stânga](https://stjur.me/photomap-1927/), Federația Comunităților Evreiești, pe harta stjur.me, interbelic
 
 </details>
 
