@@ -20,6 +20,6 @@ for(const l of L.LOC){let b=null;for(const c of C){const d=dist(c.p,l.x,l.y),a=M
 const meta={licenta:'CC BY-SA 4.0',sistem:'WGS84',an_model:'1975-1985, după zonă'};
 const O=process.argv[2];fs.writeFileSync(O+'/locuri.geojson',JSON.stringify({type:'FeatureCollection',...meta,features:F},null,1));
 const G=[];let n=0;for(const c of C)if(c.t==='contur'&&!folosit.has(c)){const k=cen(c.p),g=L.GPS(k[0],k[1]);G.push({type:'Feature',id:++n,properties:{zona:c.z,centru:[+g[0].toFixed(6),+g[1].toFixed(6)],arie_m2:Math.round(Math.abs(arie(c.p)))},geometry:{type:'Polygon',coordinates:inel(c.p)}})}
-fs.writeFileSync(O+'/cladiri.geojson',JSON.stringify({type:'FeatureCollection',...meta,features:G}));
+if(process.argv[4]==='toate')fs.writeFileSync(O+'/cladiri.geojson',JSON.stringify({type:'FeatureCollection',...meta,features:G}));
 const s={};F.forEach(f=>s[f.properties.forma]=(s[f.properties.forma]||0)+1);console.log(F.length,'locuri',s,'|',n,'alte clădiri');console.log('fără contur:',F.filter(f=>f.properties.forma==='punct').map(f=>f.id).join(' '));
 fs.writeFileSync('/tmp/mari.txt',F.filter(f=>f.geometry.type==='Polygon').map(f=>{const c=f.geometry.coordinates[0],X=c.map(a=>a[0]*79480),Y=c.map(a=>a[1]*111200);return f.id+' '+f.properties.forma+' '+Math.round(Math.max(...X)-Math.min(...X))+'x'+Math.round(Math.max(...Y)-Math.min(...Y))}).join('\n'));

@@ -30,7 +30,6 @@ npm start                           # http://127.0.0.1:8124/pub/index.html
 | `bl/` | imaginile fotorealiste, cu Blender Cycles |
 | `date/`, `hm/` | date de intrare: altitudini, contururi din planuri |
 | `date/locuri.geojson` | cele 123 de locuri cu coordonate GPS: centrul și conturul clădirii (WGS84) |
-| `date/cladiri.geojson` | conturul celorlalte clădiri din model, fără casele din Uranus |
 | `site/atlas/` | vederile desenate ale fiecărei zone, din nord, est, sud și vest (`atlas.cjs`) |
 | `istorii/` | istoria fiecărui loc, cu surse și imagini: fișe JSON, tabele CSV și baza de date SQLite; documentul de citit este [docs/ISTORII.md](docs/ISTORII.md). Pagina le citește din `site/istorii.js`, scris de `unelte/pagina_istorii.py` |
 | `docs/` | inventarul surselor, măsurătorile, deciziile, ghidul pentru developeri |
