@@ -159,6 +159,15 @@
     "in_randare": "În randarea spre râu nu apare; vederea arată doar aripa joasă. Nu am putut confirma dacă există în model.",
     "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mihai_Vod%C4%83_Monastery%2C_Bucharest%2C_Romania%2C_during_its_demolition_in_1986.jpg",
     "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Corpurile dintre pavilionul cu arcade și clopotniță",
+    "in_fotografie": "Două corpuri cu etaj leagă pavilionul de clopotniță, iar la piciorul ei e o poartă joasă, în arc.",
+    "in_randare": "Loc gol, iar clopotnița stătea singură, cu circa 13 metri mai la est.",
+    "imagine": "https://commons.wikimedia.org/wiki/File:Mihai_Vod%C4%83_Monastery,_Bucharest,_Romania,_during_its_demolition_in_1986.jpg",
+    "stare": "rezolvat",
+    "nota": "corpurile au fost construite după fotografia din 1986, iar așezarea lor și a clopotniței urmează planul din 1927"
    }
   ]
  }
