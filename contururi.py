@@ -4,7 +4,7 @@ D=sys.argv[1];J=json.load(open(D+'/locuri.geojson'));S=.75
 G={'':(-2060,-740,5787,2480),'v':(1885,2824,428,428),'m':(985,-2400,1240,1784),'g':(-1945,-2215,840,640),'e':(-225,-1125,620,462),'c':(-3240,-800,340,270),'p':(5530,-1950,560,540),'l':(880,-805,2010,640),'o':(345,-2995,2050,745),'r':(-2560,1040,1500,1310),'n':(-5458,-3304,1260,880),'t':(-3560,-3345,810,810),'a':(1775,-445,800,860)}
 PR={'mos':'m','gri':'g','vac':'v','cot':'c','pan':'p','cal':'l','obo':'o','rah':'r','cra':'n'}
 ANS={'clopotnita','arhive','vac-f','vac-t','vac-p','vulturul','arsenal'};T={k:np.isin(np.fromfile('hm/tm'+k,np.uint8).reshape(h,w),(10,11,12)).astype(np.uint8) for k,(x,z,w,h) in G.items()}
-FARA={'grant-pod','splai','dambovita','pod-mihai','pod-hasdeu','stadion','puisor','gradina'};n=0
+FARA={'pompieri','grant-pod','splai','dambovita','pod-mihai','pod-hasdeu','stadion','puisor','gradina'};n=0
 for f in J['features']:
     p=f['properties']
     if f['id'] in FARA:

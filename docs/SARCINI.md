@@ -21,7 +21,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Malul drept al Splaiului `splai`
 
-- [ ] **medie**: Blocul de colț cu balcoane rotunjite (amplasare de verificat). În fotografie: Bloc interbelic înalt, cu colț și balcoane rotunjite și firma „ISVOR”, lângă pod și chei. [fotografia](https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg) Amânat: locul blocului ISVOR nu reiese sigur din fotografie; nu am schimbat clădirea și nu am inventat amplasarea
 - [ ] **mica**: Șinele de tramvai. În fotografie: Tramvaiul trece pe pod și pe chei. [fotografia](https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg) Amânat: fotografia e din 1961, iar traseul șinelor dincolo de pod nu e documentat; în fotografia interbelică a aceluiași pod nu se văd șine
 
 ### Podul Izvor și Dâmbovița `dambovita`
@@ -30,7 +29,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Podul Mihai Vodă `pod-mihai`
 
-- [ ] **medie**: Clădirea cu turn de la capătul podului. În fotografie: Imediat lângă pod, o casă de colț cu turn ascuțit, balcon și firme (farmacie, frizerie). [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2020/04/91804810_3058493744172301_1473631149300383744_o.jpg) Amânat: farmacia Stoenescu, cu turn pe colț, e atestată lângă pod, dar nu știu la ce capăt; nu am așezat-o la întâmplare
 - [ ] **mica**: Felinarele și tramvaiul. În fotografie: Felinare pe trotuar, în fața parapetului; în 1961 trece tramvaiul. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2020/04/91804810_3058493744172301_1473631149300383744_o.jpg) Amânat: felinarele stau pe trotuar, în fața parapetului, ca în fotografia interbelică; șinele nu sunt puse, traseul lor nu e documentat
 
 ### Podul Hasdeu `pod-hasdeu`

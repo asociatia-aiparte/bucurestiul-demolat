@@ -39,7 +39,7 @@ function alexandria(){const A=[-1137,14],B=[-1050,-52],ang=Math.atan2(B[1]-A[1],
     // stâlpii de la margini
     for(const x of xs){k.box(m,x-1,x+1,-4,H+1.4,-1.1,.35);k.box('soclu',x-1.1,x+1.1,-4,1.1,-1,.47);for(const e of [4.1,7.15,H+.3])k.prof('ornament',[[0,0],[.12,.04],[.26,.2],[0,.32]],x-1.1,x+1.1,.35,e);frameBox(k,'ornament',x-.62,x+.62,8.4,12.9,.35,.42,.08);cap3(k,x,H+1.4,2.0,.35);cap3(k,x,H+2.3,1.3,.2)}
     for(let i=0;i<2;i++)k.box('soclu',c-2.6-i*.3,c+2.6+i*.3,-2,.02-i*.12,0,.9+i*.5)}
-  plH('iarba',inset(UD.b.a8_2,4),.34,'foto',8);plH('iarba',[[-1102,-32],[-1122,-47],[-1142,-31],[-1130,-9]],.34,'foto',6);for(const p of [[-1136,-27],[-1128,-38]])UTR.unshift(p);
+  plH('iarba',inset(UD.b.a8_2,4),.34,'foto',8);for(const p of [[-1136,-27],[-1128,-38]])UTR.unshift(p);
   rep3('Cazarma Alexandria, corpul Arsenalului',4,[(A[0]+B[0])/2,(A[1]+B[1])/2],22);
 }
 function antimC(){const m0=[-545,154],an=-.44,F=locH(m0,an,'foto'),X0=-46,X1=46,Z0=-28,Z1=22;

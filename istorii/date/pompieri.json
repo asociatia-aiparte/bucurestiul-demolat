@@ -5,7 +5,7 @@
  "sectiuni": [
   {
    "titlu": "Construcția",
-   "text": "Sculptorul Wladimir Hegel a realizat monumentul în bronz. Banii au venit dintr-o subscripție publică. Dezvelirea a avut loc la 13 septembrie 1901, pe Dealul Arsenalului, iar ultimii supraviețuitori ai luptei au fost decorați atunci.",
+   "text": "Sculptorul Wladimir Hegel a realizat monumentul în bronz. Banii au venit dintr-o subscripție publică. Dezvelirea a avut loc la 13 septembrie 1901, pe Dealul Arsenalului, iar ultimii supraviețuitori ai luptei au fost decorați atunci. O carte poștală de epocă îl arată în spațiul deschis din fața porții Arsenalului.",
    "surse": [
     "s1",
     "s2",
@@ -151,6 +151,15 @@
     "in_randare": "Gard de fier cu stâlpi de piatră în jur.",
     "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg",
     "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Locul monumentului",
+    "in_fotografie": "Stă în spațiul pavat din fața Arsenalului, pe un petic verde cu bordură.",
+    "in_randare": "Era pus într-o curte, printre case, la circa 70 de metri spre nord-est.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png",
+    "stare": "rezolvat",
+    "nota": "semnalat de Andreea; mutat după cartea poștală și planul din 1911"
    }
   ]
  }

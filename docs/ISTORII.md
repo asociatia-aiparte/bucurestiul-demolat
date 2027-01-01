@@ -917,7 +917,7 @@ Monument de bronz și piatră pentru pompierii care au luptat la 13 septembrie 1
 - **Demolat:** 1984 (demontat)
 - **Azi pe loc:** monumentul, reamplasat în 1990
 
-**Construcția.** Sculptorul Wladimir Hegel a realizat monumentul în bronz. Banii au venit dintr-o subscripție publică. Dezvelirea a avut loc la 13 septembrie 1901, pe Dealul Arsenalului, iar ultimii supraviețuitori ai luptei au fost decorați atunci. <sup>s1, s2, s3</sup>
+**Construcția.** Sculptorul Wladimir Hegel a realizat monumentul în bronz. Banii au venit dintr-o subscripție publică. Dezvelirea a avut loc la 13 septembrie 1901, pe Dealul Arsenalului, iar ultimii supraviețuitori ai luptei au fost decorați atunci. O carte poștală de epocă îl arată în spațiul deschis din fața porții Arsenalului. <sup>s1, s2, s3</sup>
 
 **Povești.** În 1848, compania de pompieri a căpitanului Pavel Zăgănescu s-a ciocnit cu trupele otomane comandate de Kerim Pașa. Lupta a pornit pe un pod de lemn peste Dâmbovița și s-a încheiat spre seară cu înfrângerea românilor. În 1860, Cuza a instituit medalia Pro Virtute Militari pentru apărători. În 2008, o firmă de genți de lux a acoperit monumentul cu o valiză uriașă în scop publicitar. Gestul a stârnit un scandal, iar ministrul culturii a cerut rezilierea contractului. <sup>s3, s2, s4</sup>
 
