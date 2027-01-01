@@ -1,34 +1,39 @@
 /* ---------- Două sinagogi din jurul străzii Mămulari, după desenele de fațadă din arhiva Primăriei (publicate de S. Geissbühler, 2010) ----------
-   Sunt modelate numai fațadele desenate; laturile, spatele și culorile sunt deduse. Locul: planul din 1927, pe străzile din 1984. */
+   La Or Chudoș este modelată numai fațada desenată; laturile, spatele și culorile sunt deduse. Fraterna urmează și două fotografii. Locul: planul din 1927, pe străzile din 1984. */
 const SIN_K=(p,a)=>new K((x,y,z)=>[p[0]+Math.cos(a)*x-Math.sin(a)*z,y,p[1]+Math.sin(a)*x+Math.cos(a)*z],'foto');
 const sinUsa=(k,c,w,y0,ys,z=-.22)=>{k.box('lemnInchis',c-w/2,c+w/2,y0,ys,z-.08,z);for(const s of [-1,1]){const x=c+s*w/4;for(const [a,b] of [[.12,.34],[.38,.68],[.72,.96]])frameBox(k,'lemn',x-w/4+.09,x+w/4-.09,y0+(ys-y0)*a,y0+(ys-y0)*b,z,z+.05,.06)}k.box('lemn',c-.04,c+.04,y0,ys,z,z+.07)};
 const sinCorn=(k,a,b,y,d=.4)=>k.prof('ornament',[[0,0],[d*.2,.04],[d*.3,.18],[d*.75,.3],[d,.4],[d,.5],[0,.56]],a,b,0,y);
 const sinStea=(k,c,y,r,z,w=.045)=>{for(const f of [1,-1]){const P=[0,1,2,3].map(i=>{const q=f*Math.PI/2+i*Math.PI*2/3;return[c+Math.cos(q)*r,y+Math.sin(q)*r,z]});k.tube('fier',P,w,3,5)}};
-function fraterna(){const A=-.658,W=15.2,D=14.6,F=SIN_K([532.2,-77.3],A),m='stAlb',g='ornament',H=7.55,X=[1.34,4.53,7.66,10.8,13.9];
-  // fereastra maură: două rânduri de arcade gemene, panou la mijloc, evantai de bolțari deasupra
-  const fer=(k,c)=>{const w=1.5,h=w/2;k.box('geamOp',c-h,c+h,1.1,5.0,-.3,-.26);k.arc('geamOp',c,5.0,[[0,-.28],[h,-.28]].reverse(),0,Math.PI,16);k.box(g,c-.07,c+.07,1.1,5.3,-.26,-.12);k.box(g,c-h,c+h,3.15,3.55,-.26,-.1);for(const s of [-1,1])k.cyl('stAlb',c+s*.36,3.35,-.1,.12,.03,'z',12);k.box(g,c-h,c+h,1.1,1.45,-.26,-.1);
-    for(const s of [-1,1])for(const y of [2.72,4.78]){k.arc(g,c+s*.37,y,[[.28,-.26],[.28,-.12],[.38,-.12],[.38,-.26]].reverse(),0,Math.PI,10);k.box(g,c+s*.37+s*.28-.0,c+s*.37+s*.28+.06*s,y-1.2,y,-.26,-.12)}
-    k.cyl('geamOp',c,5.42,-.24,.17,.03,'z',14);
-    for(let i=0;i<9;i++){const a=(i+.5)*Math.PI/9,d=Math.PI/9*.42,r0=h+.04,r1=h+.42,z=.1,q=(r,t)=>[c+Math.cos(t)*r,5.0+Math.sin(t)*r];k.poly(i%2?'stAlb':'caramida',[q(r0,a-d),q(r1,a-d),q(r1+.08,a),q(r1,a+d),q(r0,a+d)],0,z)}
-    for(const s of [-1,1]){k.box(g,c+s*(h+.14)-.1,c+s*(h+.14)+.1,1.1,4.8,0,.09);k.box(g,c+s*(h+.16)-.17,c+s*(h+.16)+.17,4.8,5.0,0,.15)}k.prof(g,[[0,0],[.1,.03],[.18,.12],[.18,.17],[0,.22]],c-h-.35,c+h+.35,0,.88)};
-  const fata=(k,l,xs)=>{const o=xs.map(c=>({c,w:1.5,y0:1.1,ys:5.0,arch:1}));k.wall(m,0,l,0,H,0,o,.4);for(const c of xs)fer(k,c);
-    // dungile orizontale ale tencuielii
-    for(let y=1.15;y<6.2;y+=.42){let x=0;for(const c of [...xs,99]){const e=Math.min(l,c-1.06);if(e-x>.05)k.box('caramida',x,e,y,y+.17,0,.025);x=c+1.06}}
-    k.box('soclu',0,l,0,.75,-.1,.12);k.prof('soclu',[[.12,0],[.1,.06],[0,.12]],0,l,0,.75);
-    // friza de arcuțe, cornișa și aticul ajurat pe două rânduri
-    const n=Math.round((l-.9)/.52),p=(l-.9)/n;for(let i=0;i<n;i++){const c=.45+(i+.5)*p;k.arc(g,c,6.55,[[p*.34,0],[p*.34,.12],[p*.5,.12],[p*.5,0]].reverse(),0,Math.PI,8);k.box(g,c-p/2-.05,c-p/2+.05,6.3,6.55,0,.14)}k.box(g,.3,l-.3,6.8,6.95,0,.14);sinCorn(k,-.1,l+.1,7.1,.5);
-    k.box(m,0,l,7.66,7.95,-.3,.06);for(const y of [8.68,9.55])k.box(g,0,l,y,y+.14,-.28,.08);const q=Math.round(l/.42),w=l/q;for(let i=0;i<q;i++)for(const [a,b] of [[7.95,8.68],[8.82,9.55]])k.inst('atFr'+(a>8?1:0),t=>{t.box('ornament',-.07,.07,0,b-a,-.18,-.02);t.box('ornament',-.21,.21,b-a-.14,b-a,-.16,-.04)},(i+.5)*w,a,0);
-    for(const x of [0,l])k.box(m,x?l-.4:0,x?l:.4,7.66,9.9,-.36,.12)},
-   fin=(x,z,y,s=1)=>{const T=F.sub(x,y,z);T.box(g,-.3*s,.3*s,0,.16,-.3*s,.3*s);T.lathe(g,[[.24,.16],[.26,.4],[.14,.62],[.2,.78],[.1,1.0],[.03,1.35],[0,1.4]].map(([r,h])=>[r*s,h*s]),0,0,0,10)};
-  fata(F.face(0,0,W,0),W,X);
-  const lat=F.face(0,-D,0,0),L=lat.L;{const xs=[1.6,5.0,L-1.7];fata(lat,L,xs);/* intrarea prin curte: dedusă */const c=8.9;lat.box(m,c-1.5,c+1.5,0,4.9,0,.5);lat.box(g,c-1.65,c+1.65,4.9,5.15,0,.68);sinUsa(lat,c,1.7,.3,3.3,.52);lat.arc('geamOp',c,3.35,[[0,.52],[.85,.52]].reverse(),0,Math.PI,14);lat.arc(g,c,3.35,[[.87,.5],[.87,.62],[1.12,.62],[1.12,.5]].reverse(),0,Math.PI,16);for(const s of [-1,1])lat.box(g,c+s*1.0-.12,c+s*1.0+.12,.3,3.35,.5,.62);sinStea(lat,c,4.62,.2,.55,.025);for(let i=0;i<2;i++)lat.box('soclu',c-1.3-i*.3,c+1.3+i*.3,0,.3-i*.15,.5,1.0+i*.35)}
-  // turnulețul mai înalt care se vede în desen în stânga fațadei
-  {const T=F.sub(-.05,9.6,-5.7);T.box(m,-.5,.5,0,.7,-.5,.5);T.box(g,-.6,.6,.7,.85,-.6,.6);T.lathe('tablaN',[[.5,.85],[.5,1.1],[.3,1.5],[.12,1.7],[.16,1.9],[.03,2.2],[0,2.5]],0,0,0,12)}
-  F.face(W,0,W,-D).wall(m,0,D,0,9.6,0,[],.4);F.face(W,-D,0,-D).wall(m,0,W,0,9.6,0,[],.4);
-  F.quad('tabla',[.3,7.9,-.3],[W-.3,7.9,-.3],[W-.3,8.7,-D/2],[.3,8.7,-D/2]);F.quad('tabla',[.3,8.7,-D/2],[W-.3,8.7,-D/2],[W-.3,7.9,-D+.3],[.3,7.9,-D+.3]);
-  for(const [x,z] of [[.2,-.2],[W-.2,-.2],[.2,-D+.2]])fin(x,z,9.9);
-  // gardul cu poartă și două felinare, în stânga, ca în desen
-  {const k=F.face(-4.6,0,0,0),a=1.0,b=3.3;for(const [p,q] of [[0,a],[b,4.5]]){k.box('soclu',p,q,0,.45,-.14,.14);for(let x=p+.1;x<q;x+=.14)k.box('fier',x-.011,x+.011,.45,1.7,-.011,.011);for(const y of [.6,1.5])k.box('fier',p,q,y,y+.04,-.018,.018)}for(const x of [a,b]){k.box(m,x-.2,x+.2,0,2.0,-.2,.2);k.box(g,x-.26,x+.26,2.0,2.12,-.26,.26);k.box('fier',x-.02,x+.02,2.12,2.4,-.02,.02);k.lathe('geam',[[.08,2.4],[.16,2.75]],x,0,0,4);k.lathe('fier',[[.2,2.75],[.05,2.9],[0,3.0]],x,0,0,4)}for(let x=a+.3;x<b-.2;x+=.14)k.box('fier',x-.011,x+.011,.12,1.75,-.011,.011);for(const y of [.25,1.0,1.65])k.box('fier',a+.2,b-.2,y,y+.045,-.02,.02);F.quad('dale',[-3.5,.03,-9.5],[-3.5,.03,0],[-1.4,.03,0],[-1.4,.03,-9.5])}
+function fraterna(){const A=-.658,W=15.2,D=14.6,F=SIN_K([532.2,-77.3],A),m='stAlb',g='ornament',H=8.3,X=[1.6,4.6,7.6,10.6,13.6];
+  /* latura lungă dinspre stradă: desenul din arhivă și o fotografie de stradă; fațada cu fronton dinspre curte: fotografia lui Traian Bădulescu sr. */
+  const fer=(k,c)=>{const w=1.5,h=w/2;k.box('geamOp',c-h,c+h,1.35,5.9,-.3,-.26);k.arc('geamOp',c,5.9,[[0,-.28],[h,-.28]].reverse(),0,Math.PI,16);k.box(g,c-.06,c+.06,1.35,6.1,-.26,-.12);k.box(g,c-h,c+h,3.5,3.95,-.26,-.1);k.box(g,c-h,c+h,1.35,1.5,-.26,-.1);
+    for(const s of [-1,1])for(const y of [3.0,5.55]){k.arc(g,c+s*.37,y,[[.28,-.26],[.28,-.12],[.38,-.12],[.38,-.26]].reverse(),0,Math.PI,10);k.box(g,c+s*.68-.04,c+s*.68+.04,y-1.5,y,-.26,-.12)}k.cyl('geamOp',c,6.2,-.24,.17,.03,'z',14);k.arc(g,c,6.2,[[.17,-.24],[.17,-.1],[.25,-.1],[.25,-.24]].reverse(),0,Math.PI*2,16);
+    k.arc(g,c,5.9,[[h+.02,0],[h+.02,.1],[h+.2,.1],[h+.2,0]].reverse(),0,Math.PI,18);k.arc(g,c,5.9,[[h+.26,0],[h+.26,.16],[h+.36,.16],[h+.36,0]].reverse(),0,Math.PI,18);for(const s of [-1,1]){k.box(g,c+s*(h+.11)-.09,c+s*(h+.11)+.09,1.35,5.9,0,.08);k.box(g,c+s*(h+.31)-.1,c+s*(h+.31)+.1,5.7,5.9,0,.18)}k.prof(g,[[0,0],[.1,.03],[.18,.12],[.18,.17],[0,.22]],c-h-.3,c+h+.3,0,1.12);frameBox(k,g,c-.55,c+.55,.98-.0,1.1,0,.03,.03)},
+   asize=(k,l,go)=>{for(let y=1.55;y<7.3;y+=.46){let x=0;for(const c of [...go,99]){const e=Math.min(l,c-1.15);if(e-x>.05)k.box(g,x,e,y,y+.035,0,.02);x=c+1.15}}},
+   soc=(k,l)=>{k.box('soclu',0,l,0,.95,-.1,.16);k.prof('soclu',[[.16,0],[.12,.07],[0,.14]],0,l,0,.95)};
+  for(const k of [F.face(0,0,W,0),F.face(W,-D,0,-D)]){const o=X.map(c=>({c,w:1.5,y0:1.35,ys:5.9,arch:1}));k.wall(m,0,W,0,H,0,o,.4);for(const c of X)fer(k,c);asize(k,W,X);soc(k,W);k.prof(g,[[0,0],[.06,.02],[.12,.1],[0,.16]],0,W,0,7.35);sinCorn(k,-.1,W+.1,H-.5,.42);k.tube('zinc',[[W-.15,H-.1,.4],[W-.15,H-.8,.12],[W-.15,.3,.12]],.06,7,7)}
+  F.face(W,0,W,-D).wall(m,0,D,0,H,0,[],.4);F.face(W,0,W,-D).poly(m,[[0,H],[D,H],[D/2,H+2.7]],-.4,0);
+  // fațada dinspre curte
+  {const k=F.face(0,-D,0,0),L=k.L,C=L/2,B=2.05,niv=[C-4.3,C+4.3],ing=[C-2.95,C+2.95];
+    const o=[...ing.map(c=>({c,w:.95,y0:3.9,ys:5.7,arch:1})),...ing.map(c=>({c,w:.75,y0:1.3,ys:2.3,arch:1}))];k.wall(m,0,L,0,H,0,o,.4);for(const q of o){winI(k,q.c,q.w,q.y0,q.ys,-.24,{arch:1,m:'lemnInchis'});k.arc(g,q.c,q.ys,[[q.w/2+.05,0],[q.w/2+.05,.08],[q.w/2+.2,.08],[q.w/2+.2,0]].reverse(),0,Math.PI,16)}
+    for(const c of niv){k.arc(g,c,5.9,[[.55,0],[.55,.09],[.72,.09],[.72,0]].reverse(),0,Math.PI,16);for(const s of [-1,1])k.box(g,c+s*.635-.085,c+s*.635+.085,3.8,5.9,0,.09);k.box(g,c-.8,c+.8,3.62,3.8,0,.14);k.arc(g,c,1.7,[[.6,0],[.6,.1],[.78,.1],[.78,0]].reverse(),0,Math.PI,16);k.box('lemnInchis',c-.58,c+.58,.5,1.7,0,.03);k.arc('geamOp',c,1.7,[[0,.02],[.58,.02]].reverse(),0,Math.PI,14)}
+    asize(k,L,[...ing]);soc(k,L);k.prof(g,[[0,0],[.06,.02],[.14,.1],[0,.16]],0,L,0,3.3);
+    // friza cu cerculețe, cornișa și panta acoperișului
+    for(const s of [-1,1])for(let i=0;i<3;i++)k.arc(g,C+s*(3.2+i*.52),6.95,[[.15,0],[.15,.07],[.23,.07],[.23,0]].reverse(),0,Math.PI*2,16);sinCorn(k,0,L,7.35,.28);
+    k.poly(m,[[0,H],[L,H],[C,H+2.7]],-.4,0);for(const s of [-1,1]){const P=[[C+s*(C+.3),H-.16],[C+s*(C+.3),H+.12],[C,H+2.98],[C,H+2.7]];k.poly(g,s>0?P:P.slice().reverse(),-.45,.3)}
+    // corpul din mijloc, puțin ieșit, cu roza, fereastra mare și copertina de peste uși
+    k.box(m,C-B,C+B,0,H+1.0,-.1,.35);k.box('soclu',C-B-.05,C+B+.05,0,.95,-.1,.45);const q=k.sub(C,0,.35);q.prof(g,[[0,0],[.08,.03],[.24,.2],[.24,.28],[0,.34]],-B-.05,B+.05,0,7.3);q.box(g,-B,B,3.3,3.44,0,.1);
+    q.cyl('geamOp',0,8.45,0,.62,.04,'z',28);q.arc(g,0,8.45,[[.62,0],[.62,.1],[.84,.1],[.84,0]].reverse(),0,Math.PI*2,30);sinStea(q,0,8.45,.56,.07,.035);for(const s of [-1,1]){q.cyl('geamOp',s*1.25,8.2,0,.15,.04,'z',14);q.arc(g,s*1.25,8.2,[[.15,0],[.15,.06],[.23,.06],[.23,0]].reverse(),0,Math.PI*2,14)}
+    q.box('lemnInchis',-.72,.72,3.95,5.9,0,.04);q.arc('geamOp',0,5.9,[[0,.03],[.72,.03]].reverse(),0,Math.PI,16);for(const x of [-.36,0,.36])q.box('lemn',x-.03,x+.03,3.95,6.2,.03,.07);for(const y of [4.6,5.3,5.88])q.box('lemn',-.72,.72,y,y+.05,.03,.07);q.arc(g,0,5.9,[[.78,0],[.78,.12],[1.0,.12],[1.0,0]].reverse(),0,Math.PI,18);for(const s of [-1,1])q.box(g,s*.89-.11,s*.89+.11,3.9,5.9,0,.1);q.box(g,-1.15,1.15,3.72,3.9,0,.18);
+    q.poly(m,[[-B,H+1.0],[B,H+1.0],[.5,H+2.05],[-.5,H+2.05]],-.45,0);for(const s of [-1,1]){const P=[[s*(B+.1),H+.95],[s*(B+.1),H+1.15],[s*.52,H+2.24],[s*.5,H+2.04]];q.poly(g,s>0?P:P.slice().reverse(),-.5,.14)}q.box(g,-.56,.56,H+2.04,H+2.22,-.5,.14);
+    for(const c of [-1.05,1.05]){q.box('lemnInchis',c-.62,c+.62,.35,2.55,0,.04);for(const s of [-1,1])frameBox(q,'lemn',c+s*.31-.26,c+s*.31+.26,.5,2.4,.04,.08,.06);q.arc('geamOp',c,2.55,[[0,.03],[.62,.03]].reverse(),0,Math.PI,14);q.arc(g,c,2.55,[[.66,0],[.66,.1],[.82,.1],[.82,0]].reverse(),0,Math.PI,16)}
+    q.quad('tablaN',[-B-.5,3.35,1.9],[B+.5,3.35,1.9],[B+.3,3.85,0],[-B-.3,3.85,0]);q.box('lemnInchis',-B-.5,B+.5,3.2,3.36,1.84,1.92);for(const s of [-1,1])q.tube('fier',[[s*B,2.7,.05],[s*B,3.2,1.5]],.03,3,5);for(let i=0;i<2;i++)q.box('soclu',-B+.1,B-.1,0,.35-i*.17,0,.8+i*.35);
+    // cele două turnulețe subțiri, în opt laturi
+    for(const s of [-1,1]){const T=k.sub(C+s*B,0,.18),r=(a,y)=>[a,y];T.lathe(m,[r(.05,7.0),r(.46,7.55),r(.46,H+1.35)],0,0,0,8);T.lathe(g,[r(.46,H+1.3),r(.62,H+1.4),r(.62,H+1.55),r(.42,H+1.62)],0,0,0,8);T.lathe(m,[r(.42,H+1.62),r(.42,H+3.2)],0,0,0,8);T.lathe(g,[r(.42,H+3.15),r(.54,H+3.25),r(.54,H+3.36),r(.4,H+3.4)],0,0,0,8);T.lathe('tablaN',[r(.5,H+3.38),r(.3,H+3.9),r(.06,H+4.3),r(.0,H+4.32)],0,0,0,8);sinStea(T,0,H+4.55,.2,0,.022)}}
+  // acoperișul în două ape
+  F.quad('tabla',[-.25,H-.1,.5],[W+.25,H-.1,.5],[W+.25,H+2.75,-D/2],[-.25,H+2.75,-D/2]);F.quad('tabla',[-.25,H+2.75,-D/2],[W+.25,H+2.75,-D/2],[W+.25,H-.1,-D-.5],[-.25,H-.1,-D-.5]);F.box('caramida',11.5,12.1,H+1,H+3.4,-9.6,-9.0);
+  // gardul cu poartă, în stânga
+  {const k=F.face(-4.6,0,0,0),a=1.0,b=3.3;for(const [p,q] of [[0,a],[b,4.5]]){k.box('soclu',p,q,0,1.5,-.12,.12);k.box('piatra',p,q,1.5,1.58,-.16,.16)}for(const x of [a,b]){k.box(m,x-.2,x+.2,0,2.0,-.2,.2);k.box(g,x-.26,x+.26,2.0,2.12,-.26,.26);k.box('fier',x-.02,x+.02,2.12,2.4,-.02,.02);k.lathe('geam',[[.08,2.4],[.16,2.75]],x,0,0,4);k.lathe('fier',[[.2,2.75],[.05,2.9],[0,3.0]],x,0,0,4)}k.box('fier',a+.2,b-.2,.15,1.0,-.01,.01);for(let x=a+.3;x<b-.2;x+=.14)k.box('fier',x-.011,x+.011,.12,1.75,-.011,.011);for(const y of [.25,1.0,1.65])k.box('fier',a+.2,b-.2,y,y+.045,-.02,.02);F.quad('dale',[-3.5,.03,-9.5],[-3.5,.03,0],[-1.4,.03,0],[-1.4,.03,-9.5])}
   const c=F.map(W/2,0,-7);REPERE.push({t:'Templul Fraterna',c:0,p:[c[0],16,c[2]]});UOC.push([c[0],c[2],[[-4.6,0],[W,0],[-4.6,-D],[W,-D]].map(([x,z])=>{const q=F.map(x,0,z);return[q[0],q[2]]})])}
 function orChudos(){const A=Math.atan2(.65,-.76),W=13.6,D=12.6,F=SIN_K([513.4,-102.4],A),m='stAlb',g='ornament',t=3.35,HT=11.9,HB=11.0,k=F.face(0,0,W,0),C=W/2;
   const fd=(k,c,w,a,b,z=-.24)=>{winI(k,c,w,a,b,z,{m:'lemnInchis'});frameBox(k,g,c-w/2-.15,c+w/2+.15,a-.15,b+.15,0,.07,.15);k.prof(g,[[0,0],[.1,.03],[.18,.1],[.18,.15],[0,.2]],c-w/2-.25,c+w/2+.25,0,a-.34);k.poly(g,[[c-.12,b],[c+.12,b],[c+.18,b+.42],[c-.18,b+.42]],0,.14)},

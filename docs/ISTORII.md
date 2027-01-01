@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-127 de locuri, 370 de trimiteri la surse și 265 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+127 de locuri, 371 de trimiteri la surse și 267 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -1921,28 +1921,31 @@ Sinagogă de breaslă de pe strada Mămulari, demolată în anii 1980. I s-a pă
 
 **Construcția.** Radio România Internațional spune că templul a fost construit în 1863 pentru breasla croitorilor. Geissbühler o numește sinagoga croitorilor de dame și dă adresa Mămulari 10. <sup>s1, s2</sup>
 
-**Cum arăta.** Desenul din arhiva Primăriei arată cinci ferestre înalte, cu arce gemene și bolțari în evantai, o friză de arcuțe și un atic ajurat. În stânga era un gard cu poartă și două felinare. <sup>s1</sup>
+**Cum arăta.** Latura dinspre stradă avea cinci ferestre înalte, cu arce gemene pe două rânduri. Fațada principală dădea spre curte. Avea fronton, o rozetă cu steaua lui David, două turnulețe subțiri și o copertină peste uși. Desenul din arhiva Primăriei arată și un atic ajurat, care nu se vede în fotografii. <sup>s1, s3</sup>
 
 **Demolarea.** A fost afectată de cutremurul din 1977 și dărâmată în 1986. <sup>s2</sup>
 
-**Ce nu se știe.** Nu am găsit nicio fotografie a clădirii. Nu știm dacă a fost construită întocmai după desen și nici ce culori avea. <sup>s1</sup>
+**Ce nu se știe.** Nu am găsit fotografii cu interiorul sau cu latura din spate și nu știm ce culoare avea. Cele două fotografii de stradă nu poartă numele templului. L-am recunoscut după ferestre și după locul de pe hartă. <sup>s1</sup>
 
 **Unde sursele nu se potrivesc**
 
 - Lista sinagogilor de pe Wikipedia în română dă anii 1884 sau 1887, Radio România Internațional dă 1863.
-- Planul din 1927 arată clădirea mai îngustă la stradă decât lasă să se înțeleagă desenul de fațadă.
+- Desenul de fațadă arată un atic ajurat, iar fotografiile arată un acoperiș în două ape, fără atic.
 
 <details><summary>Surse</summary>
 
 - `s1` [Die verlorenen Synagogen von Bukarest](https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36), Simon Geissbühler, 2010
 - `s2` [The Lost Synagogues of Bucharest](https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-lost-synagogues-of-bucharest-id169477.html), Radio România Internațional, 2020
 - `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+- `s3` [Map Of Historical Images Of Bucharest](https://stjur.me/photomap-1927/), stjur.me, 2024
 
 </details>
 
 <details><summary>Imagini folosite la verificare</summary>
 
 - [Desenul de fațadă](https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36/7), Arhiva Primăriei București
+- [Fațada dinspre curte](https://stjur.me/wp-content/uploads/2024/09/155217189_1752790771589170_7368484204956222458_n.jpg), Traian Bădulescu sr., anii 1980
+- [Latura dinspre stradă](https://stjur.me/wp-content/uploads/2024/09/15776692_619083014959957_5614678182891953026_o.jpg), necunoscut
 
 </details>
 

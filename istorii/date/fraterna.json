@@ -13,9 +13,10 @@
   },
   {
    "titlu": "Cum arăta",
-   "text": "Desenul din arhiva Primăriei arată cinci ferestre înalte, cu arce gemene și bolțari în evantai, o friză de arcuțe și un atic ajurat. În stânga era un gard cu poartă și două felinare.",
+   "text": "Latura dinspre stradă avea cinci ferestre înalte, cu arce gemene pe două rânduri. Fațada principală dădea spre curte. Avea fronton, o rozetă cu steaua lui David, două turnulețe subțiri și o copertină peste uși. Desenul din arhiva Primăriei arată și un atic ajurat, care nu se vede în fotografii.",
    "surse": [
-    "s1"
+    "s1",
+    "s3"
    ]
   },
   {
@@ -27,7 +28,7 @@
   },
   {
    "titlu": "Ce nu se știe",
-   "text": "Nu am găsit nicio fotografie a clădirii. Nu știm dacă a fost construită întocmai după desen și nici ce culori avea.",
+   "text": "Nu am găsit fotografii cu interiorul sau cu latura din spate și nu știm ce culoare avea. Cele două fotografii de stradă nu poartă numele templului. L-am recunoscut după ferestre și după locul de pe hartă.",
    "surse": [
     "s1"
    ]
@@ -44,7 +45,7 @@
  },
  "contradictii": [
   "Lista sinagogilor de pe Wikipedia în română dă anii 1884 sau 1887, Radio România Internațional dă 1863.",
-  "Planul din 1927 arată clădirea mai îngustă la stradă decât lasă să se înțeleagă desenul de fațadă."
+  "Desenul de fațadă arată un atic ajurat, iar fotografiile arată un acoperiș în două ape, fără atic."
  ],
  "surse": [
   {
@@ -73,6 +74,15 @@
    "url": "https://stjur.me/photomap-1927/",
    "tip": "hartă",
    "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Map Of Historical Images Of Bucharest",
+   "autor": "stjur.me",
+   "an": "2024",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
   }
  ],
  "imagini": [
@@ -84,11 +94,29 @@
    "an": "",
    "licenta": "",
    "vazuta": true
+  },
+  {
+   "url_imagine": "",
+   "url_pagina": "https://stjur.me/wp-content/uploads/2024/09/155217189_1752790771589170_7368484204956222458_n.jpg",
+   "descriere": "Fațada dinspre curte",
+   "autor": "Traian Bădulescu sr.",
+   "an": "anii 1980",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "",
+   "url_pagina": "https://stjur.me/wp-content/uploads/2024/09/15776692_619083014959957_5614678182891953026_o.jpg",
+   "descriere": "Latura dinspre stradă",
+   "autor": "necunoscut",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
   }
  ],
  "verificare": {
-  "imagini_comparate": 1,
-  "concluzie": "corespunde în mare",
+  "imagini_comparate": 3,
+  "concluzie": "corespunde",
   "diferente": []
  }
 }

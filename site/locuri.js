@@ -75,7 +75,7 @@ const LOC=[
 ['iml','cauzasi','Institutul Medico-Legal','1892','d',511,172,33,15,24,'iml','Fondat de Mina Minovici, în clădirea proiectată de arhitectul Cerchez. Intrai printre coloane, pe sub inscripția rotundă, iar în curte era o capelă cu cupolă.','septembrie 1985',['iml-capela']],
 ['liceu','cauzasi','Liceul nr. 26 „Al. I. Cuza”','1898','d',366,160,-1,15,40,'liceu','Prima clădire de pe malul stâng, cum ieșeai din piață. Avea un corp lung, cu ferestre arcuite și atic la mijloc.','1985'],
 ['cahal-cicu','cauzasi','Sinagoga Cahal Cicu','1846','d',399,2,-1,8,18,'cahal-cicu','Templul Mic Spaniol, pe strada Banu Mărăcine 37, la câțiva pași de Templul Mare. Avea două turnuri cu cupole de tablă și, între ele, tablele legii.','1986'],
-['fraterna','cauzasi','Templul Fraterna','1863','d',534,-88,-1,8,18,'fraterna','Sinagogă de breaslă de pe strada Mămulari, cu dungi, arce maure și un atic ajurat. Am refăcut fațada după un desen din arhiva Primăriei. Culorile sunt presupuse.','1986'],
+['fraterna','cauzasi','Templul Fraterna','1863','d',534,-88,-1,8,18,'fraterna','Sinagogă de breaslă de pe strada Mămulari. Spre stradă avea cinci ferestre înalte, cu arce gemene. Fațada cu fronton, rozetă și două turnulețe dădea spre curte.','1986',['fraterna-fata']],
 ['or-chudos','cauzasi','Sinagoga Or Chudoș','1903-1904','d',512,-93,-1,8,18,'or-chudos','Stătea ascunsă în curte, la capătul Fundăturii Sticlari. Fronton în trepte, rozetă cu steaua lui David și două turnuri scunde cu globuri. Am refăcut-o după desenul de fațadă.','1985-1987'],
 ['xenocrat','cauzasi','Spitalul Xenocrat','','d',669,-79,-1,8,28,'xenocrat','Spitalul fraților Xenocrat, devenit dispensar. Clădirile au rămas ascunse în curtea din spatele cinematografului Tomis până la demolarea cartierului.','1986-1987'],
 ['malbim','cauzasi','Sinagoga Malbim','1904-1912','d',678,145,-1,8,20,'malbim','Una dintre sinagogile mari ale cartierului, cu 800 de locuri, la capătul străzii Căuzași. Peretele de la stradă nu avea ușă: intrai pe poarta din stânga, prin curte.','1986-1987',['malbim-poarta','malbim-portal']],
@@ -237,7 +237,7 @@ const TURB={id:'biserici',n:'Bisericile pierdute și mutate',img:'sfvineri',t:'D
 const TURS={id:'sinagogi',n:'Sinagogile din Căuzași și Văcărești',img:'cahal-cicu',t:'Cinci temple care stăteau la câteva minute de mers unul de altul. Nu mai există niciunul.',p:[
 ['templu','s','Începem cu Templul Mare Spaniol, al comunității sefarde. A ars la pogromul din ianuarie 1941.'],
 ['cahal-cicu','s','Foarte aproape, fratele lui mai mic: Templul Mic Spaniol, Cahal Cicu. A fost devastat tot în 1941, reparat și redeschis.'],
-['fraterna','s','Pe strada Mămulari, Templul Fraterna, al unei bresle de croitori. Fațada vine dintr-un desen de arhivă.'],
+['fraterna','s','Pe strada Mămulari, Templul Fraterna, al unei bresle de croitori. Pe latura dinspre stradă avea cinci ferestre înalte, cu arce gemene.'],
 ['or-chudos','s','În spatele lui, într-o curte, Or Chudoș. Cele două sinagogi aproape se atingeau.'],
 ['malbim','s','Încheiem la Malbim, în capătul străzii Căuzași. Intrai prin curte, pe poarta cu stâlpi.']]};
 TURURI.splice(1,0,TUR19,TURB,TURS);
