@@ -113,8 +113,8 @@
     "in_fotografie": "Nu apare în fotografie; observație doar pe randare.",
     "in_randare": "Dungi decalate în diagonală și o a doua bucată ruptă lângă bordura îndepărtată; arată nefiresc.",
     "imagine": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bucharest_-_Palace_of_Justice_%28Justizpalast%29_-_no_filter_%2829340923631%29.jpg",
-    "stare": "amanat",
-    "nota": "trecerea e desenată de generatorul comun din 0705_strazi.js, în afara lotului"
+    "stare": "rezolvat",
+    "nota": "Trecerea a fost refăcută, perpendicular pe bordură."
    }
   ]
  }

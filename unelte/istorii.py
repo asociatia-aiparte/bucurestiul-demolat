@@ -59,7 +59,7 @@ for z,n in ZONE:
     r=[]
     for l in LOC:
         if l[1]!=z:continue
-        d=sorted([q for q in F.get(l[0],{}).get('verificare',{}).get('diferente',[]) if q.get('stare')!='rezolvat'],key=lambda q:O.get(q['gravitate'],3))
+        d=sorted([q for q in F.get(l[0],{}).get('verificare',{}).get('diferente',[]) if q.get('stare') not in('rezolvat','inchis')],key=lambda q:O.get(q['gravitate'],3))
         if l[0] in F and not d and F[l[0]].get('verificare',{}).get('concluzie')!='nu s-a putut verifica':continue
         r+=['',f'### {l[2]} `{l[0]}`','']
         if l[0] not in F:r+=['- [ ] de scris fișa de istorie']

@@ -99,8 +99,8 @@
     "in_fotografie": "Turla e aproape pe axul fațadei, în dreptul mozaicului",
     "in_randare": "Turla e vizibil la dreapta mozaicului",
     "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucuresti%2C%20Romania.%20Biserica%20SFANTUL%20GHEORGHE%20cel%20NOU.%20%28fatada%29%20%28B-II-m-A-18225%29.jpg",
-    "stare": "amanat",
-    "nota": "turla este pe axul bisericii în model; deplasarea vine din unghiul camerei"
+    "stare": "rezolvat",
+    "nota": "Verificat pe axul intrării: turla este pe ax. Deplasarea venea din unghiul randării."
    },
    {
     "gravitate": "medie",
@@ -108,8 +108,8 @@
     "in_fotografie": "Cruce sculptată înaltă pe axul intrării (stare de azi)",
     "in_randare": "Nicio cruce în fața treptelor",
     "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucuresti%2C%20Romania.%20Biserica%20SFANTUL%20GHEORGHE%20cel%20NOU.%20%28fatada%29%20%28B-II-m-A-18225%29.jpg",
-    "stare": "amanat",
-    "nota": "crucea e stare de azi, scena e din jurul anului 1983"
+    "stare": "inchis",
+    "nota": "Crucea ține de starea de azi."
    },
    {
     "gravitate": "mica",
