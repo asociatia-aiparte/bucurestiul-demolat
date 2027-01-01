@@ -1,12 +1,16 @@
-RANDARE PE MAC, BUCUREȘTIUL DEMOLAT
+RANDARE PE MAC, BUCUREȘTIUL DEMOLAT, pachetul 3
 
 1. Dezarhivează în Descărcări.
 2. Deschide aplicația Terminal, lipește linia de mai jos și apasă Enter:
 
-   bash ~/Downloads/randari-mac/porneste.command
+   bash ~/Downloads/randari-mac-3/porneste.command
 
-3. Prima dată descarcă motorul Blender (circa 400 MB), apoi face o imagine de probă și o deschide.
-4. Dacă îți place, scrie „da” și continuă cu celelalte.
+Ce face:
+- descarcă motorul Blender (circa 400 MB) și 48 de fotografii de epocă libere de drepturi
+- face o imagine de probă și o deschide
+- dacă scrii „da”, face imaginile celor 47 de clădiri schimbate (circa 4 minute fiecare)
+- apoi întreabă dacă le refaci și pe celelalte
 
-Imaginile ajung în dosarul „imagini-2”. Totul se instalează numai în acest dosar.
-Blender este software liber (licență GPL). Textele și modelul: asociația AI Parte.
+La sfârșit trimite-i lui Claude imagini-3.zip și fotografii.zip.
+Totul se instalează numai în acest dosar. Dacă îl ștergi, nu rămâne nimic în urmă.
+Blender este software liber (licență GPL).
