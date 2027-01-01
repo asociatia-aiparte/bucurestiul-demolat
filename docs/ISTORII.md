@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-117 de locuri, 334 de trimiteri la surse și 240 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+123 de locuri, 356 de trimiteri la surse și 260 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -23,7 +23,7 @@ Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursel
 - [Mănăstirea Pantelimon](#pantelimon)
 - [Calea Călărașilor](#calarasi)
 - [Șoseaua Ștefan cel Mare](#stefan)
-- [Calea Rahovei, spre Sebastian](#rahova)
+- [Calea Rahovei, spre Sebastian](#rahova-s)
 - [Crângași](#crangasi)
 - [Podul Grant](#grant)
 - [Popa Nan și Alba Iulia](#popa-nan)
@@ -731,6 +731,170 @@ Clădirea de cărămidă cu poartă crenelată prin care se intra în Arsenalul 
 
 - [Carte poștală: fațada, poarta și Monumentul Pompierilor.](https://commons.wikimedia.org/wiki/File:Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png), reproducere: Neoclassicism Enthusiast, circa 1900, CC BY-SA 4.0
 - [Carte poștală „Salutări din Bucuresci. Arsenalul”, cu tramvai cu cai.](https://bucurestiivechisinoi.ro/2010/05/uranus-%E2%80%93-o-strada-pentru-eternitate/), editor Adolph Maier, circa 1900
+
+</details>
+
+
+### Casa Schmit, Mihai Vodă 65
+
+Casa familiei care deținea fabrica din spate. După război a avut grădiniță la parter și cinci familii la etaj.
+
+- **Proprietar în interbelic:** familia Schmit (după mărturia lui Adrian Mureșan)
+- **Adresă:** Str. Mihai Vodă 65, colț cu str. Izvor
+
+**Proprietari în interbelic.** Casa a aparținut familiei Schmit, proprietara fabricii devenite Luceafărul, apoi Nufărul. <sup>s1</sup>
+
+**Evoluția.** La parter era o grădiniță de copii, cu trei dormitoare, bucătării și cabinet medical. La etaj erau cinci familii. Autorul articolelor a locuit acolo din 1954 până în 1968. <sup>s1, s3, s4</sup>
+
+**Povești.** Curtea dintre casă și strada Izvor se numea „solar”. Acolo se jucau copiii grădiniței, cei cinci copii din casă și vecinii. O fotografie din 1956 îi arată la montarea unui leagăn pentru opt copii, care a funcționat cam până prin 1960. <sup>s1, s3</sup>
+
+**Ce nu se știe.** Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.
+
+<details><summary>Surse</summary>
+
+- `s1` [Cartierul Izvor – Mihai Vodă (partea întâi)](https://www.simplybucharest.ro/?p=11693), Adrian Mureșan, Simply Bucharest, 2013
+- `s2` [Cartierul Izvor – Mihai Vodă (partea a doua)](https://www.simplybucharest.ro/?p=11711), Adrian Mureșan, Simply Bucharest, 2013
+- `s3` [Cartierul Izvor – Mihai Vodă (partea a treia)](https://www.simplybucharest.ro/?p=11727), Adrian Mureșan, Simply Bucharest, 2013
+- `s4` [Cartierul Izvor – Mihai Vodă (partea a patra)](https://www.simplybucharest.ro/?p=11989), Adrian Mureșan, Simply Bucharest, 2013
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Casa văzută dinspre stradă](https://www.simplybucharest.ro/?p=11711), Adrian Mureșan, 1979, protejată, doar legătură
+- [Turnul și bovindoul](https://www.simplybucharest.ro/?p=11989), Adrian Mureșan, 1970, protejată, doar legătură
+- [Intrarea cu loggie](https://www.simplybucharest.ro/?p=11989), Adrian Mureșan, 1970, protejată, doar legătură
+
+</details>
+
+
+### Fabrica Schmit, apoi „Luceafărul”
+
+Spălătorie și curățătorie chimică pe strada Izvor, numită pe rând Schmit, Luceafărul și Nufărul.
+
+- **Proprietar în interbelic:** familia Schmit (după mărturia lui Adrian Mureșan)
+- **Adresă:** Str. Izvor, cu a doua intrare prin str. Al. Orăscu
+
+**Evoluția.** A funcționat ca spălătorie și curățătorie chimică. Vecinii îi spuneau totuși fabrică. Numele Schmit a fost înlocuit cu Luceafărul, apoi cu Nufărul. <sup>s1</sup>
+
+**Povești.** Avea o intrare pe Izvor și una în spate, prin Alexandru Orăscu, unde la subsolul unei clădiri era o cantină. Peste drum erau garaje cu un compresor la care copiii își umflau mingile. Pe o întăritură a porții, unul dintre ei scrisese data de 27 august 1957. <sup>s1, s3</sup>
+
+**Ce nu se știe.** Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.
+
+<details><summary>Surse</summary>
+
+- `s1` [Cartierul Izvor – Mihai Vodă (partea întâi)](https://www.simplybucharest.ro/?p=11693), Adrian Mureșan, Simply Bucharest, 2013
+- `s3` [Cartierul Izvor – Mihai Vodă (partea a treia)](https://www.simplybucharest.ro/?p=11727), Adrian Mureșan, Simply Bucharest, 2013
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Intrarea fabricii](https://www.simplybucharest.ro/?p=11693), Adrian Mureșan, 1979, protejată, doar legătură
+- [Fabrica văzută dinspre V. A. Ureche](https://www.simplybucharest.ro/?p=11693), Adrian Mureșan, 1979, protejată, doar legătură
+
+</details>
+
+
+### Izvor 65, magazinul de pâine
+
+Casa din vârful intersecției Izvor cu Mihai Vodă, cu pâine și cizmărie la parter.
+
+- **Adresă:** Str. Izvor 65, colț cu str. Mihai Vodă
+
+**Evoluția.** La parter erau un magazin de pâine și o cizmărie; un mic debit de tutun dispăruse până în 1979. A treia clădire pe Izvor, cu o decorație neobișnuită, era o secție a întreprinderii Frigocom. Autorul crede că inițial fusese depozit de cherestea. <sup>s1</sup>
+
+**Povești.** Casa roșie din spate era la Mihai Vodă 70. Lângă ea, în 1970, se vedea depozitul de cherestea al Frigocom. <sup>s1, s4</sup>
+
+**Ce nu se știe.** Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.
+
+<details><summary>Surse</summary>
+
+- `s1` [Cartierul Izvor – Mihai Vodă (partea întâi)](https://www.simplybucharest.ro/?p=11693), Adrian Mureșan, Simply Bucharest, 2013
+- `s2` [Cartierul Izvor – Mihai Vodă (partea a doua)](https://www.simplybucharest.ro/?p=11711), Adrian Mureșan, Simply Bucharest, 2013
+- `s4` [Cartierul Izvor – Mihai Vodă (partea a patra)](https://www.simplybucharest.ro/?p=11989), Adrian Mureșan, Simply Bucharest, 2013
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Colțul cu magazinul de pâine](https://www.simplybucharest.ro/?p=11693), Adrian Mureșan, 1979, protejată, doar legătură
+- [Strada Izvor spre Podul Izvor](https://www.simplybucharest.ro/?p=11693), Adrian Mureșan, 1979, protejată, doar legătură
+- [Secția Frigocom](https://www.simplybucharest.ro/?p=11711), Adrian Mureșan, 1979, protejată, doar legătură
+
+</details>
+
+
+### Alimentara din Izvor
+
+Alimentara de la intersecția străzilor Izvor, Mihai Vodă și V. A. Ureche, fotografiată în 1970 și 1979.
+
+- **Adresă:** Str. Izvor, colț cu str. V. A. Ureche
+
+**Evoluția.** Alimentara ocupa parterul unei clădiri cu trei niveluri. Alături era o clădire cu mansardă. Dincolo de V. A. Ureche fusese un teren de sport, care în 1970 avea deja altă folosință. <sup>s2, s4</sup>
+
+**Povești.** Pe aceeași parte a străzii, mai departe, era casa sculptorului Ion Baraschi. Statuile din curte nu mai erau acolo în 1979; autorul spune că au ajuns pe Mateiaș, lângă Rucăr. <sup>s2</sup>
+
+**Ce nu se știe.** Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.
+
+<details><summary>Surse</summary>
+
+- `s2` [Cartierul Izvor – Mihai Vodă (partea a doua)](https://www.simplybucharest.ro/?p=11711), Adrian Mureșan, Simply Bucharest, 2013
+- `s4` [Cartierul Izvor – Mihai Vodă (partea a patra)](https://www.simplybucharest.ro/?p=11989), Adrian Mureșan, Simply Bucharest, 2013
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Alimentara](https://www.simplybucharest.ro/?p=11711), Adrian Mureșan, 1979, protejată, doar legătură
+- [Alimentara și casa cu mansardă](https://www.simplybucharest.ro/?p=11711), Adrian Mureșan, 1979, protejată, doar legătură
+
+</details>
+
+
+### „Produse Lactate”, Izvor cu Hasdeu
+
+Bloc modernist cu colț rotunjit, la întâlnirea străzilor Izvor, B. P. Hasdeu și Ceres.
+
+- **Construit:** interbelic (dedus din arhitectură)
+- **Adresă:** Str. Izvor, colț cu str. B. P. Hasdeu și str. Ceres
+
+**Evoluția.** La parter era magazinul de lactate. În clădirea următoare erau un magazin de pâine, o frizerie și o tutungerie, care vindea și caiete de școală. <sup>s1</sup>
+
+**Ce nu se știe.** Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.
+
+<details><summary>Surse</summary>
+
+- `s1` [Cartierul Izvor – Mihai Vodă (partea întâi)](https://www.simplybucharest.ro/?p=11693), Adrian Mureșan, Simply Bucharest, 2013
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [„Produse Lactate”](https://www.simplybucharest.ro/?p=11693), Adrian Mureșan, 1979, protejată, doar legătură
+
+</details>
+
+
+### „La fotograf”, Mihai Vodă 66
+
+Casă cu intrare boltită, căreia vecinii îi spuneau „la fotograf”.
+
+- **Adresă:** Str. Mihai Vodă 66 (numărul este dat din memorie)
+
+**Povești.** În clădire fusese un atelier foto. Autorul își amintește că a furat cândva piersici din curte și că nu l-a prins nimeni. În față începea strada Alexandru Orăscu, iar mai sus era „rondul”, unde se întâlneau Mihai Vodă, Fonteriei și Puțul cu Apă Rece. <sup>s3</sup>
+
+**Ce nu se știe.** Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.
+
+<details><summary>Surse</summary>
+
+- `s3` [Cartierul Izvor – Mihai Vodă (partea a treia)](https://www.simplybucharest.ro/?p=11727), Adrian Mureșan, Simply Bucharest, 2013
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Portalul boltit](https://www.simplybucharest.ro/?p=11727), Adrian Mureșan, 1979, protejată, doar legătură
 
 </details>
 
@@ -1607,72 +1771,6 @@ Berăria lui Dumitru Marinescu Bragadiru, naționalizată în 1948 și redenumit
 
 - [Cele două corpuri înalte, văzute din teren](https://commons.wikimedia.org/wiki/File:Fabrica_de_bere_Bragadiru_01.jpg)
 - [Ansamblul cu turnul de colț](https://commons.wikimedia.org/wiki/File:Fabrica_de_bere_Bragadiru.jpg), Reptilianul (semnătură pe imagine)
-
-</details>
-
-
-### Calea Rahovei, spre Petre Ispirescu
-
-Tronsonul lărgit al Căii Rahovei, cu case mici și ateliere, fotografiat de Dan Vartanian în 1978, înaintea demolărilor. Pe colț stătea o casă cu loggie, fostă cârciumă.
-
-- **Adresă:** Calea Rahovei colț cu strada Dunavăț
-- **Demolat:** anii 1980
-- **Azi pe loc:** blocuri
-
-**Evoluția.** Casa de colț de la strada Dunavăț, care ieșea în șoseaua Sălaj, avea un corp ieșit cu loggie pe coloane. Lângă ea, în 1978, erau o clădire joasă de cărămidă, cu pereți degradați, și un gard de scânduri. Prima stație de tramvai spre centru se numește Petre Ispirescu. <sup>s1</sup>
-
-**Povești.** În casa cu loggie a funcționat cândva o cârciumă numită „Strugurelul”. Mai târziu a devenit carmangerie. <sup>s1</sup>
-
-**Demolarea.** Casele mici de pe tronsonul lărgit au dispărut în anii 1980 și au fost înlocuite cu blocuri. Tot atunci Calea Rahovei a fost întreruptă spre Piața Unirii și tăiată în trei. <sup>s1, s2</sup>
-
-**Azi.** Pe tronson sunt blocuri. Câteva imobile mai vechi au rămas, de pildă lângă străzile Bârca și Bârnova. <sup>s1</sup>
-
-**Ce nu se știe.** Nu am găsit anul construcției, arhitectul sau proprietarii casei cu loggie. <sup>s1</sup>
-
-<details><summary>Surse</summary>
-
-- `s1` [Trecut și prezent pe Calea Rahovei](https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/), Bucureștii Vechi și Noi, 2010
-- `s2` [Piața Chirigiu și Calea Rahovei, ieri și azi](https://bucurestiivechisinoi.ro/2011/02/piata-chirigiu-si-calea-rahovei-ieri-si-azi/), Bucureștii Vechi și Noi, 2011
-
-</details>
-
-<details><summary>Imagini folosite la verificare</summary>
-
-- [Casa de colț cu loggie și clădirile degradate](https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/), Dan Vartanian, 1978
-
-</details>
-
-
-### Prăvăliile de la Surugiilor
-
-Front de prăvălii cu Gostat și magazin de mobilă pe Calea Rahovei, fotografiat în 1978. Strada Surugiilor a fost înlocuită de Șoseaua Progresului, inaugurată în 1988.
-
-- **Adresă:** Calea Rahovei, la intersecția cu fosta stradă Surugiilor
-- **Demolat:** anii 1980
-- **Azi pe loc:** Șoseaua Progresului și zona Liberty Center
-
-**Evoluția.** În 1978 aici era un front de case cu prăvălii la parter: un magazin Gostat, un magazin cu firma de mobilă și o clădire cu două atice înalte. Linia de tramvai trecea prin mijlocul străzii, cu refugiu pentru călători. <sup>s1</sup>
-
-**Demolarea.** Casele au dispărut în anii 1980. Ceaușescu plănuise aici un complex agroalimentar, din seria numită popular „circurile foamei”. Lucrarea a fost abandonată după 1989. Șantierul neîngrădit a fost periculos: sursa relatează că un om a alunecat în el și s-a rănit într-un fier-beton. <sup>s1</sup>
-
-**Povești.** Șoseaua Progresului a fost numită și Trafic Greu. Înaintea ei exista doar o străduță, Surugiilor. <sup>s1</sup>
-
-**Azi.** Pe locul șantierului abandonat s-a deschis, la 1 noiembrie 2008, mallul Liberty Center. <sup>s1</sup>
-
-**Unde sursele nu se potrivesc**
-
-- Proiectul vorbește despre un depozit de lemne. Fotografia din 1978 arată litere „BILA”, cel mai probabil capătul cuvântului „MOBILA”, iar sursa citită nu menționează lemne.
-
-<details><summary>Surse</summary>
-
-- `s1` [Trecut și prezent pe Calea Rahovei](https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/), Bucureștii Vechi și Noi, 2010
-
-</details>
-
-<details><summary>Imagini folosite la verificare</summary>
-
-- [Frontul cu Gostat și mobilă, dinspre partea opusă](https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/), Dan Vartanian, 1978
-- [Partea opusă, cu străzile Stan Tabără și Ștefan Dincă](https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/), Dan Vartanian, 1978
 
 </details>
 
@@ -3911,15 +4009,91 @@ Hotel-turn de lângă Universitate, construit din 1967 și deschis în 1971. Din
 
 ### Biserica Enei
 
-Biserică brâncovenească târzie, cu altarul spre bulevard, două rânduri de arcade oarbe despărțite de un brâu cu zimți, rozete de traforaj și o turlă înaltă. Gardul de fier de la bulevard urmează o fotografie recentă a celui păstrat.
+Biserică de lângă Universitate, ridicată în 1720-1724 și demolată în aprilie 1977. A trecut de cutremur cu avarii mici.
 
-*Fișa de istorie nu e scrisă încă.*
+- **Construit:** 1720-1724
+- **Adresă:** lângă Universitate, pe Bd. Nicolae Bălcescu
+- **Demolat:** 1977
+- **Azi pe loc:** bloc construit după 1977
+
+**Construcția.** Biserica de zid a fost ridicată în anii 1720-1724. A luat locul unei ctitorii din lemn din 1611. La început i se spunea Biserica Ienei. Unele texte dau 1611 drept an al întemeierii și o socotesc un exemplu de stil brâncovenesc timpuriu. <sup>s1, s3</sup>
+
+**Evoluția.** Înăuntru erau picturi murale făcute de Gheorghe Tattarescu și fresce mai vechi. O fotografie din mai 1944, după bombardament, arată zidurile albe, două rânduri de arcade oarbe și un brâu cu zimți. În fotografia din 1956 registrul de jos al altarului are panouri dreptunghiulare. <sup>s4, s5, s6</sup>
+
+**Povești.** Radu Ștefănescu, student în anul V la Arhitectură, a fotografiat biserica de la ferestrele institutului. Pe 29 aprilie 1977 a intrat în șantier cu fotograful Dinu Lazăr, spunând că au de făcut un releveu. Au tras diapozitive color cât un colonel era atent în altă parte. <sup>s2</sup>
+
+**Demolarea.** După cutremurul din 4 martie 1977 biserica avea doar avarii mici și experții au socotit-o sigură. Comisia Monumentelor a refuzat demolarea. A fost apoi desființată prin decret. Arhitecta Dorothee Hasnaș spune că macarale au lovit biserica de două ori, ca să producă stricăciuni. Pe 28 și 29 aprilie au căzut pridvorul, naosul și turla de deasupra lui. Pe 30 aprilie cablurile trase de blindate s-au rupt. Au fost aduse altele mai groase, curentul a fost tăiat și turla principală a căzut pe întuneric. Profesorul Ștefănescu spune că Biserica Ortodoxă ceruse cu câteva zile înainte scoaterea ei din lista monumentelor. <sup>s2, s1</sup>
+
+**Azi.** Pe locul bisericii și al Blocului Dunărea stă un bloc nou, mai mare. Numele unei străzi păstrează amintirea lăcașului. Pe bulevard se mai vede un gard de fier atribuit bisericii. <sup>s5, s1, s7</sup>
+
+**Ce nu se știe.** Nu am găsit în sursele citite numele ctitorului de la 1720 și nici ce s-a salvat din frescă sau din piatră. <sup>s1, s2</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Anul: Wikipedia dă 1720-1724 pentru clădirea de zid și 1611 pentru lăcașul de lemn; bucharest.ro și profit.ro dau 1611 ca întemeiere a monumentului.
+
+<details><summary>Surse</summary>
+
+- `s1` [Biserica Enei](https://ro.wikipedia.org/wiki/Biserica_Enei), Wikipedia
+- `s2` [„Dumnezeu! Ceaușescu!”: cum a fost dărâmată Biserica Enei](https://romania.europalibera.org/a/dumnezeu-ceausescu-romania-s-a-auzit-un-zgomot-cum-nu-mai-auzisem-pana-atunci-turla-s-a-prabusit-iar-intunericul-s-a-umplut-de-praf/33571466.html), Europa Liberă România
+- `s3` [Biserici dărâmate de comuniști](https://profit.ro/de-weekend/bucuresti-ro-biserici-daramate-de-comunisti-nicolae-ceausescu-a-ordonat-distrugerea-lor-dupa-1977-22192996), Bucuresti.ro / profit.ro
+- `s4` [Cutremurul din 1977 (România)](https://ro.wikipedia.org/wiki/Cutremurul_din_1977_%28Rom%C3%A2nia%29), Wikipedia
+- `s5` [4 martie 1977, pe Magheru (1)](https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/), Bucureștii Vechi și Noi, 2011
+- `s6` [Fotografie din 6 mai 1944](https://commons.wikimedia.org/wiki/File:Bukarest-_Bomben_auf_Bukarest%2C_Stra%C3%9Fe_Barthou_mit_Biserica_Enei_%28Enei-Kirche%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._037610.jpeg), Willy Pragher, Staatsarchiv Freiburg, 1944
+- `s7` [Gardul de fier al Bisericii Enei](https://commons.wikimedia.org/wiki/File:Original_fence_of_Biserica_Enei_from_the_Belle_%C3%89poque%2C_on_Bulevardul_Nicolae_B%C4%83lcescu_%2801%29.jpg), Neoclassicism Enthusiast, 2023
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Blocul Dunărea și altarul Bisericii Enei; dedesubt, locul în 2008](https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/), Alex Galmeanu (montaj), 1956 și 2008
+- [Blocul Dunărea, Biserica Enei și blocul alb în trepte, vedere color dinspre bulevard](https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/), Willy Pragher, 1939
+- [Latura lungă, altarul și turla după bombardament](https://commons.wikimedia.org/wiki/File:Bukarest-_Bomben_auf_Bukarest%2C_Stra%C3%9Fe_Barthou_mit_Biserica_Enei_%28Enei-Kirche%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._037610.jpeg), Willy Pragher, 1944, CC BY 4.0
+- [Demolarea, cu utilaje militare](https://commons.wikimedia.org/wiki/File:1977_Biserica_Ienei_foto_5_%28better_picture%29.jpg), Radu Ștefănescu, 1977, domeniu public
+- [Gardul de fier de pe bulevard](https://commons.wikimedia.org/wiki/File:Original_fence_of_Biserica_Enei_from_the_Belle_%C3%89poque%2C_on_Bulevardul_Nicolae_B%C4%83lcescu_%2801%29.jpg), Neoclassicism Enthusiast, 2023, CC BY-SA 4.0
+
+</details>
+
 
 ### Blocul Dunărea
 
-Cinci perechi de coloane canelate, înalte cât cinci etaje, cu loggii între ele. La parter erau restaurantul Dunărea și bomboneria. Cornișa mare, etajele retrase și firmele urmează o fotografie din 1956.
+Bloc interbelic modernist de pe Magheru, lângă Biserica Enei, cu coloane înalte pe fațadă. S-a prăbușit parțial în 1977 și a fost apoi dărâmat.
 
-*Fișa de istorie nu e scrisă încă.*
+- **Adresă:** Bd. Magheru, lângă Biserica Enei
+- **Demolat:** 1977
+- **Azi pe loc:** bloc construit după 1977
+
+**Construcția.** Nu am găsit anul sigur și nici arhitectul. O fotografie color a lui Willy Pragher, datată 1939, arată blocul deja terminat. Stătea între Biserica Enei și Facultatea de Arhitectură, peste drum de Maidanul Primăriei, unde e azi Teatrul Național. <sup>s1</sup>
+
+**Evoluția.** În fotografii se văd cinci perechi de coloane cu capiteluri, loggii între ele, o cornișă mare și două etaje retrase cu ferestre. La parter, în 1956, firma arată restaurantul Dunărea. <sup>s1</sup>
+
+**Povești.** Imaginile făcute de Radu Ștefănescu de la institutul de vizavi arată biserica întreagă după cutremur, în timp ce din bloc rămăsese în mare parte scheletul. <sup>s2</sup>
+
+**Demolarea.** Pe 4 martie 1977 partea din stânga a blocului s-a prăbușit. Clădirea nu a mai putut fi salvată și resturile au fost demontate. A urmat demolarea Bisericii Enei. <sup>s1, s2</sup>
+
+**Azi.** Pe locul blocului și al bisericii a fost ridicat un bloc nou, mai mare. Autorii blogului îl socotesc mai puțin reușit. <sup>s1</sup>
+
+**Ce nu se știe.** Proprietarul din interbelic, arhitectul și numărul victimelor din acest bloc nu apar în sursele citite. <sup>s1, s2</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Anul: lista proiectului dă 1940, dar fotografia datată 1939 de pe blogul Bucureștii Vechi și Noi arată blocul terminat.
+
+<details><summary>Surse</summary>
+
+- `s1` [4 martie 1977, pe Magheru (1)](https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/), Bucureștii Vechi și Noi, 2011
+- `s2` [Cum a fost dărâmată Biserica Enei](https://romania.europalibera.org/a/dumnezeu-ceausescu-romania-s-a-auzit-un-zgomot-cum-nu-mai-auzisem-pana-atunci-turla-s-a-prabusit-iar-intunericul-s-a-umplut-de-praf/33571466.html), Europa Liberă România
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Blocul Dunărea, Biserica Enei și blocul alb în trepte, vedere color dinspre bulevard](https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/), Willy Pragher, 1939
+- [Blocul Dunărea și altarul Bisericii Enei; dedesubt, locul în 2008](https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/), Alex Galmeanu (montaj), 1956 și 2008
+- [Partea din stânga prăbușită în 1977](https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/), 1977
+
+</details>
+
 
 <a id="cotroceni"></a>
 
@@ -4251,169 +4425,9 @@ Front de case joase cu prăvălii pe Șoseaua Ștefan cel Mare. Nu am găsit sur
 </details>
 
 
-<a id="rahova"></a>
+<a id="rahova-s"></a>
 
 ## Calea Rahovei, spre Sebastian
-
-### Biserica Sf. Ilie-Rahova
-
-Biserică ridicată în 1837-1838 în locul unui lăcaș mai vechi. În iunie 1984 a fost mutată cu 49 de metri și există și azi, în spatele blocurilor.
-
-- **Construit:** 1837-1838
-- **Ctitor sau comanditar:** Fotache Știrbey, apoi episcopul Neofit și banul George Filipescu
-- **Adresă:** Calea Rahovei (azi strada Constantin Silvestru 79)
-- **Demolat:** mutată în 1984
-- **Azi pe loc:** biserica există, mutată cu 49 de metri
-
-**Construcția.** Aici fusese biserica Gorgănel, întemeiată în 1706 de Safta, fiica lui Constantin Brâncoveanu, și distrusă de cutremurul din 1802. Refacerea a fost pornită de vornicul Fotache Știrbey. După moartea lui, în 1828, au continuat-o Neofit, episcopul Râmnicului, și banul George Filipescu. Biserica de azi a fost ridicată în 1837-1838. <sup>s1</sup>
-
-**Evoluția.** Are plan dreptunghiular de 27,4 pe 12 metri, o absidă semicirculară, o cupolă deasupra naosului și un turn pătrat peste pronaos. În 1874 a trecut printr-o restaurare mare, iar Gheorghe Tattarescu a pictat-o. Tot atunci au apărut clădiri noi în locul vechilor chilii. După cutremurul din 1940 a fost strânsă cu cabluri și cercuri de fier, ceea ce a salvat cupola. <sup>s1, s2</sup>
-
-**Povești.** O fotografie veche, probabil din vremea Războiului de Independență, arată biserica și clădirile din jur aproape neschimbate timp de un secol. <sup>s2</sup>
-
-**Demolarea.** Demolările din 1982-1985 au adus-o în pragul dispariției. Preotul și enoriașii au protestat. Clădirile din jur au fost dărâmate, iar în iunie 1984 biserica a fost mutată cu 49 de metri. <sup>s1, s2</sup>
-
-**Azi.** Se află în spatele blocurilor, la adresa din strada Constantin Silvestru 79, după Wikipedia. A fost renovată după 1989 și resfințită în 1994. Este monument istoric. <sup>s1</sup>
-
-**Unde sursele nu se potrivesc**
-
-- ZF spune că ctitorii de după 1738 au fost meșteșugari, între care cizmari. Wikipedia îi numește pentru refacerea din secolul al XIX-lea pe Știrbey, Neofit și Filipescu.
-
-<details><summary>Surse</summary>
-
-- `s1` [St. Elijah–Rahova Church](https://en.wikipedia.org/wiki/St._Elijah%E2%80%93Rahova_Church), Wikipedia
-- `s2` [Peregrinarea silită a bisericii Sf. Ilie din Rahova](https://www.zf.ro/ziarul-de-duminica/peregrinarea-silita-a-bisericii-sf-ilie-din-rahova-3481098), Ziarul de Duminică (ZF), 2008
-
-</details>
-
-<details><summary>Imagini folosite la verificare</summary>
-
-- [Fațada și turnul, azi](https://commons.wikimedia.org/wiki/File:Biserica_Sf._Ilie_Rahova_02.JPG)
-- [Fațada, azi](https://commons.wikimedia.org/wiki/File:Biserica_Sf._Ilie_Rahova_01.JPG)
-
-</details>
-
-
-### Biserica Sf. Nicolae-Vlădica
-
-Parohie din fosta mahala a Vlădicăi, pornită din ctitoria unui mitropolit din secolul al XVIII-lea. Biserica de azi a înlocuit două lăcașuri unite și a rămas pe loc.
-
-- **Construit:** prima biserică între 1738 și 1753; cea de azi fără an în surse
-- **Ctitor sau comanditar:** mitropolitul Neofit Cretanul; biserica nouă cu sprijinul primarului Delavrancea
-- **Proprietar în interbelic:** parohia
-- **Adresă:** zona străzii Justiției și bulevardului Regina Maria
-- **Azi pe loc:** biserica există
-
-**Construcția.** Prima biserică de zid a fost ridicată de mitropolitul Neofit Cretanul, care a păstorit între 1738 și 1753. Ea stătea în locul numit Țigănia Mitropoliei, devenit mahalaua Vlădicăi. Apare pe o hartă a Bucureștiului din 1761 ca biserică din zid. <sup>s1</sup>
-
-**Evoluția.** Când s-a trasat Bulevardul Maria, azi Regina Maria, o parte din terenul parohiei a fost expropriată. Delavrancea, pe atunci primar, a obținut unirea parohiilor Sf. Nicolae Vlădica și Sf. Nicolae din Prund și ridicarea unei biserici noi, cu ambele nume. Fațada de azi are două turnuri, un arc mare central, rozete și un pridvor pe coloane grupate. <sup>s1, s2</sup>
-
-**Povești.** În 1794, protopopul Stoica, soția și fiica lor au făcut donații bisericii, între care vase sfinte noi. La mijlocul secolului al XIX-lea, epitropa Maria Arion a dăruit parohiei o casă. O cruce de piatră din vechea ctitorie se păstrează într-o curte de pe bulevardul Regina Maria. <sup>s1</sup>
-
-**Azi.** Biserica există și este în uz, la capătul străzii Justiției. <sup>s2</sup>
-
-**Ce nu se știe.** Sursele citite nu dau anul exact al bisericii noi și nici arhitectul. <sup>s1, s3</sup>
-
-**Unde sursele nu se potrivesc**
-
-- O lucrare a protopopiatului trece Sf. Nicolae din Prund între bisericile din vremea lui Brâncoveanu, iar Vlădica într-o listă din secolul al XVIII-lea.
-
-<details><summary>Surse</summary>
-
-- `s1` [Biserica Vlădicăi din Țigănia Mitropoliei](https://jurnalul.ro/special-jurnalul/reportaje/bucuresti-555-biserica-vladicai-din-tigania-mitropoliei-680972.html), Jurnalul
-- `s2` [Fotografie a bisericii, 2017, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg), 2017
-- `s3` [Istoric Protoieria II Capitală](https://protopopiatul2capitala.ro/wp-content/uploads/2014/12/Istoric-Prot-2.pdf), Protopopiatul 2 Capitală, 2014
-
-</details>
-
-<details><summary>Imagini folosite la verificare</summary>
-
-- [Fațada de vest cu turnurile și pridvorul](https://commons.wikimedia.org/wiki/File:Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg), 2017
-
-</details>
-
-
-### Palatul Bragadiru
-
-Palat de cultură și petrecere ridicat de berarul Dumitru Marinescu Bragadiru lângă fabrica lui, pe Calea Rahovei. Există și azi și găzduiește evenimente.
-
-- **Construit:** proiect 1894, lucrări din jur de 1905
-- **Arhitect:** Anton Shuckerl
-- **Ctitor sau comanditar:** Dumitru Marinescu Bragadiru
-- **Proprietar în interbelic:** familia Marinescu Bragadiru
-- **Adresă:** Calea Rahovei 147-153
-- **Azi pe loc:** palatul există, spațiu de evenimente
-
-**Construcția.** Planurile, datate 1894, aparțin arhitectului austriac Anton Shuckerl. Lucrările au început în jur de 1905. La început i s-a spus „Colosul”. Era gândit ca un loc de cultură și odihnă aproape de muncitorii fabricii, cu bibliotecă, popicărie, sală de bal folosită și pentru teatru sau concerte, birouri, prăvălii la parter și grădină de vară. <sup>s1, s2</sup>
-
-**Proprietari în interbelic.** Palatul a rămas al familiei Bragadiru până în 1948. Dumitru Marinescu, născut în 1842, a pornit ca ucenic la distileria lui Iancu Ștefănescu și i-a devenit asociat. Sursele nu dau amănunte despre viața palatului între războaie. <sup>s1, s2</sup>
-
-**Povești.** Afacerile lui Marinescu au prosperat în timpul războiului din 1877, iar câștigul a mers într-o fabrică de spirt rafinat. A dăruit orașului teren pentru bulevardul Coșbuc și strada Elena Doamna. A plătit și linia telefonică până la fabrica de spirt. <sup>s2</sup>
-
-**Evoluția.** La 11 iunie 1948 bunurile familiei au fost confiscate. Palatul a devenit Casa de cultură „Lenin” a Sectorului V și a funcționat așa până în 1989. Apoi a fost neglijat. <sup>s1, s2</sup>
-
-**Azi.** În 2003 a fost retrocedat moștenitorilor direcți, care l-au restaurat. Sala mare, numită Colosseum, găzduiește nunți, baluri și alte evenimente. <sup>s1, s2</sup>
-
-**Unde sursele nu se potrivesc**
-
-- Proiectul dă 1894-1905. Surse: planuri din 1894, lucrări începute în jur de 1905, deși palatul ar apărea pe hărți din 1895-1899.
-
-<details><summary>Surse</summary>
-
-- `s1` [The Bragadiru Palace in Bucharest](https://rri.ro/en/features-and-reports/rri-encyclopaedia/the-bragadiru-palace-in-bucharest-id164684.html), Radio România Internațional
-- `s2` [Palatul Bragadiru, o poveste de 100 de ani](https://www.forbes.ro/palatul-bragadiru-o-poveste-de-100-de-ani-2-231098), Forbes România
-- `s3` [Palatul Bragadiru, colosul culturii (articol sponsorizat)](https://www.forbes.ro/palatul-bragadiru-colosul-culturii-369353), Forbes România
-
-</details>
-
-<details><summary>Imagini folosite la verificare</summary>
-
-- [Fațada de la Calea Rahovei, azi, cu cupola de la capăt](https://commons.wikimedia.org/wiki/File:147-153,_Calea_Rahovei,_Bucharest_%28Romania%29.jpg)
-- [Ilustrată veche: colțul cu cupolă, grădina și grilajul](https://commons.wikimedia.org/wiki/File:Old_photo_of_Palatul_Bragadiru,_Bucharest.jpg)
-
-</details>
-
-
-### Fabrica de bere Rahova
-
-Berăria lui Dumitru Marinescu Bragadiru, naționalizată în 1948 și redenumită Rahova. Corpurile înalte încă există, în stare de ruină la data surselor.
-
-- **Construit:** 1884, circa 1900 sau 1909
-- **Ctitor sau comanditar:** Dumitru Marinescu Bragadiru
-- **Proprietar în interbelic:** „Dumitru Bragadiru și fiii”
-- **Adresă:** zona Calea Rahovei și bulevardul George Coșbuc
-- **Azi pe loc:** corpuri părăsite și degradate (la 2017)
-
-**Construcția.** Marinescu Bragadiru a văzut că în sudul țării nu se producea bere și a ridicat o fabrică. Anii diferă între surse: Radio România Internațional spune că berăria a pornit în 1884, Forbes că a fost terminată în 1909, iar Profit o datează în jurul lui 1900. <sup>s1, s2, s3</sup>
-
-**Proprietari în interbelic.** Fabrica purta numele „Dumitru Bragadiru și fiii”. Între războaie a dus o concurență aprigă cu berăria Luther. <sup>s3</sup>
-
-**Evoluția.** La 11 iunie 1948 a fost naționalizată și a devenit Bere Rahova. Marca nu mai este pe piață. Clădirea a fost abandonată după 1989 și privatizată în 1998. <sup>s2, s3, s4</sup>
-
-**Povești.** Fondatorul a plătit din banii lui o linie telefonică până la fabrica de spirt și a dăruit orașului teren pentru bulevardul Coșbuc. <sup>s2</sup>
-
-**Azi.** Fabrica este monument istoric. În ianuarie 2017 s-au prăbușit o parte din acoperiș și un zid, iar bulevardul Coșbuc a fost închis. Primăria a amendat proprietarul. La acea dată fusese renovat doar un corp, cel dinspre Calea Rahovei. <sup>s4</sup>
-
-**Unde sursele nu se potrivesc**
-
-- Anul fabricii: 1884 (RRI), circa 1900 (Profit), 1909 (Forbes, ca an de terminare).
-
-<details><summary>Surse</summary>
-
-- `s1` [The Bragadiru Palace in Bucharest](https://rri.ro/en/features-and-reports/rri-encyclopaedia/the-bragadiru-palace-in-bucharest-id164684.html), Radio România Internațional
-- `s2` [Palatul Bragadiru, o poveste de 100 de ani](https://www.forbes.ro/palatul-bragadiru-o-poveste-de-100-de-ani-2-231098), Forbes România
-- `s3` [Solca, Azuga, Grivița, Rahova: fabrici sau mărci de bere dispărute](https://profit.ro/profitul-tau/entertainment/solca-azuga-grivita-rahova-fabrici-sau-marci-de-bere-disparute-14476359), Profit.ro
-- `s4` [Articol despre fosta fabrică de bere Rahova](https://hotnews.ro/?p=418463), HotNews, 2017
-
-</details>
-
-<details><summary>Imagini folosite la verificare</summary>
-
-- [Cele două corpuri înalte, văzute din teren](https://commons.wikimedia.org/wiki/File:Fabrica_de_bere_Bragadiru_01.jpg)
-- [Ansamblul cu turnul de colț](https://commons.wikimedia.org/wiki/File:Fabrica_de_bere_Bragadiru.jpg), Reptilianul (semnătură pe imagine)
-
-</details>
-
 
 ### Calea Rahovei, spre Petre Ispirescu
 

@@ -148,35 +148,40 @@
     "ce": "Lipsește vestibulul de vest, cu intrarea între două coloane și fronton",
     "in_fotografie": "Text de istoric (nu se vede în fotografia din 1985): vestibul adăugat în 1900 în fața pronaosului",
     "in_randare": "Ușă arcuită direct în peretele de vest, fără portic",
-    "imagine": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/"
+    "imagine": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mare",
     "ce": "Turla-clopotniță de pe pronaos e prea mică și scundă",
     "in_fotografie": "Istoricul o descrie mai zveltă și mai înaltă decât turla naosului; în fotografie turla vizibilă are tambur înalt cu ferestre lungi",
     "in_randare": "Turnuleț mic cu acoperiș ascuțit, lângă un tambur mult mai lat",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-11-e1297546104446.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-11-e1297546104446.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Acoperișul turlei mari are altă formă",
     "in_fotografie": "Calotă bulbată turtită, cu lanternă și cruce",
     "in_randare": "Calotă netedă, joasă, fără lanternă",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-11-e1297546104446.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-11-e1297546104446.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Fațadele nu urmează descrierea",
     "in_fotografie": "Istoric: două registre inegale cu panouri dreptunghiulare, cel de sus mai scund; ferestre cu partea de sus semicirculară",
     "in_randare": "Registru superior înalt cu arcade oarbe, ferestre mici dreptunghiulare",
-    "imagine": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/"
+    "imagine": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Lipsește frontonul de vest cu cruce",
     "in_fotografie": "Istoric: fronton cu cruce de zidărie pe fațada de vest",
     "in_randare": "Fațadă de vest terminată cu acoperiș drept în pantă",
-    "imagine": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/"
+    "imagine": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/",
+    "stare": "rezolvat"
    }
   ]
  }

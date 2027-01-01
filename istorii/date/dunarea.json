@@ -1,0 +1,133 @@
+{
+ "id": "dunarea",
+ "nume": "Blocul Dunărea",
+ "rezumat": "Bloc interbelic modernist de pe Magheru, lângă Biserica Enei, cu coloane înalte pe fațadă. S-a prăbușit parțial în 1977 și a fost apoi dărâmat.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul sigur și nici arhitectul. O fotografie color a lui Willy Pragher, datată 1939, arată blocul deja terminat. Stătea între Biserica Enei și Facultatea de Arhitectură, peste drum de Maidanul Primăriei, unde e azi Teatrul Național.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În fotografii se văd cinci perechi de coloane cu capiteluri, loggii între ele, o cornișă mare și două etaje retrase cu ferestre. La parter, în 1956, firma arată restaurantul Dunărea.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Imaginile făcute de Radu Ștefănescu de la institutul de vizavi arată biserica întreagă după cutremur, în timp ce din bloc rămăsese în mare parte scheletul.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Pe 4 martie 1977 partea din stânga a blocului s-a prăbușit. Clădirea nu a mai putut fi salvată și resturile au fost demontate. A urmat demolarea Bisericii Enei.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe locul blocului și al bisericii a fost ridicat un bloc nou, mai mare. Autorii blogului îl socotesc mai puțin reușit.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Proprietarul din interbelic, arhitectul și numărul victimelor din acest bloc nu apar în sursele citite.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Bd. Magheru, lângă Biserica Enei",
+  "an_demolare": "1977",
+  "azi_pe_loc": "bloc construit după 1977"
+ },
+ "contradictii": [
+  "Anul: lista proiectului dă 1940, dar fotografia datată 1939 de pe blogul Bucureștii Vechi și Noi arată blocul terminat."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "4 martie 1977, pe Magheru (1)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2011",
+   "url": "https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Cum a fost dărâmată Biserica Enei",
+   "autor": "Europa Liberă România",
+   "an": "",
+   "url": "https://romania.europalibera.org/a/dumnezeu-ceausescu-romania-s-a-auzit-un-zgomot-cum-nu-mai-auzisem-pana-atunci-turla-s-a-prabusit-iar-intunericul-s-a-umplut-de-praf/33571466.html",
+   "tip": "articol",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://4.bp.blogspot.com/_yBuaXM1mcZE/SaxzkCsxp0I/AAAAAAAACsc/aGV8X4nXGOs/s1600/dunarea1.JPG",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/",
+   "descriere": "Blocul Dunărea, Biserica Enei și blocul alb în trepte, vedere color dinspre bulevard",
+   "autor": "Willy Pragher",
+   "an": "1939",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/",
+   "descriere": "Blocul Dunărea și altarul Bisericii Enei; dedesubt, locul în 2008",
+   "autor": "Alex Galmeanu (montaj)",
+   "an": "1956 și 2008",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzzk41VVI/AAAAAAAACss/G8gxTGtwIjY/s1600/dunarea3.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/",
+   "descriere": "Partea din stânga prăbușită în 1977",
+   "autor": "",
+   "an": "1977",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Etajele retrase de sus sunt prea scunde și fără ferestre",
+    "in_fotografie": "Două niveluri retrase înalte, cu șiruri de ferestre, și încă un rând deasupra; se văd clar în 1939 și 1956",
+    "in_randare": "Două benzi joase, pline, fără ferestre",
+    "imagine": "https://4.bp.blogspot.com/_yBuaXM1mcZE/SaxzkCsxp0I/AAAAAAAACsc/aGV8X4nXGOs/s1600/dunarea1.JPG",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Blocul alb de peste biserică",
+    "in_fotografie": "Bloc modernist în trepte, cu balcoane și volume retrase",
+    "in_randare": "Bloc simplu, plat, cu ferestre egale",
+    "imagine": "https://4.bp.blogspot.com/_yBuaXM1mcZE/SaxzkCsxp0I/AAAAAAAACsc/aGV8X4nXGOs/s1600/dunarea1.JPG"
+   }
+  ]
+ }
+}

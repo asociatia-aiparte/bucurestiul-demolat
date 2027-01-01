@@ -1,0 +1,56 @@
+{
+ "id": "lactate",
+ "nume": "„Produse Lactate”, Izvor cu Hasdeu",
+ "rezumat": "Bloc modernist cu colț rotunjit, la întâlnirea străzilor Izvor, B. P. Hasdeu și Ceres.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "La parter era magazinul de lactate. În clădirea următoare erau un magazin de pâine, o frizerie și o tutungerie, care vindea și caiete de școală.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "interbelic (dedus din arhitectură)",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Str. Izvor, colț cu str. B. P. Hasdeu și str. Ceres",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea întâi)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11693",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-1.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11693",
+   "descriere": "„Produse Lactate”",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": []
+ }
+}

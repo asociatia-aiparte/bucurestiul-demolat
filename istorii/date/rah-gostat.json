@@ -3,23 +3,105 @@
  "nume": "Prăvăliile de la Surugiilor",
  "rezumat": "Front de prăvălii cu Gostat și magazin de mobilă pe Calea Rahovei, fotografiat în 1978. Strada Surugiilor a fost înlocuită de Șoseaua Progresului, inaugurată în 1988.",
  "sectiuni": [
-  {"titlu": "Evoluția", "text": "În 1978 aici era un front de case cu prăvălii la parter: un magazin Gostat, un magazin cu firma de mobilă și o clădire cu două atice înalte. Linia de tramvai trecea prin mijlocul străzii, cu refugiu pentru călători.", "surse": ["s1"]},
-  {"titlu": "Demolarea", "text": "Casele au dispărut în anii 1980. Ceaușescu plănuise aici un complex agroalimentar, din seria numită popular „circurile foamei”. Lucrarea a fost abandonată după 1989. Șantierul neîngrădit a fost periculos: sursa relatează că un om a alunecat în el și s-a rănit într-un fier-beton.", "surse": ["s1"]},
-  {"titlu": "Povești", "text": "Șoseaua Progresului a fost numită și Trafic Greu. Înaintea ei exista doar o străduță, Surugiilor.", "surse": ["s1"]},
-  {"titlu": "Azi", "text": "Pe locul șantierului abandonat s-a deschis, la 1 noiembrie 2008, mallul Liberty Center.", "surse": ["s1"]}
+  {
+   "titlu": "Evoluția",
+   "text": "În 1978 aici era un front de case cu prăvălii la parter: un magazin Gostat, un magazin cu firma de mobilă și o clădire cu două atice înalte. Linia de tramvai trecea prin mijlocul străzii, cu refugiu pentru călători.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Casele au dispărut în anii 1980. Ceaușescu plănuise aici un complex agroalimentar, din seria numită popular „circurile foamei”. Lucrarea a fost abandonată după 1989. Șantierul neîngrădit a fost periculos: sursa relatează că un om a alunecat în el și s-a rănit într-un fier-beton.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Șoseaua Progresului a fost numită și Trafic Greu. Înaintea ei exista doar o străduță, Surugiilor.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe locul șantierului abandonat s-a deschis, la 1 noiembrie 2008, mallul Liberty Center.",
+   "surse": [
+    "s1"
+   ]
+  }
  ],
- "fapte": {"an_constructie": "", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Calea Rahovei, la intersecția cu fosta stradă Surugiilor", "an_demolare": "anii 1980", "azi_pe_loc": "Șoseaua Progresului și zona Liberty Center"},
- "contradictii": ["Proiectul vorbește despre un depozit de lemne. Fotografia din 1978 arată litere „BILA”, cel mai probabil capătul cuvântului „MOBILA”, iar sursa citită nu menționează lemne."],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Rahovei, la intersecția cu fosta stradă Surugiilor",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": "Șoseaua Progresului și zona Liberty Center"
+ },
+ "contradictii": [
+  "Proiectul vorbește despre un depozit de lemne. Fotografia din 1978 arată litere „BILA”, cel mai probabil capătul cuvântului „MOBILA”, iar sursa citită nu menționează lemne."
+ ],
  "surse": [
-  {"id": "s1", "titlu": "Trecut și prezent pe Calea Rahovei", "autor": "Bucureștii Vechi și Noi", "an": "2010", "url": "https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/", "tip": "blog", "citita": true}
+  {
+   "id": "s1",
+   "titlu": "Trecut și prezent pe Calea Rahovei",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/",
+   "tip": "blog",
+   "citita": true
+  }
  ],
  "imagini": [
-  {"url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/", "descriere": "Frontul cu Gostat și mobilă, dinspre partea opusă", "autor": "Dan Vartanian", "an": "1978", "licenta": "", "vazuta": true},
-  {"url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-14-e1298665460699.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/", "descriere": "Partea opusă, cu străzile Stan Tabără și Ștefan Dincă", "autor": "Dan Vartanian", "an": "1978", "licenta": "", "vazuta": true}
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/",
+   "descriere": "Frontul cu Gostat și mobilă, dinspre partea opusă",
+   "autor": "Dan Vartanian",
+   "an": "1978",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-14-e1298665460699.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/",
+   "descriere": "Partea opusă, cu străzile Stan Tabără și Ștefan Dincă",
+   "autor": "Dan Vartanian",
+   "an": "1978",
+   "licenta": "",
+   "vazuta": true
+  }
  ],
- "verificare": {"imagini_comparate": 2, "concluzie": "diferă", "diferente": [
-  {"gravitate": "mare", "ce": "Firma „BILĂ · LEMNE” este greșită", "in_fotografie": "Se văd literele „BILA” după un stâlp și un copac, foarte probabil „MOBILA”", "in_randare": "Firmă „BILĂ · LEMNE” pe o prăvălie joasă", "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg"},
-  {"gravitate": "mare", "ce": "Volumele și acoperișurile", "in_fotografie": "Corp din mijloc cu mansardă cu trei ferestre și gang de trecere; casa Gostat cu acoperiș în pante; casa din stânga cu două atice în formă de turnulețe", "in_randare": "Cutii cu acoperiș plat și parapet drept, fără mansardă, gang sau turnulețe", "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg"},
-  {"gravitate": "mica", "ce": "Refugiul de tramvai și stâlpii", "in_fotografie": "Refugiu de stație, șine aparente, stâlp cu lămpi duble", "in_randare": "Asfalt neted, un singur stâlp de lemn", "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg"}
- ]}
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Firma „BILĂ · LEMNE” este greșită",
+    "in_fotografie": "Se văd literele „BILA” după un stâlp și un copac, foarte probabil „MOBILA”",
+    "in_randare": "Firmă „BILĂ · LEMNE” pe o prăvălie joasă",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Volumele și acoperișurile",
+    "in_fotografie": "Corp din mijloc cu mansardă cu trei ferestre și gang de trecere; casa Gostat cu acoperiș în pante; casa din stânga cu două atice în formă de turnulețe",
+    "in_randare": "Cutii cu acoperiș plat și parapet drept, fără mansardă, gang sau turnulețe",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Refugiul de tramvai și stâlpii",
+    "in_fotografie": "Refugiu de stație, șine aparente, stâlp cu lămpi duble",
+    "in_randare": "Asfalt neted, un singur stâlp de lemn",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg"
+   }
+  ]
+ }
 }

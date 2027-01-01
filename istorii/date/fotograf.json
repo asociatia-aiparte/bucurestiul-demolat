@@ -1,0 +1,56 @@
+{
+ "id": "fotograf",
+ "nume": "„La fotograf”, Mihai Vodă 66",
+ "rezumat": "Casă cu intrare boltită, căreia vecinii îi spuneau „la fotograf”.",
+ "sectiuni": [
+  {
+   "titlu": "Povești",
+   "text": "În clădire fusese un atelier foto. Autorul își amintește că a furat cândva piersici din curte și că nu l-a prins nimeni. În față începea strada Alexandru Orăscu, iar mai sus era „rondul”, unde se întâlneau Mihai Vodă, Fonteriei și Puțul cu Apă Rece.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Str. Mihai Vodă 66 (numărul este dat din memorie)",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s3",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea a treia)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11727",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-25.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11727",
+   "descriere": "Portalul boltit",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": []
+ }
+}

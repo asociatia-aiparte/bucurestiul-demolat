@@ -1,0 +1,222 @@
+{
+ "id": "enei",
+ "nume": "Biserica Enei",
+ "rezumat": "Biserică de lângă Universitate, ridicată în 1720-1724 și demolată în aprilie 1977. A trecut de cutremur cu avarii mici.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Biserica de zid a fost ridicată în anii 1720-1724. A luat locul unei ctitorii din lemn din 1611. La început i se spunea Biserica Ienei. Unele texte dau 1611 drept an al întemeierii și o socotesc un exemplu de stil brâncovenesc timpuriu.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Înăuntru erau picturi murale făcute de Gheorghe Tattarescu și fresce mai vechi. O fotografie din mai 1944, după bombardament, arată zidurile albe, două rânduri de arcade oarbe și un brâu cu zimți. În fotografia din 1956 registrul de jos al altarului are panouri dreptunghiulare.",
+   "surse": [
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Radu Ștefănescu, student în anul V la Arhitectură, a fotografiat biserica de la ferestrele institutului. Pe 29 aprilie 1977 a intrat în șantier cu fotograful Dinu Lazăr, spunând că au de făcut un releveu. Au tras diapozitive color cât un colonel era atent în altă parte.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "După cutremurul din 4 martie 1977 biserica avea doar avarii mici și experții au socotit-o sigură. Comisia Monumentelor a refuzat demolarea. A fost apoi desființată prin decret. Arhitecta Dorothee Hasnaș spune că macarale au lovit biserica de două ori, ca să producă stricăciuni. Pe 28 și 29 aprilie au căzut pridvorul, naosul și turla de deasupra lui. Pe 30 aprilie cablurile trase de blindate s-au rupt. Au fost aduse altele mai groase, curentul a fost tăiat și turla principală a căzut pe întuneric. Profesorul Ștefănescu spune că Biserica Ortodoxă ceruse cu câteva zile înainte scoaterea ei din lista monumentelor.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe locul bisericii și al Blocului Dunărea stă un bloc nou, mai mare. Numele unei străzi păstrează amintirea lăcașului. Pe bulevard se mai vede un gard de fier atribuit bisericii.",
+   "surse": [
+    "s5",
+    "s1",
+    "s7"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit în sursele citite numele ctitorului de la 1720 și nici ce s-a salvat din frescă sau din piatră.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1720-1724",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "lângă Universitate, pe Bd. Nicolae Bălcescu",
+  "an_demolare": "1977",
+  "azi_pe_loc": "bloc construit după 1977"
+ },
+ "contradictii": [
+  "Anul: Wikipedia dă 1720-1724 pentru clădirea de zid și 1611 pentru lăcașul de lemn; bucharest.ro și profit.ro dau 1611 ca întemeiere a monumentului."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Biserica Enei",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://ro.wikipedia.org/wiki/Biserica_Enei",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "„Dumnezeu! Ceaușescu!”: cum a fost dărâmată Biserica Enei",
+   "autor": "Europa Liberă România",
+   "an": "",
+   "url": "https://romania.europalibera.org/a/dumnezeu-ceausescu-romania-s-a-auzit-un-zgomot-cum-nu-mai-auzisem-pana-atunci-turla-s-a-prabusit-iar-intunericul-s-a-umplut-de-praf/33571466.html",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Biserici dărâmate de comuniști",
+   "autor": "Bucuresti.ro / profit.ro",
+   "an": "",
+   "url": "https://profit.ro/de-weekend/bucuresti-ro-biserici-daramate-de-comunisti-nicolae-ceausescu-a-ordonat-distrugerea-lor-dupa-1977-22192996",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Cutremurul din 1977 (România)",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://ro.wikipedia.org/wiki/Cutremurul_din_1977_(Rom%C3%A2nia)",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "4 martie 1977, pe Magheru (1)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2011",
+   "url": "https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s6",
+   "titlu": "Fotografie din 6 mai 1944",
+   "autor": "Willy Pragher, Staatsarchiv Freiburg",
+   "an": "1944",
+   "url": "https://commons.wikimedia.org/wiki/File:Bukarest-_Bomben_auf_Bukarest%2C_Stra%C3%9Fe_Barthou_mit_Biserica_Enei_%28Enei-Kirche%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._037610.jpeg",
+   "tip": "fotografie",
+   "citita": true
+  },
+  {
+   "id": "s7",
+   "titlu": "Gardul de fier al Bisericii Enei",
+   "autor": "Neoclassicism Enthusiast",
+   "an": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Original_fence_of_Biserica_Enei_from_the_Belle_%C3%89poque%2C_on_Bulevardul_Nicolae_B%C4%83lcescu_%2801%29.jpg",
+   "tip": "fotografie",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/",
+   "descriere": "Blocul Dunărea și altarul Bisericii Enei; dedesubt, locul în 2008",
+   "autor": "Alex Galmeanu (montaj)",
+   "an": "1956 și 2008",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://4.bp.blogspot.com/_yBuaXM1mcZE/SaxzkCsxp0I/AAAAAAAACsc/aGV8X4nXGOs/s1600/dunarea1.JPG",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2011/02/4-martie-1977-pe-magheru-1/",
+   "descriere": "Blocul Dunărea, Biserica Enei și blocul alb în trepte, vedere color dinspre bulevard",
+   "autor": "Willy Pragher",
+   "an": "1939",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bukarest-_Bomben_auf_Bukarest%2C_Stra%C3%9Fe_Barthou_mit_Biserica_Enei_%28Enei-Kirche%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._037610.jpeg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bukarest-_Bomben_auf_Bukarest%2C_Stra%C3%9Fe_Barthou_mit_Biserica_Enei_%28Enei-Kirche%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._037610.jpeg",
+   "descriere": "Latura lungă, altarul și turla după bombardament",
+   "autor": "Willy Pragher",
+   "an": "1944",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/c/cd/1977_Biserica_Ienei_foto_5_%28better_picture%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:1977_Biserica_Ienei_foto_5_%28better_picture%29.jpg",
+   "descriere": "Demolarea, cu utilaje militare",
+   "autor": "Radu Ștefănescu",
+   "an": "1977",
+   "licenta": "domeniu public",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/25/Original_fence_of_Biserica_Enei_from_the_Belle_%C3%89poque%2C_on_Bulevardul_Nicolae_B%C4%83lcescu_%2801%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Original_fence_of_Biserica_Enei_from_the_Belle_%C3%89poque%2C_on_Bulevardul_Nicolae_B%C4%83lcescu_%2801%29.jpg",
+   "descriere": "Gardul de fier de pe bulevard",
+   "autor": "Neoclassicism Enthusiast",
+   "an": "2023",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 5,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Acoperișul în pantă de peste altar lipsește",
+    "in_fotografie": "Acoperiș poligonal înalt, din tablă închisă la culoare, cu vârf și horn deasupra altarului (1956; se vede și în 1944)",
+    "in_randare": "Doar streașina; peste altar nu se vede nicio pantă",
+    "imagine": "https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Registrul de jos al altarului",
+    "in_fotografie": "În 1956: panouri dreptunghiulare și fereastră dreptunghiulară cu ancadrament de piatră. În 1944 apar arcade, deci starea diferă după an",
+    "in_randare": "Arcade și fereastră arcuită",
+    "imagine": "https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Culoarea cupolei și a învelitorilor",
+    "in_fotografie": "Închise la culoare în 1944 și 1956 (în fotografia color din 1939 cupolele par gri)",
+    "in_randare": "Gri foarte deschis",
+    "imagine": "https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Cornișa turlei",
+    "in_fotografie": "Cornișă profilată, strânsă pe tambur; cupolă rotunjită mai înaltă",
+    "in_randare": "Streașină lată, evazată, ca o pălărie",
+    "imagine": "https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Crucea de pe turlă și rozetele",
+    "in_fotografie": "Cruce bogat traforată; rozete în plăci pătrate, jos în registrul de sus",
+    "in_randare": "Cruce simplă; rozete mici, mai sus",
+    "imagine": "https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg"
+   }
+  ]
+ }
+}

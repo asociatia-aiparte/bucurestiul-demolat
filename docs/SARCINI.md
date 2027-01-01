@@ -23,8 +23,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Hala Unirii `hala`
 
-- [ ] **mare**: Forma acoperișului. În fotografie: Acoperiș mare de tablă în patru pante, care urcă spre un lanternou central retras, cu propriul acoperiș în patru ape. [fotografia](https://1.bp.blogspot.com/_iDRlyfXvxlQ/SDciNBZTzLI/AAAAAAAAAOY/jhCHadW71Ow/s1600/planseu+beton+la+unirii+anii+30.jpg)
-- [ ] **medie**: Pereții de la parter. În fotografie: Pereți închiși cu panouri verticale și vitraje; în jurul bazei sunt mici clădiri și tarabe lipite de hală. [fotografia](https://1.bp.blogspot.com/_iDRlyfXvxlQ/SDciNBZTzLI/AAAAAAAAAOY/jhCHadW71Ow/s1600/planseu+beton+la+unirii+anii+30.jpg)
 - [ ] **mica**: Forma în plan. În fotografie: Plan aproape pătrat, cu laturi egale. [fotografia](https://3.bp.blogspot.com/_iDRlyfXvxlQ/SDcZ2hZTzCI/AAAAAAAAANQ/HSvNTuRE6Dw/s1600/hala-unirii+1927+.jpg)
 
 ### Palatul de Justiție `tribunal`
@@ -43,13 +41,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 - [ ] **medie**: Corpul alb cu pilaștri de lângă blocul din dreapta. În fotografie: Imediat după blocul cu rotondă urmează o clădire albă, înaltă, cu pilaștri pe câteva etaje. [fotografia](https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg)
 - [ ] **mica**: Coronamentul rotondei. În fotografie: Tambur cu colonetă dreaptă și un inel simplu deasupra. [fotografia](https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg)
 - [ ] **mica**: Parterul. În fotografie: La parter sunt firme și vitrine diferite. [fotografia](https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg)
-
-### Magazinul Unirea `unirea`
-
-- [ ] **mare**: Ritmul fațadei este inversat. În fotografie: Travei verticale: pereți-cortină înalți de sticlă, despărțiți de pilaștri albi pe toată înălțimea. [fotografia](https://upload.wikimedia.org/wikipedia/commons/6/61/RO_B_Magazinul_Unirea_communism_1.jpg)
-- [ ] **mare**: Volumetria. În fotografie: Volum în trepte: un corp mai înalt spre colț, retrageri, acoperiș cu etaje tehnice și o atică lată deasupra vitrajelor. [fotografia](https://upload.wikimedia.org/wikipedia/commons/6/61/RO_B_Magazinul_Unirea_communism_1.jpg)
-- [ ] **medie**: Firmele. În fotografie: Emblema „U” pe verticală la colțuri și în vârf; literele „UNIREA” deasupra copertinei de la parter. [fotografia](https://upload.wikimedia.org/wikipedia/commons/6/61/RO_B_Magazinul_Unirea_communism_1.jpg)
-- [ ] **medie**: Parterul. În fotografie: Copertină ieșită pe stâlpi groși, cu intrări retrase și vitrine. [fotografia](https://upload.wikimedia.org/wikipedia/commons/6/61/RO_B_Magazinul_Unirea_communism_1.jpg)
 
 ## Dealul Mihai Vodă
 
@@ -106,7 +97,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Monumentul Eroilor Pompieri `pompieri`
 
-- [ ] **mare**: Forma aripilor Victoriei. În fotografie: Aripi compacte, pline, ridicate îngust în spatele figurii. [fotografia](https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg)
 - [ ] **medie**: Volumul statuilor. În fotografie: Grup compact, cu draperii ample și voluminoase. [fotografia](https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg)
 - [ ] **mica**: Gardul de fier. În fotografie: În fotografiile vechi nu există gard de fier, doar un mic spațiu verde cu bordură. [fotografia](https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg)
 
@@ -168,19 +158,13 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Piața Puișor `puisor`
 
-- [ ] **mare**: Alimentara din colț. În fotografie: Casă veche numai cu parter, acoperiș în patru ape, colț teșit cu intrare, litere mari ALIMENTARA și vitrine late. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg)
 - [ ] **medie**: Liniile de tramvai. În fotografie: Linii care se curbează și se ramifică în intersecție. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg)
 - [ ] **mica**: Pavajul și firele. În fotografie: Piatră cubică și multe fire aeriene de tramvai. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg)
-
-### Poșta Puișor `posta-p`
-
-- [ ] **mare**: Numărul de etaje și stilul. În fotografie: Bloc modernist cu parter și șase etaje, grilă deasă de ferestre între lamele verticale, antenă pe acoperiș plat. [fotografia](https://2.bp.blogspot.com/-L5w8yWI86E4/ThIKgvzX4KI/AAAAAAAAIQk/TEBAcOH7mxw/s1600/IMG_0200.jpg)
 
 ## Antim și Dealul Mitropoliei
 
 ### Mănăstirea Antim `antim-m`
 
-- [ ] **mare**: Lipsesc cele două turnulețe de pe colțurile turnului de intrare. În fotografie: Doi pilaștri înalți care se termină cu foișoare mici cu cupolă și cruce, de o parte și de alta. [fotografia](https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg)
 - [ ] **medie**: Treapta de sus are streașină și arcaturi diferite. În fotografie: Streașină lată și întunecată, șiruri de arcade oarbe în mai multe registre, ferestre în nișe arcuite. [fotografia](https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg)
 - [ ] **medie**: Medalionul de deasupra porții e gol. În fotografie: Mozaic rotund colorat cu o icoană. [fotografia](https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg)
 - [ ] **mica**: Cupola e mai mare și mai deschisă. În fotografie: Cupolă mică, verde închis, pe jumătate ascunsă de streașină. [fotografia](https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg)
@@ -193,7 +177,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Catedrala Patriarhală `catedrala`
 
-- [ ] **mare**: Pridvorul are prea multe arcade. În fotografie: Șapte arcade pe latura din față. [fotografia](https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg)
 - [ ] **medie**: Turlele sunt prea scunde și prea simple. În fotografie: Trei turle înalte, vizibile din față, cu multe nișe și ferestre înguste, cruci mari lucrate. [fotografia](https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg)
 - [ ] **mica**: Lipsesc calotele metalice de pe acoperișul pridvorului. În fotografie: Trei cupole joase de tablă deasupra cornișei. [fotografia](https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg)
 - [ ] **mica**: Lipsesc treptele late din fața intrării. În fotografie: Trepte semicirculare și porțițe de fier între coloane. [fotografia](https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg)
@@ -206,15 +189,7 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Reședința patriarhală `resedinta`
 
-- [ ] **mare**: Paraclisul cu turla lui înaltă nu apare în ansamblul reședinței. În fotografie: Paraclis cu abside și turlă înaltă cu cupolă, lângă un gang boltit cu foișor. [fotografia](https://patriarhia.ro/wp-content/uploads/2025/06/Resedinta-Patriarhala-Exterior-scaled.jpg)
 - [ ] **medie**: Nu se vede pridvorul de intrare dinspre curte. În fotografie: Pridvor ieșit cu trei arcade, scară și acoperiș propriu. [fotografia](https://upload.wikimedia.org/wikipedia/commons/a/ad/RO_B_-_Re%C8%99edin%C8%9Ba_Patriarhal%C4%83_%28Patriarhia_Bisericii_Ortodoxe_Rom%C3%A2ne%29.jpg)
-
-### Clopotnița Mitropoliei `clopotnita-m`
-
-- [ ] **mare**: Materialul și culoarea sunt greșite. În fotografie: Cărămidă roșie aparentă, cu brâie. [fotografia](https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg)
-- [ ] **mare**: Golurile etajelor nu corespund. În fotografie: Etajul de sus are un singur gol mare arcuit pe latură; cel de mijloc are trei arcade alăturate. [fotografia](https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg)
-- [ ] **medie**: Acoperișul are altă formă. În fotografie: Calotă joasă de tablă cu streașină lată și cruce. [fotografia](https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg)
-- [ ] **medie**: Baza nu are corpurile laterale. În fotografie: Parter mai lat, cu aripi mici și nișe de o parte și de alta a porții. [fotografia](https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg)
 
 ## Calea Rahovei și Regina Maria
 
@@ -238,21 +213,9 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Fabrica de bere Rahova `fabrica`
 
-- [ ] **mare**: Lipsește turnul de colț. În fotografie: Un corp în formă de turn, mai înalt decât restul, cu două ferestre arcuite sus. [fotografia](https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru.jpg)
 - [ ] **medie**: Forma ferestrelor. În fotografie: Ferestre arcuite, mari la un nivel de jos, și ferestre triple sub cornișă. [fotografia](https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg)
 - [ ] **medie**: Acoperișul corpului alb. În fotografie: Streașină lată, închisă la culoare, cu un șir de lucarne de ventilație pe margine. [fotografia](https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg)
 - [ ] **mica**: Culoare. În fotografie: Un corp tencuit alb, celălalt cu cărămidă aparentă. [fotografia](https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg)
-
-### Calea Rahovei, spre Petre Ispirescu `rah-1978`
-
-- [ ] **mare**: Casa cu loggie are altă formă. În fotografie: Casă de colț cu colț teșit, loggie ieșită în consolă pe coloane, cu arcade mici și balustradă, acoperiș în pante. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-06-e1298665108711.jpg)
-- [ ] **mare**: Lipsește șirul de case mici și ateliere. În fotografie: Clădire joasă de cărămidă cu tencuială căzută, ateliere și gard de scânduri, cu trotuar, stâlpi și copaci. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-06-e1298665108711.jpg)
-
-### Prăvăliile de la Surugiilor `rah-gostat`
-
-- [ ] **mare**: Firma „BILĂ · LEMNE” este greșită. În fotografie: Se văd literele „BILA” după un stâlp și un copac, foarte probabil „MOBILA”. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg)
-- [ ] **mare**: Volumele și acoperișurile. În fotografie: Corp din mijloc cu mansardă cu trei ferestre și gang de trecere; casa Gostat cu acoperiș în pante; casa din stânga cu două atice în formă de turnulețe. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg)
-- [ ] **mica**: Refugiul de tramvai și stâlpii. În fotografie: Refugiu de stație, șine aparente, stâlp cu lămpi duble. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg)
 
 ## Căuzași și Calea Văcărești
 
@@ -343,14 +306,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 - [ ] **medie**: Lipsește latura lungă de pe strada laterală, cu multe ferestre ornamentate. În fotografie: Lungă fațadă cu un șir de ferestre cu ornamente și un zid înalt în spate. [fotografia](https://simplybucharest.ro/wp-content/uploads/2015/11/9.jpg)
 - [ ] **mica**: Firma atelierului nu se vede. În fotografie: Firmă „Atelier fotografie” deasupra ușii de pe colțul teșit. [fotografia](https://simplybucharest.ro/wp-content/uploads/2015/11/9.jpg)
 
-### Biserica Sfânta Treime-Dudești `treime`
-
-- [ ] **mare**: Lipsește vestibulul de vest, cu intrarea între două coloane și fronton. În fotografie: Text de istoric (nu se vede în fotografia din 1985): vestibul adăugat în 1900 în fața pronaosului. [fotografia](https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/)
-- [ ] **mare**: Turla-clopotniță de pe pronaos e prea mică și scundă. În fotografie: Istoricul o descrie mai zveltă și mai înaltă decât turla naosului; în fotografie turla vizibilă are tambur înalt cu ferestre lungi. [fotografia](https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-11-e1297546104446.jpg)
-- [ ] **medie**: Acoperișul turlei mari are altă formă. În fotografie: Calotă bulbată turtită, cu lanternă și cruce. [fotografia](https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-11-e1297546104446.jpg)
-- [ ] **medie**: Fațadele nu urmează descrierea. În fotografie: Istoric: două registre inegale cu panouri dreptunghiulare, cel de sus mai scund; ferestre cu partea de sus semicirculară. [fotografia](https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/)
-- [ ] **medie**: Lipsește frontonul de vest cu cruce. În fotografie: Istoric: fronton cu cruce de zidărie pe fațada de vest. [fotografia](https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/)
-
 ### Aleea de la nr. 74-76 `alee`
 
 - [ ] **medie**: Laturile de pe alee sunt mult prea goale. În fotografie: Șir des de uși și ferestre înalte cu ancadramente, pe toată lungimea, și un balcon. [fotografia](https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-10-e1297546056580.jpg)
@@ -402,7 +357,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Paraclisul de la Văcărești `vac-p`
 
-- [ ] **mare**: Arcadele galeriei de la etaj. În fotografie: Arce polilobate (în trei lobi, cu acoladă), cu arhivolte profilate, pe tot șirul galeriei. [fotografia](https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/18/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1295.jpg)
 - [ ] **medie**: Vârful turlei. În fotografie: Acoperiș mic bulbat, cu lanternă și cruce. [fotografia](https://upload.wikimedia.org/wikipedia/commons/8/81/Biserica_Vacaresti.jpg)
 - [ ] **mica**: Poziția foișorului de fântână. În fotografie: Foișorul stă chiar în fața paraclisului, în ax. [fotografia](https://upload.wikimedia.org/wikipedia/commons/8/81/Biserica_Vacaresti.jpg)
 - [ ] **mica**: Coloanele coridorului paraclisului. În fotografie: Coloane cu fus acoperit de solzi sculptați. [fotografia](https://upload.wikimedia.org/wikipedia/commons/6/64/Coridorul_paraclisului_de_la_Manastirea_Vacaresti.jpg)
@@ -424,12 +378,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 - [ ] **mica**: Lipsesc brâul închis la culoare și soclul închis. În fotografie: Friză închisă sub cornișă și soclu închis pe tot conturul. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2023/06/140660706_1725222711012643_696121330099256508_n-696x477.jpg)
 - [ ] **mica**: Porticul e alb și fără pictură. În fotografie: Coloane în ton de piatră ocru și pictură în intrare. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2023/06/140660706_1725222711012643_696121330099256508_n-696x477.jpg)
 - [ ] **mica**: Acoperișul turlelor are altă culoare. În fotografie: Calote cenușiu-deschis, metalice. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2023/06/140660706_1725222711012643_696121330099256508_n-696x477.jpg)
-
-### Biserica Sf. Ioan Nou `sfioan`
-
-- [ ] **mare**: Lipsește pridvorul de vest. În fotografie: Pridvor deschis cu trei arcade pe coloane albe cu capiteluri, cornișă cu creneluri mici, cruce și trepte. [fotografia](https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan1_768x1024.jpg)
-- [ ] **medie**: Lipsește mozaicul din timpanul arcuit. În fotografie: Lunetă mare cu mozaic deasupra pridvorului. [fotografia](https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan2_1200x700.jpg)
-- [ ] **medie**: Turla de peste intrare are alt acoperiș. În fotografie: Foișor octogonal cu goluri arcuite și acoperiș scund în fațete. [fotografia](https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan1_768x1024.jpg)
 
 ### La Vulturul de Mare cu Peștele în Ghiare `vulturul`
 
@@ -506,7 +454,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Hala Matache `gri-hala`
 
-- [ ] **mare**: Lipsește șirul de arcade adânci în plin cintru de la parter, pe toată lungimea halei și pe pavilioanele de capăt. În fotografie: Arcade mari continue, cu arhivolte reliefate și stâlpi între ele. [fotografia](https://blogger.googleusercontent.com/img/a/AVvXsEipEpMOePgPy9PvZR7I9k9dIJhtywWRHULW5PdHRrZpH_80gQ5tC3wYQOipLPqK6BnfmaOMkjKMi47Np5vdcEf1gF9sEfxE4F3Fq2o76nnpX3dYERwraAl-DmUwgnQlPoa0cw6eB4UQRF5S7KzpjWaVRlvH5HDBPTZl3vGJqq9iUGt0O1edettzokkjQg=s900)
 - [ ] **medie**: Pavilionul central nu are fereastra mare arcuită văzută pe una dintre laturi și cartușul decorativ din fronton. În fotografie: Fronton cu cartuș în relief deasupra basoreliefului; pe altă latură, fereastră înaltă semicirculară. [fotografia](https://blogger.googleusercontent.com/img/a/AVvXsEjN3tYBPz8WubuRKLy78y87rgX2eCkufqqNxaW6ywtHwiqI3qUj_MiCh3BRQ6kfyCoiifsmh_HtxGvsxqrGjDIBckMAMqm-wmiXo2ZkdNj1_QxqexAGtXtfYhBm1LVkygmfM4-CUrDBLLp4KQpopkcf3RzGd53ycZegfy1MQpDTNCDFhmhH6I8zzwvx6g=s600)
 - [ ] **medie**: Pavilionul de capăt are prea puține ferestre. În fotografie: Mai multe grupuri de ferestre mici arcuite deasupra unui portic cu arcade. [fotografia](https://blogger.googleusercontent.com/img/a/AVvXsEipEpMOePgPy9PvZR7I9k9dIJhtywWRHULW5PdHRrZpH_80gQ5tC3wYQOipLPqK6BnfmaOMkjKMi47Np5vdcEf1gF9sEfxE4F3Fq2o76nnpX3dYERwraAl-DmUwgnQlPoa0cw6eB4UQRF5S7KzpjWaVRlvH5HDBPTZl3vGJqq9iUGt0O1edettzokkjQg=s900)
 
@@ -518,14 +465,11 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Blocul art déco de pe colț `gri-artdeco`
 
-- [ ] **mare**: Lipsește atica înaltă de pe colț, cu ceasul rotund. În fotografie: Deasupra colțului se ridică un etaj suplimentar, poligonal, cu cornișă proprie și un ochi rotund. [fotografia](http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg)
 - [ ] **medie**: Loggiile de sus sunt dispuse altfel. În fotografie: Loggii la ultimul etaj de o parte și de alta a colțului. [fotografia](http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg)
 - [ ] **mica**: Colțul e prea rotunjit. În fotografie: Colț ușor curbat, aproape teșit, cu intrare în ax. [fotografia](http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg)
 
 ### Casa Rădulescu și cinema Feroviar `gri-feroviar`
 
-- [ ] **mare**: Cupola are altă formă și alt material. În fotografie: Cupolă de învelitoare cu nervuri, cu lucarnă arcuită, lanternă și vârf mare în formă de bulb. [fotografia](http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP2NLJCeDI/AAAAAAAAHEk/KUwRx1aDz3I/s1600/feroviar.jpg)
-- [ ] **mare**: Corpul dinspre Griviței și Buzești e mult prea scurt și cu prea puține ferestre. În fotografie: Două aripi lungi cu șiruri dese de ferestre înalte cu frontoane, în jur de zece pe aripă. [fotografia](http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP20wlTSKI/AAAAAAAAHE0/sZ_jDdUEIi8/s1600/IMG_2026.jpg)
 - [ ] **medie**: Colțul rotunjit nu are compoziția reală. În fotografie: Trei ferestre mari arcuite pe colț, balcon și un fronton decorativ sub cupolă. [fotografia](http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP2NLJCeDI/AAAAAAAAHEk/KUwRx1aDz3I/s1600/feroviar.jpg)
 - [ ] **medie**: Cercurile de piatră de pe atic nu apar în fotografiile acestei clădiri. În fotografie: Atic cu ornamente și mici frontoane. [fotografia](http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP2NLJCeDI/AAAAAAAAHEk/KUwRx1aDz3I/s1600/feroviar.jpg)
 
@@ -557,7 +501,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Hotelul Roma și cinema Diana `gri-roma`
 
-- [ ] **mare**: Clădirea din model pare mult mai înaltă decât cea cu firmele hotelului. În fotografie: Casă joasă, parter și un etaj scund cu o ferestruică, cornișă imediat deasupra firmelor (dacă aceasta e clădirea hotelului). [fotografia](https://www.bucharest.ro/tthumbs/13897/800x600.jpg)
 - [ ] **medie**: Firma verticală e un panou roșu gol. În fotografie: Firmă verticală albă cu litere roșii „HOTEL ROMA” și text despre camere și baie. [fotografia](https://www.bucharest.ro/tthumbs/13897/800x600.jpg)
 - [ ] **medie**: Lipsește aglomerația de firme. În fotografie: Fațada e acoperită de firme suprapuse, plus marchize albe. [fotografia](https://www.bucharest.ro/tthumbs/13897/800x600.jpg)
 
@@ -571,14 +514,11 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Universitatea `universitatea`
 
-- [ ] **mare**: Etajul nobil al corpului central. În fotografie: Deasupra parterului e un rând de ferestre înalte, arcuite, apoi un rând de ferestre dreptunghiulare mai mici. [fotografia](https://upload.wikimedia.org/wikipedia/commons/e/ec/Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg)
-- [ ] **mare**: Mansarda și pavilioanele. În fotografie: Mansardă înaltă cu lucarne mari cu fronton, pe două registre; pavilion cu acoperiș înalt, fronton curb și statui pe coloane. [fotografia](https://upload.wikimedia.org/wikipedia/commons/e/ec/Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg)
 - [ ] **medie**: Statuia ecvestră din față. În fotografie: În 1971 statuia lui Mihai Viteazul stă pe soclu în fața fațadei. [fotografia](https://upload.wikimedia.org/wikipedia/commons/e/ec/Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg)
 - [ ] **mica**: Lucarnele cupolei de colț. În fotografie: Trei lucarne mari, bogat ornamentate, și un lanternou înalt. [fotografia](https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg)
 
 ### Institutul de Arhitectură „Ion Mincu” `arhitectura`
 
-- [ ] **mare**: Corpul de intrare monumental lipsește din randare (de verificat în model). În fotografie: Corp înalt ieșit, cu portal uriaș în arhivolte, loggii suprapuse, inscripție și acoperiș cu streașină foarte lată. [fotografia](https://upload.wikimedia.org/wikipedia/commons/6/61/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_10.jpg)
 - [ ] **medie**: Turnul de capăt. În fotografie: Turn îngust, mai înalt decât aripa, cu foișor și acoperiș piramidal. [fotografia](https://upload.wikimedia.org/wikipedia/commons/6/6b/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_07.jpg)
 - [ ] **medie**: Decorația și ferestrele. În fotografie: Piatră bogat sculptată, brâuri, medalioane; ferestre cu tâmplărie și menouri. [fotografia](https://upload.wikimedia.org/wikipedia/commons/f/f0/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_05.jpg)
 
@@ -591,17 +531,19 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Biserica Enei `enei`
 
-- [ ] de scris fișa de istorie
+- [ ] **medie**: Registrul de jos al altarului. În fotografie: În 1956: panouri dreptunghiulare și fereastră dreptunghiulară cu ancadrament de piatră. În 1944 apar arcade, deci starea diferă după an. [fotografia](https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg)
+- [ ] **medie**: Culoarea cupolei și a învelitorilor. În fotografie: Închise la culoare în 1944 și 1956 (în fotografia color din 1939 cupolele par gri). [fotografia](https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg)
+- [ ] **medie**: Cornișa turlei. În fotografie: Cornișă profilată, strânsă pe tambur; cupolă rotunjită mai înaltă. [fotografia](https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg)
+- [ ] **mica**: Crucea de pe turlă și rozetele. În fotografie: Cruce bogat traforată; rozete în plăci pătrate, jos în registrul de sus. [fotografia](https://2.bp.blogspot.com/_yBuaXM1mcZE/Saxzq1bobKI/AAAAAAAACsk/do0mplCt9S8/s1600/dunarea2.jpg)
 
 ### Blocul Dunărea `dunarea`
 
-- [ ] de scris fișa de istorie
+- [ ] **medie**: Blocul alb de peste biserică. În fotografie: Bloc modernist în trepte, cu balcoane și volume retrase. [fotografia](https://4.bp.blogspot.com/_yBuaXM1mcZE/SaxzkCsxp0I/AAAAAAAACsc/aGV8X4nXGOs/s1600/dunarea1.JPG)
 
 ## Mănăstirea Cotroceni
 
 ### Biserica Mănăstirii Cotroceni `cot-biserica`
 
-- [ ] **mare**: Turla e prea scundă și aproape ascunsă de acoperiș (o parte poate veni din unghiul apropiat). În fotografie: Tambur octogonal înalt, bine vizibil, cu acoperiș mare; ocupă aproape cât un registru de fațadă. [fotografia](https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg)
 - [ ] **medie**: Acoperișul turlei are altă formă. În fotografie: Calotă bulbată în fațete. [fotografia](https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg)
 - [ ] **medie**: Crucea turlei e mult prea mică. În fotografie: Cruce mare, ornamentată, ancorată cu tiranți. [fotografia](https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg)
 - [ ] **mica**: Treptele par prea puține în raport cu una dintre fotografii. În fotografie: Scară cu multe trepte spre intrare. [fotografia](https://dosaresecrete.ro/wp-content/uploads/2024/05/02_biserica.jpg)
@@ -626,8 +568,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Hala Traian `cal-hala`
 
-- [ ] **mare**: Lipsește rândul de ferestre de la etaj pe latura lungă. În fotografie: Deasupra parterului, șir continuu de ferestre înalte pe toată latura. [fotografia](https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg)
-- [ ] **mare**: Aripile fațadei principale nu au ferestre la etaj. În fotografie: De fiecare parte a arcului, ferestre la etaj care urmează panta frontonului. [fotografia](https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg)
 - [ ] **medie**: Frontonul are altă formă. În fotografie: Fronton triunghiular cu cartuș sculptat și numele HALA TRAIAN gravat. [fotografia](https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg)
 - [ ] **medie**: Luminatorul de pe acoperiș aproape lipsește. În fotografie: Bandă lungă de ferestre de-a lungul coamei. [fotografia](https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg)
 - [ ] **mica**: Arcul mare. În fotografie: Arc larg cu ancadrament alb și fronton mic în interiorul vitrajului. [fotografia](https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg)
@@ -647,7 +587,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Șoseaua Ștefan cel Mare, spre Lizeanu `obo-stefan`
 
-- [ ] **mare**: Blocurile nu au fațada reală. În fotografie: Benzi lungi, albe, de parapete de balcon pe toată fațada, alternate cu goluri adânci; antene pe acoperiș. [fotografia](https://upload.wikimedia.org/wikipedia/commons/9/97/Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg)
 - [ ] **medie**: Strada are alt pavaj și altă dotare. În fotografie: Piatră cubică, stâlpi cu două lămpi și fire de tramvai (în 1971). [fotografia](https://upload.wikimedia.org/wikipedia/commons/9/97/Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg)
 - [ ] **medie**: Fața blocurilor e închisă cu gard de fier. În fotografie: Trotuar cu gard viu, copaci și intrări la parter, fără gard înalt. [fotografia](https://upload.wikimedia.org/wikipedia/commons/9/97/Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg)
 
@@ -657,40 +596,8 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ## Calea Rahovei, spre Sebastian
 
-### Biserica Sf. Ilie-Rahova `sfilie`
-
-- [ ] **medie**: Mozaicurile de pe fațadă. În fotografie: Panou mare colorat deasupra pridvorului, două panouri cu sfinți în lateral și mozaic în frontonul pridvorului. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/Biserica_Sf._Ilie_Rahova_02.JPG)
-- [ ] **medie**: Compoziția frontonului. În fotografie: Corp central ieșit cu fronton, flancat de travee laterale cu cornișă dreaptă. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/Biserica_Sf._Ilie_Rahova_02.JPG)
-- [ ] **mica**: Fereastra turnului. În fotografie: Arc ascuțit. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/Biserica_Sf._Ilie_Rahova_02.JPG)
-
-### Biserica Sf. Nicolae-Vlădica `vladica`
-
-- [ ] **medie**: Cupola mare din spate nu se vede. În fotografie: O cupolă mare apare între turnuri, în spatele turnului din dreapta. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg)
-- [ ] **mica**: Culoarea pietrei și a rozetelor. În fotografie: Alb luminos, rozete cu sticlă roșie, ornament dantelat bogat pe arc. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg)
-
-### Palatul Bragadiru `bragadiru`
-
-- [ ] **mare**: Lipsește pavilionul central marcat. În fotografie: Travee centrală ieșită, cu arc mare, balcon, statui în nișe și două frontoane decorate deasupra. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_%28Romania%29.jpg)
-- [ ] **medie**: Cupola de la capăt nu se vede în cadru. În fotografie: Cupolă mare pe tambur la capătul șirului, dominantă. [fotografia](https://upload.wikimedia.org/wikipedia/commons/1/12/Old_photo_of_Palatul_Bragadiru%2C_Bucharest.jpg)
-- [ ] **medie**: Parterul. În fotografie: Uși și vitrine înalte de lemn, între pilaștri, cu chei de boltă sculptate. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_%28Romania%29.jpg)
-- [ ] **medie**: Relația cu strada și firma de pe fațadă. În fotografie: Fațada stă direct pe trotuarul Căii Rahovei, fără firma „Casa de cultură”. [fotografia](https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_%28Romania%29.jpg)
-
-### Fabrica de bere Rahova `fabrica`
-
-- [ ] **mare**: Lipsește turnul de colț. În fotografie: Un corp în formă de turn, mai înalt decât restul, cu două ferestre arcuite sus. [fotografia](https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru.jpg)
-- [ ] **medie**: Forma ferestrelor. În fotografie: Ferestre arcuite, mari la un nivel de jos, și ferestre triple sub cornișă. [fotografia](https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg)
-- [ ] **medie**: Acoperișul corpului alb. În fotografie: Streașină lată, închisă la culoare, cu un șir de lucarne de ventilație pe margine. [fotografia](https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg)
-- [ ] **mica**: Culoare. În fotografie: Un corp tencuit alb, celălalt cu cărămidă aparentă. [fotografia](https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg)
-
-### Calea Rahovei, spre Petre Ispirescu `rah-1978`
-
-- [ ] **mare**: Casa cu loggie are altă formă. În fotografie: Casă de colț cu colț teșit, loggie ieșită în consolă pe coloane, cu arcade mici și balustradă, acoperiș în pante. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-06-e1298665108711.jpg)
-- [ ] **mare**: Lipsește șirul de case mici și ateliere. În fotografie: Clădire joasă de cărămidă cu tencuială căzută, ateliere și gard de scânduri, cu trotuar, stâlpi și copaci. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-06-e1298665108711.jpg)
-
 ### Prăvăliile de la Surugiilor `rah-gostat`
 
-- [ ] **mare**: Firma „BILĂ · LEMNE” este greșită. În fotografie: Se văd literele „BILA” după un stâlp și un copac, foarte probabil „MOBILA”. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg)
-- [ ] **mare**: Volumele și acoperișurile. În fotografie: Corp din mijloc cu mansardă cu trei ferestre și gang de trecere; casa Gostat cu acoperiș în pante; casa din stânga cu două atice în formă de turnulețe. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg)
 - [ ] **mica**: Refugiul de tramvai și stâlpii. În fotografie: Refugiu de stație, șine aparente, stâlp cu lămpi duble. [fotografia](https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-13-e1298665420952.jpg)
 
 ## Crângași

@@ -131,21 +131,24 @@
     "ce": "Lipsește pridvorul de vest",
     "in_fotografie": "Pridvor deschis cu trei arcade pe coloane albe cu capiteluri, cornișă cu creneluri mici, cruce și trepte",
     "in_randare": "Perete plat cu o singură ușă arcuită",
-    "imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan1_768x1024.jpg"
+    "imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan1_768x1024.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Lipsește mozaicul din timpanul arcuit",
     "in_fotografie": "Lunetă mare cu mozaic deasupra pridvorului",
     "in_randare": "Fereastră semicirculară goală",
-    "imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan2_1200x700.jpg"
+    "imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan2_1200x700.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Turla de peste intrare are alt acoperiș",
     "in_fotografie": "Foișor octogonal cu goluri arcuite și acoperiș scund în fațete",
     "in_randare": "Tambur cu ferestre și calotă semisferică",
-    "imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan1_768x1024.jpg"
+    "imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan1_768x1024.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

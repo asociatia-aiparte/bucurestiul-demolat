@@ -3,28 +3,149 @@
  "nume": "Fabrica de bere Rahova (Bragadiru)",
  "rezumat": "Berăria lui Dumitru Marinescu Bragadiru, naționalizată în 1948 și redenumită Rahova. Corpurile înalte încă există, în stare de ruină la data surselor.",
  "sectiuni": [
-  {"titlu": "Construcția", "text": "Marinescu Bragadiru a văzut că în sudul țării nu se producea bere și a ridicat o fabrică. Anii diferă între surse: Radio România Internațional spune că berăria a pornit în 1884, Forbes că a fost terminată în 1909, iar Profit o datează în jurul lui 1900.", "surse": ["s1", "s2", "s3"]},
-  {"titlu": "Proprietari în interbelic", "text": "Fabrica purta numele „Dumitru Bragadiru și fiii”. Între războaie a dus o concurență aprigă cu berăria Luther.", "surse": ["s3"]},
-  {"titlu": "Evoluția", "text": "La 11 iunie 1948 a fost naționalizată și a devenit Bere Rahova. Marca nu mai este pe piață. Clădirea a fost abandonată după 1989 și privatizată în 1998.", "surse": ["s2", "s3", "s4"]},
-  {"titlu": "Povești", "text": "Fondatorul a plătit din banii lui o linie telefonică până la fabrica de spirt și a dăruit orașului teren pentru bulevardul Coșbuc.", "surse": ["s2"]},
-  {"titlu": "Azi", "text": "Fabrica este monument istoric. În ianuarie 2017 s-au prăbușit o parte din acoperiș și un zid, iar bulevardul Coșbuc a fost închis. Primăria a amendat proprietarul. La acea dată fusese renovat doar un corp, cel dinspre Calea Rahovei.", "surse": ["s4"]}
+  {
+   "titlu": "Construcția",
+   "text": "Marinescu Bragadiru a văzut că în sudul țării nu se producea bere și a ridicat o fabrică. Anii diferă între surse: Radio România Internațional spune că berăria a pornit în 1884, Forbes că a fost terminată în 1909, iar Profit o datează în jurul lui 1900.",
+   "surse": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Fabrica purta numele „Dumitru Bragadiru și fiii”. Între războaie a dus o concurență aprigă cu berăria Luther.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La 11 iunie 1948 a fost naționalizată și a devenit Bere Rahova. Marca nu mai este pe piață. Clădirea a fost abandonată după 1989 și privatizată în 1998.",
+   "surse": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Fondatorul a plătit din banii lui o linie telefonică până la fabrica de spirt și a dăruit orașului teren pentru bulevardul Coșbuc.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Fabrica este monument istoric. În ianuarie 2017 s-au prăbușit o parte din acoperiș și un zid, iar bulevardul Coșbuc a fost închis. Primăria a amendat proprietarul. La acea dată fusese renovat doar un corp, cel dinspre Calea Rahovei.",
+   "surse": [
+    "s4"
+   ]
+  }
  ],
- "fapte": {"an_constructie": "1884, circa 1900 sau 1909", "arhitect": "", "ctitor_sau_comanditar": "Dumitru Marinescu Bragadiru", "proprietar_interbelic": "„Dumitru Bragadiru și fiii”", "adresa": "zona Calea Rahovei și bulevardul George Coșbuc", "an_demolare": "", "azi_pe_loc": "corpuri părăsite și degradate (la 2017)"},
- "contradictii": ["Anul fabricii: 1884 (RRI), circa 1900 (Profit), 1909 (Forbes, ca an de terminare)."],
+ "fapte": {
+  "an_constructie": "1884, circa 1900 sau 1909",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Dumitru Marinescu Bragadiru",
+  "proprietar_interbelic": "„Dumitru Bragadiru și fiii”",
+  "adresa": "zona Calea Rahovei și bulevardul George Coșbuc",
+  "an_demolare": "",
+  "azi_pe_loc": "corpuri părăsite și degradate (la 2017)"
+ },
+ "contradictii": [
+  "Anul fabricii: 1884 (RRI), circa 1900 (Profit), 1909 (Forbes, ca an de terminare)."
+ ],
  "surse": [
-  {"id": "s1", "titlu": "The Bragadiru Palace in Bucharest", "autor": "Radio România Internațional", "an": "", "url": "https://rri.ro/en/features-and-reports/rri-encyclopaedia/the-bragadiru-palace-in-bucharest-id164684.html", "tip": "presă", "citita": true},
-  {"id": "s2", "titlu": "Palatul Bragadiru, o poveste de 100 de ani", "autor": "Forbes România", "an": "", "url": "https://www.forbes.ro/palatul-bragadiru-o-poveste-de-100-de-ani-2-231098", "tip": "presă", "citita": true},
-  {"id": "s3", "titlu": "Solca, Azuga, Grivița, Rahova: fabrici sau mărci de bere dispărute", "autor": "Profit.ro", "an": "", "url": "https://profit.ro/profitul-tau/entertainment/solca-azuga-grivita-rahova-fabrici-sau-marci-de-bere-disparute-14476359", "tip": "presă", "citita": true},
-  {"id": "s4", "titlu": "Articol despre fosta fabrică de bere Rahova", "autor": "HotNews", "an": "2017", "url": "https://hotnews.ro/?p=418463", "tip": "presă", "citita": true}
+  {
+   "id": "s1",
+   "titlu": "The Bragadiru Palace in Bucharest",
+   "autor": "Radio România Internațional",
+   "an": "",
+   "url": "https://rri.ro/en/features-and-reports/rri-encyclopaedia/the-bragadiru-palace-in-bucharest-id164684.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Palatul Bragadiru, o poveste de 100 de ani",
+   "autor": "Forbes România",
+   "an": "",
+   "url": "https://www.forbes.ro/palatul-bragadiru-o-poveste-de-100-de-ani-2-231098",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Solca, Azuga, Grivița, Rahova: fabrici sau mărci de bere dispărute",
+   "autor": "Profit.ro",
+   "an": "",
+   "url": "https://profit.ro/profitul-tau/entertainment/solca-azuga-grivita-rahova-fabrici-sau-marci-de-bere-disparute-14476359",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Articol despre fosta fabrică de bere Rahova",
+   "autor": "HotNews",
+   "an": "2017",
+   "url": "https://hotnews.ro/?p=418463",
+   "tip": "presă",
+   "citita": true
+  }
  ],
  "imagini": [
-  {"url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg", "url_pagina": "https://commons.wikimedia.org/wiki/File:Fabrica_de_bere_Bragadiru_01.jpg", "descriere": "Cele două corpuri înalte, văzute din teren", "autor": "", "an": "", "licenta": "", "vazuta": true},
-  {"url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru.jpg", "url_pagina": "https://commons.wikimedia.org/wiki/File:Fabrica_de_bere_Bragadiru.jpg", "descriere": "Ansamblul cu turnul de colț", "autor": "Reptilianul (semnătură pe imagine)", "an": "", "licenta": "", "vazuta": true}
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Fabrica_de_bere_Bragadiru_01.jpg",
+   "descriere": "Cele două corpuri înalte, văzute din teren",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Fabrica_de_bere_Bragadiru.jpg",
+   "descriere": "Ansamblul cu turnul de colț",
+   "autor": "Reptilianul (semnătură pe imagine)",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
  ],
- "verificare": {"imagini_comparate": 2, "concluzie": "corespunde în mare", "diferente": [
-  {"gravitate": "mare", "ce": "Lipsește turnul de colț", "in_fotografie": "Un corp în formă de turn, mai înalt decât restul, cu două ferestre arcuite sus", "in_randare": "Toate corpurile au aceeași înălțime", "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru.jpg"},
-  {"gravitate": "medie", "ce": "Forma ferestrelor", "in_fotografie": "Ferestre arcuite, mari la un nivel de jos, și ferestre triple sub cornișă", "in_randare": "Ferestre mici, dreptunghiulare, identice", "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg"},
-  {"gravitate": "medie", "ce": "Acoperișul corpului alb", "in_fotografie": "Streașină lată, închisă la culoare, cu un șir de lucarne de ventilație pe margine", "in_randare": "Acoperiș de tablă fără streașină lată, cu coșuri cubice în spate", "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg"},
-  {"gravitate": "mica", "ce": "Culoare", "in_fotografie": "Un corp tencuit alb, celălalt cu cărămidă aparentă", "in_randare": "Ambele în aceeași nuanță gălbuie", "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg"}
- ]}
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsește turnul de colț",
+    "in_fotografie": "Un corp în formă de turn, mai înalt decât restul, cu două ferestre arcuite sus",
+    "in_randare": "Toate corpurile au aceeași înălțime",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Forma ferestrelor",
+    "in_fotografie": "Ferestre arcuite, mari la un nivel de jos, și ferestre triple sub cornișă",
+    "in_randare": "Ferestre mici, dreptunghiulare, identice",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Acoperișul corpului alb",
+    "in_fotografie": "Streașină lată, închisă la culoare, cu un șir de lucarne de ventilație pe margine",
+    "in_randare": "Acoperiș de tablă fără streașină lată, cu coșuri cubice în spate",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Culoare",
+    "in_fotografie": "Un corp tencuit alb, celălalt cu cărămidă aparentă",
+    "in_randare": "Ambele în aceeași nuanță gălbuie",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg"
+   }
+  ]
+ }
 }

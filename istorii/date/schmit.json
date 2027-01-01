@@ -1,0 +1,118 @@
+{
+ "id": "schmit",
+ "nume": "Casa Schmit, Mihai Vodă 65",
+ "rezumat": "Casa familiei care deținea fabrica din spate. După război a avut grădiniță la parter și cinci familii la etaj.",
+ "sectiuni": [
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Casa a aparținut familiei Schmit, proprietara fabricii devenite Luceafărul, apoi Nufărul.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La parter era o grădiniță de copii, cu trei dormitoare, bucătării și cabinet medical. La etaj erau cinci familii. Autorul articolelor a locuit acolo din 1954 până în 1968.",
+   "surse": [
+    "s1",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Curtea dintre casă și strada Izvor se numea „solar”. Acolo se jucau copiii grădiniței, cei cinci copii din casă și vecinii. O fotografie din 1956 îi arată la montarea unui leagăn pentru opt copii, care a funcționat cam până prin 1960.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "familia Schmit (după mărturia lui Adrian Mureșan)",
+  "adresa": "Str. Mihai Vodă 65, colț cu str. Izvor",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea întâi)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11693",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea a doua)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11711",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea a treia)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11727",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea a patra)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11989",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-19.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11711",
+   "descriere": "Casa văzută dinspre stradă",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/02/adrian-muresan-04.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11989",
+   "descriere": "Turnul și bovindoul",
+   "autor": "Adrian Mureșan",
+   "an": "1970",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/02/adrian-muresan-03.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11989",
+   "descriere": "Intrarea cu loggie",
+   "autor": "Adrian Mureșan",
+   "an": "1970",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": []
+ }
+}

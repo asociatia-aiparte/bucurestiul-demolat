@@ -1,0 +1,82 @@
+{
+ "id": "luceafarul",
+ "nume": "Fabrica Schmit, apoi „Luceafărul”",
+ "rezumat": "Spălătorie și curățătorie chimică pe strada Izvor, numită pe rând Schmit, Luceafărul și Nufărul.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "A funcționat ca spălătorie și curățătorie chimică. Vecinii îi spuneau totuși fabrică. Numele Schmit a fost înlocuit cu Luceafărul, apoi cu Nufărul.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Avea o intrare pe Izvor și una în spate, prin Alexandru Orăscu, unde la subsolul unei clădiri era o cantină. Peste drum erau garaje cu un compresor la care copiii își umflau mingile. Pe o întăritură a porții, unul dintre ei scrisese data de 27 august 1957.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "familia Schmit (după mărturia lui Adrian Mureșan)",
+  "adresa": "Str. Izvor, cu a doua intrare prin str. Al. Orăscu",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea întâi)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11693",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea a treia)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11727",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-3.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11693",
+   "descriere": "Intrarea fabricii",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-10.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11693",
+   "descriere": "Fabrica văzută dinspre V. A. Ureche",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": []
+ }
+}

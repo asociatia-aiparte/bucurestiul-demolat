@@ -1,0 +1,100 @@
+{
+ "id": "izvor65",
+ "nume": "Izvor 65, magazinul de pâine",
+ "rezumat": "Casa din vârful intersecției Izvor cu Mihai Vodă, cu pâine și cizmărie la parter.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "La parter erau un magazin de pâine și o cizmărie; un mic debit de tutun dispăruse până în 1979. A treia clădire pe Izvor, cu o decorație neobișnuită, era o secție a întreprinderii Frigocom. Autorul crede că inițial fusese depozit de cherestea.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Casa roșie din spate era la Mihai Vodă 70. Lângă ea, în 1970, se vedea depozitul de cherestea al Frigocom.",
+   "surse": [
+    "s1",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Str. Izvor 65, colț cu str. Mihai Vodă",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea întâi)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11693",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea a doua)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11711",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea a patra)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11989",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-5.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11693",
+   "descriere": "Colțul cu magazinul de pâine",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-8.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11693",
+   "descriere": "Strada Izvor spre Podul Izvor",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-15.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11711",
+   "descriere": "Secția Frigocom",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": []
+ }
+}

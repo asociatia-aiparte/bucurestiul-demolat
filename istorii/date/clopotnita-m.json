@@ -99,28 +99,32 @@
     "ce": "Materialul și culoarea sunt greșite",
     "in_fotografie": "Cărămidă roșie aparentă, cu brâie",
     "in_randare": "Tencuială albă pe tot turnul",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mare",
     "ce": "Golurile etajelor nu corespund",
     "in_fotografie": "Etajul de sus are un singur gol mare arcuit pe latură; cel de mijloc are trei arcade alăturate",
     "in_randare": "Sus sunt două ferestre, la mijloc una",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Acoperișul are altă formă",
     "in_fotografie": "Calotă joasă de tablă cu streașină lată și cruce",
     "in_randare": "Acoperiș piramidal ascuțit, fără cruce vizibilă",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Baza nu are corpurile laterale",
     "in_fotografie": "Parter mai lat, cu aripi mici și nișe de o parte și de alta a porții",
     "in_randare": "Bază pătrată fără aripi",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

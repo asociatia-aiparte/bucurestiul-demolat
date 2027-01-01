@@ -1,0 +1,82 @@
+{
+ "id": "izvor-alimentara",
+ "nume": "Alimentara din Izvor",
+ "rezumat": "Alimentara de la intersecția străzilor Izvor, Mihai Vodă și V. A. Ureche, fotografiată în 1970 și 1979.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Alimentara ocupa parterul unei clădiri cu trei niveluri. Alături era o clădire cu mansardă. Dincolo de V. A. Ureche fusese un teren de sport, care în 1970 avea deja altă folosință.",
+   "surse": [
+    "s2",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Pe aceeași parte a străzii, mai departe, era casa sculptorului Ion Baraschi. Statuile din curte nu mai erau acolo în 1979; autorul spune că au ajuns pe Mateiaș, lângă Rucăr.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu dau anul construcției, arhitectul sau data exactă a demolării.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Str. Izvor, colț cu str. V. A. Ureche",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s2",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea a doua)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11711",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Cartierul Izvor – Mihai Vodă (partea a patra)",
+   "autor": "Adrian Mureșan, Simply Bucharest",
+   "an": "2013",
+   "url": "https://www.simplybucharest.ro/?p=11989",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-12.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11711",
+   "descriere": "Alimentara",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2013/01/adrian-muresan-izvor-1979-13.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=11711",
+   "descriere": "Alimentara și casa cu mansardă",
+   "autor": "Adrian Mureșan",
+   "an": "1979",
+   "licenta": "protejată, doar legătură",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": []
+ }
+}

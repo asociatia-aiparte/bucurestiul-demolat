@@ -101,14 +101,16 @@
     "ce": "Lipsește rândul de ferestre de la etaj pe latura lungă",
     "in_fotografie": "Deasupra parterului, șir continuu de ferestre înalte pe toată latura",
     "in_randare": "Perete orb, doar cu dungi de cărămidă",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mare",
     "ce": "Aripile fațadei principale nu au ferestre la etaj",
     "in_fotografie": "De fiecare parte a arcului, ferestre la etaj care urmează panta frontonului",
     "in_randare": "Aripile laterale au zid gol la etaj, cu ferestre doar lângă arc",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
