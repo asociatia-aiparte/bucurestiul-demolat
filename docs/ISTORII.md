@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-123 de locuri, 357 de trimiteri la surse și 261 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+123 de locuri, 360 de trimiteri la surse și 261 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -48,6 +48,8 @@ Spital de binefacere întemeiat de Safta Brâncoveanu, deschis în 1838 și ref�
 
 **Evoluția.** Spitalul a primit aripi noi în deceniile următoare, între care una pentru chirurgie și farmacie, atribuită lui Julius Freywald. În 1903-1906 a fost reconstruit și mărit. Blogul îi numește pe Cesare Fantoli, C. Cora, Fr. Hartmann și Elie Radu. Inginerul Elie Radu a supravegheat lucrările și a pus planșee de beton armat în sistem Hennebique. <sup>s1, s3</sup>
 
+**Cele două forme ale mansardei.** Pavilionul dinspre piață a avut, pe rând, două acoperișuri. Într-o fotografie din 1901-1904, mansarda are ferestre înalte, arcuite, cu frontoane și vârfuri ornamentale. Pe o carte poștală datată 1920-1930 este deja mai joasă, acoperită cu solzi și cu ferestre rotunde. Releveul din 1961 arată aceeași formă. Nu am găsit când și de ce a fost schimbată. Modelul 3D reconstituie forma joasă, cea mai apropiată de momentul demolării. Numărul și mărimea ferestrelor rotunde urmează fotografiile. <sup>s6, s7, s8, s5</sup>
+
 **Proprietari în interbelic.** Spitalul ținea de Așezămintele Brâncovenești, conduse de doi epitropi. Reforma agrară din 1921 a expropriat moșiile care îl finanțau. Serviciile au devenit atunci cu plată, în afară de bolnavii fără mijloace. Numărul paturilor a ajuns totuși la circa 500. În 1940 statul și-a impus controlul. <sup>s2</sup>
 
 **Povești.** Circulă legenda unui blestem al Saftei Brâncoveanu: cine se atinge de spital moare năprasnic. Europa Liberă o relatează fără să o confirme. Aceeași sursă redă ipoteza arhitectei Dorothee Hasnaș: hotărârea ar fi pornit de la o vizită a lui Ceaușescu după cutremurul din 1977, când l-ar fi speriat o pisică. <sup>s4</sup>
@@ -62,6 +64,8 @@ Spital de binefacere întemeiat de Safta Brâncoveanu, deschis în 1838 și ref�
 - Aripile: blogul dă 1842 și 1855-1859; cartea Basilica dă 1844 și 1856.
 - Demolarea: martie 1984 (Europa Liberă, carte); aprilie 1984 - februarie 1985 (blog).
 - Pentru 1903-1906, blogul numește o echipă cu Fantoli; revista insistă pe rolul lui Elie Radu.
+- Ferestrele rotunde ale mansardei: releveul din 1961 desenează mai multe decât se văd pe cărțile poștale și într-o fotografie a întregii fațade.
+- Anul pavilionului dinspre piață: Wikimedia Commons îl dă construit între 1880 și 1890, de Karl Benisch, iar textul de pe releveu spune 1905. Fotografia din 1901-1904 îl arată deja terminat.
 
 <details><summary>Surse</summary>
 
@@ -70,6 +74,9 @@ Spital de binefacere întemeiat de Safta Brâncoveanu, deschis în 1838 și ref�
 - `s3` [Aduceri aminte: monumente de altădată, Spitalul Brâncovenesc](https://www.revistaconstructiilor.eu/index.php/2017/03/11/aduceri-aminte-monumente-de-altadata-spitalul-brancovenesc/), Nicolae Noica, 2017
 - `s4` [Demolarea Spitalului Brâncovenesc la ordinul lui Nicolae Ceaușescu](https://romania.europalibera.org/a/demolarea-spitalului-brancovenesc-la-ordinul-lui-nicolae-ceausescu-cine-se-incumeta-sa-ridice-blestemul-domnitei-safta-brancoveanu/33581392.html), Norbert Nemeș, 2025
 - `s5` [Releveul Spitalului Brâncovenesc, Rv.548 (1961)](https://relevee.uauim.ro/m547/), Daria Roșu și colectivul, 1961
+- `s6` [Spitalul văzut din stradă, fotografie](https://commons.wikimedia.org/wiki/File:Antoniu_-_l%27Hopital_Brancovan.jpg), Alexandru Antoniu, 1901-1904
+- `s7` [Spitalul Brâncovenesc, carte poștală](https://commons.wikimedia.org/wiki/File:The_facade_of_the_new_part_of_the_Br%C3%A2ncovenesc_Hospital%2C_Bucharest%2C_built_between_1880_and_1890%2C_by_Karl_Benisch.jpg), colecția Neoclassicism Enthusiast
+- `s8` [București. Spitalul Brâncovenesc, carte poștală circulată în 1937](https://photopastfuture.ro/en/images/buc_servpb_00018-en), Photo Past Future, colecția Mihai și Anca Oroveanu, circa 1920-1930
 
 </details>
 

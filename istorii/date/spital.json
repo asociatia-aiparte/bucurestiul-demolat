@@ -21,6 +21,16 @@
    ]
   },
   {
+   "titlu": "Cele două forme ale mansardei",
+   "text": "Pavilionul dinspre piață a avut, pe rând, două acoperișuri. Într-o fotografie din 1901-1904, mansarda are ferestre înalte, arcuite, cu frontoane și vârfuri ornamentale. Pe o carte poștală datată 1920-1930 este deja mai joasă, acoperită cu solzi și cu ferestre rotunde. Releveul din 1961 arată aceeași formă. Nu am găsit când și de ce a fost schimbată. Modelul 3D reconstituie forma joasă, cea mai apropiată de momentul demolării. Numărul și mărimea ferestrelor rotunde urmează fotografiile.",
+   "surse": [
+    "s6",
+    "s7",
+    "s8",
+    "s5"
+   ]
+  },
+  {
    "titlu": "Proprietari în interbelic",
    "text": "Spitalul ținea de Așezămintele Brâncovenești, conduse de doi epitropi. Reforma agrară din 1921 a expropriat moșiile care îl finanțau. Serviciile au devenit atunci cu plată, în afară de bolnavii fără mijloace. Numărul paturilor a ajuns totuși la circa 500. În 1940 statul și-a impus controlul.",
    "surse": [
@@ -66,7 +76,9 @@
   "Arhitectul apare ca Joseph Hartl sau Iosef Harti.",
   "Aripile: blogul dă 1842 și 1855-1859; cartea Basilica dă 1844 și 1856.",
   "Demolarea: martie 1984 (Europa Liberă, carte); aprilie 1984 - februarie 1985 (blog).",
-  "Pentru 1903-1906, blogul numește o echipă cu Fantoli; revista insistă pe rolul lui Elie Radu."
+  "Pentru 1903-1906, blogul numește o echipă cu Fantoli; revista insistă pe rolul lui Elie Radu.",
+  "Ferestrele rotunde ale mansardei: releveul din 1961 desenează mai multe decât se văd pe cărțile poștale și într-o fotografie a întregii fațade.",
+  "Anul pavilionului dinspre piață: Wikimedia Commons îl dă construit între 1880 și 1890, de Karl Benisch, iar textul de pe releveu spune 1905. Fotografia din 1901-1904 îl arată deja terminat."
  ],
  "surse": [
   {
@@ -112,6 +124,33 @@
    "an": "1961",
    "url": "https://relevee.uauim.ro/m547/",
    "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "s6",
+   "titlu": "Spitalul văzut din stradă, fotografie",
+   "autor": "Alexandru Antoniu",
+   "an": "1901-1904",
+   "url": "https://commons.wikimedia.org/wiki/File:Antoniu_-_l%27Hopital_Brancovan.jpg",
+   "tip": "fotografie",
+   "citita": true
+  },
+  {
+   "id": "s7",
+   "titlu": "Spitalul Brâncovenesc, carte poștală",
+   "autor": "colecția Neoclassicism Enthusiast",
+   "an": "",
+   "url": "https://commons.wikimedia.org/wiki/File:The_facade_of_the_new_part_of_the_Br%C3%A2ncovenesc_Hospital%2C_Bucharest%2C_built_between_1880_and_1890%2C_by_Karl_Benisch.jpg",
+   "tip": "carte poștală",
+   "citita": true
+  },
+  {
+   "id": "s8",
+   "titlu": "București. Spitalul Brâncovenesc, carte poștală circulată în 1937",
+   "autor": "Photo Past Future, colecția Mihai și Anca Oroveanu",
+   "an": "circa 1920-1930",
+   "url": "https://photopastfuture.ro/en/images/buc_servpb_00018-en",
+   "tip": "carte poștală",
    "citita": true
   }
  ],
