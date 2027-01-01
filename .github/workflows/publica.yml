@@ -36,7 +36,7 @@ jobs:
           LFTP_PASSWORD: ${{ secrets.FTP_PASS }}
           DOSAR: ${{ secrets.FTP_DIR }}
           CHEIE: ${{ secrets.FTP_HOSTKEY }}
-          NUME_SERVER: 'de-completat'
+          NUME_SERVER: 'e20673e2ae6e64b0bdc79bc2ecf4367b76fb8efe'
           PROTOCOL: ${{ vars.FTP_PROTOCOL || 'ftps' }}
         run: |
           for v in HOST:FTP_HOST UTILIZATOR:FTP_USER LFTP_PASSWORD:FTP_PASS DOSAR:FTP_DIR; do n="${v%%:*}"; [ -n "${!n}" ] && echo "${v##*:}: completat" || echo "::warning::Lipsește secretul ${v##*:}"; done
