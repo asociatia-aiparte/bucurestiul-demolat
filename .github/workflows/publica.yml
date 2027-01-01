@@ -26,8 +26,11 @@ jobs:
           cat src/0*.js > site/model.js && node --check site/model.js
           bash asam.sh
           cp pachet_extra/manifest.webmanifest pachet_extra/sw.js pachet_extra/icon-192.png pachet_extra/icon-512.png pub/
-          sed -i "s/__VER__/$(date +%Y%m%d%H%M)/" pub/sw.js
-          sed -i "s/instalabil:false/instalabil:true /" pub/config.js
+          # versiunea în adresa fișierelor: după o actualizare, browserul nu mai folosește programul vechi
+          V=$(cat pub/*.js | sha256sum | cut -c1-10)
+          sed -i -E "s#src=\"(locuri|surse|config|miniaturi|zone|app)\.js\"#src=\"\1.js?v=$V\"#g" pub/index.html
+          sed -i -E "s#'(\./)?(look|model|vechi19|istorii|viewer)\.js'#'\1\2.js?v=$V'#g" pub/app.js
+          node --check pub/app.js && test "$(grep -o "js?v=$V" pub/index.html | wc -l)" = 6
           test -s pub/index.html && test -s pub/model.js && test -s pub/zone.js
       - name: Urcă fișierele
         env:
@@ -96,5 +99,5 @@ jobs:
             grep -q 'Bucureștiul demolat' /tmp/index_vechi 2>/dev/null || { echo "::error::În dosarul din FTP_DIR este deja alt site. Nu am urcat nimic. Alege un dosar gol."; exit 1; }
           fi
           # 3. urcarea: nu șterge nimic de pe server; index.html se urcă ultimul, ca pagina să nu ceară fișiere care lipsesc
-          conecteaza 1500 "mirror -R --parallel=3 --exclude-glob index.html pub '$DOSAR'; put -O '$DOSAR' pub/index.html"
+          conecteaza 1500 "set xfer:use-temp-file true; mirror -R --parallel=3 --ignore-time pub/randari '$DOSAR/randari'; mirror -R --parallel=3 --ignore-time pub/doc '$DOSAR/doc'; mirror -R --parallel=3 --exclude-glob randari/ --exclude-glob doc/ --exclude-glob index.html pub '$DOSAR'; put -O '$DOSAR' pub/index.html"
           echo "Site-ul este urcat: $(find pub -type f | wc -l) fișiere."

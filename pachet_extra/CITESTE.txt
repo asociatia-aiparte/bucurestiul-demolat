@@ -12,8 +12,7 @@ INSTALARE
 PE TELEFON, CA APLICAȚIE
 Android: deschide site-ul în Chrome, apoi meniul cu trei puncte și „Instalează aplicația”.
 iPhone: deschide site-ul în Safari, apoi „Partajează” și „Adaugă pe ecranul principal”.
-După prima deschidere, pagina se încarcă și fără semnal. Zonele 3D și imaginile pe care nu le-ai deschis încă au nevoie de internet.
-Dacă nu vrei aplicație, pune instalabil:false în site/config.js.
+Pagina are nevoie de internet.
 
 FORMULARUL „AI LOCUIT AICI?”
 Formularul este ascuns până când alegi unde ajung mesajele. Deschide site/config.js și completează una din cele două setări.
