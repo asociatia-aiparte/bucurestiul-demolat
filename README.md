@@ -4,7 +4,7 @@
 
 Reconstituirea 3D a centrului Bucureștiului dinaintea demolărilor din anii 1980: Piața Unirii, Uranus, Mihai Vodă, Dealul Mitropoliei, Calea Rahovei, Căuzași, Văcărești, Dudești și Mănăstirea Văcărești. Un strat separat arată Piața Unirii pe la 1900.
 
-- **Pagina publică:** https://claude.ai/artifact/4THqszHuobaP3wWREK9i7Q
+- **Pagina publică:** https://aiparte.ro/bucuresti/
 - **Documentul de lucru, cu pașii și corecturile:** https://claude.ai/artifact/QigiPxUTEW42FivGKzL79j
 - **Proprietar:** Asociația AI Parte
 
