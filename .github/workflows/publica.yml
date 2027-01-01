@@ -1,6 +1,6 @@
 # Publică site-ul pe serverul propriu, la fiecare modificare a ramurii main.
 # Secrete (Settings > Secrets and variables > Actions): FTP_HOST, FTP_USER, FTP_PASS, FTP_DIR.
-# Variabilă opțională, în același loc, la Variables: FTP_PROTOCOL = sftp (implicit) sau ftps.
+# Variabilă opțională, în același loc, la Variables: FTP_PROTOCOL = sftp (implicit), ftps sau ftp (necriptat, numai dacă serverul nu știe altceva).
 # Pentru sftp mai trebuie secretul FTP_HOSTKEY: rezultatul comenzii „ssh-keyscan adresa-serverului”.
 name: Publică site-ul
 on:
@@ -49,7 +49,10 @@ jobs:
               URL="sftp://$HOST"; SET='set sftp:connect-program "ssh -a -x -o StrictHostKeyChecking=yes";' ;;
             ftps)
               URL="ftp://$HOST"; SET='set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate true;' ;;
-            *) echo "::error::FTP_PROTOCOL trebuie să fie sftp sau ftps."; exit 1 ;;
+            ftp)
+              echo "::warning::FTP simplu: parola circulă necriptată. Folosește un cont cu acces numai la dosarul site-ului."
+              URL="ftp://$HOST"; SET='set ftp:ssl-allow false;' ;;
+            *) echo "::error::FTP_PROTOCOL trebuie să fie sftp, ftps sau ftp."; exit 1 ;;
           esac
           # nu șterge nimic de pe server; index.html se urcă ultimul, ca pagina să nu ceară fișiere care lipsesc
           lftp --env-password -u "$UTILIZATOR" "$URL" -e "set cmd:fail-exit true; set net:max-retries 3; set net:timeout 30; $SET mirror -R --parallel=4 --exclude-glob index.html pub '$DOSAR'; put -O '$DOSAR' pub/index.html; bye"
