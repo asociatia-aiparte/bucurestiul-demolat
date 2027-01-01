@@ -1,6 +1,6 @@
 # Publică site-ul pe serverul propriu, la fiecare modificare a ramurii main sau la cerere, din fila Actions.
 # Secrete (Settings > Secrets and variables > Actions): FTP_HOST, FTP_USER, FTP_PASS, FTP_DIR.
-# Variabilă opțională, în același loc, la Variables: FTP_PROTOCOL = sftp (implicit), ftps sau ftp (necriptat, numai dacă serverul nu știe altceva).
+# Variabilă opțională, în același loc, la Variables: FTP_PROTOCOL = ftps (implicit), sftp sau ftp (necriptat, numai dacă serverul nu știe altceva).
 # Pentru sftp mai trebuie secretul FTP_HOSTKEY: rezultatul comenzii „ssh-keyscan adresa-serverului”.
 name: Publică site-ul
 on:
@@ -36,7 +36,7 @@ jobs:
           LFTP_PASSWORD: ${{ secrets.FTP_PASS }}
           DOSAR: ${{ secrets.FTP_DIR }}
           CHEIE: ${{ secrets.FTP_HOSTKEY }}
-          PROTOCOL: ${{ vars.FTP_PROTOCOL || 'sftp' }}
+          PROTOCOL: ${{ vars.FTP_PROTOCOL || 'ftps' }}
         run: |
           for v in HOST:FTP_HOST UTILIZATOR:FTP_USER LFTP_PASSWORD:FTP_PASS DOSAR:FTP_DIR; do n="${v%%:*}"; [ -n "${!n}" ] && echo "${v##*:}: completat" || echo "::warning::Lipsește secretul ${v##*:}"; done
           if [ -z "$HOST" ] || [ -z "$UTILIZATOR" ] || [ -z "$LFTP_PASSWORD" ] || [ -z "$DOSAR" ]; then
