@@ -39,8 +39,8 @@ function paginaZona(id){const g=q('#zone');if(g.dataset.z===id)return;g.dataset.
 ${H.p.length?`<div class="w zsec"><h3>Povești din zonă</h3><div class="zpov">${H.p.map(([l,t])=>`<div><h4>${LOCID[l].n}</h4><p>${t}</p><button type="button" class="lk" data-istl="${l}">Istoria completă, cu surse</button></div>`).join('')}</div></div>`:''}
 <div class="w zsec atl"><h3>Văzut din patru părți</h3><div>${[['n','nord'],['e','est'],['s','sud'],['v','vest']].map(([c,t])=>`<button type="button" data-atl="atlas-${z.id}-${c}" aria-label="${z.n}, văzut din ${t}, mărește"><img loading="lazy" src="randari/atlas-${z.id}-${c}.jpg" alt="" width="1440" height="810"><span>din ${t}</span></button>`).join('')}</div></div>
 <div class="w zurm"><a href="#zona-${a.id}">Înapoi: ${a.n}</a><a href="#zone">Toate zonele</a><a href="#zona-${b.id}">Mai departe: ${b.n}</a></div></section>`}
-q('#zg').innerHTML=PRINC.map(k=>ZID[k]).map(z=>`<li><a href="#zona-${z.id}">${poza(IMGZ[z.id]||z.img,'')}<span><strong>${z.n}</strong>${locuri(LOC.filter(l=>l.z===z.id).length)}</span></a></li>`).join('');
-q('#za').innerHTML=ZONE.filter(z=>!PRINC.includes(z.id)).map(z=>`<a href="#zona-${z.id}">${z.n}</a>`).join('');
+const cardZ=z=>`<li><a href="#zona-${z.id}">${poza(IMGZ[z.id]||z.img,'')}<span><strong>${z.n}</strong>${locuri(LOC.filter(l=>l.z===z.id).length)}</span></a></li>`;
+q('#zg').innerHTML=PRINC.map(k=>cardZ(ZID[k])).join('');q('#za').innerHTML=ZONE.filter(z=>!PRINC.includes(z.id)).map(cardZ).join('');
 document.addEventListener('click',e=>{const b=e.target.closest('[data-istl]');if(b)deschide(b.dataset.istl,true)});
 // ---------- căutarea: zone, clădiri, străzi, tururi ----------
 {const nor=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(),IX_=[...ZONE.map(z=>[z.n,'zonă',`<a href="#zona-${z.id}">`,'a',nor(z.n+' '+z.t)]),...LOC.map(l=>[l.n,ZID[l.z].n,`<button type="button" data-loc="${l.id}">`,'button',nor(l.n)]),...TURURI.map(t=>[t.n,'tur ghidat',`<button type="button" data-tur="${t.id}">`,'button',nor(t.n)])],V={};

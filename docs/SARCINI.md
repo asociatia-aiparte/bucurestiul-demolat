@@ -6,7 +6,6 @@ Lista e generată de `python3 unelte/istorii.py` din verificările față de fot
 
 ### Spitalul Brâncovenesc `spital`
 
-- [ ] **medie**: Coronamentul acoperișului (posibil altă epocă). În fotografie: Pe cornișă stau lucarne înalte, cu fronton și fereastră arcuită, și ornamente verticale. [fotografia](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtXneZJVGFI1n6bH0nJ8x2tL8tuG8pK0Fu2BuBSBytGNqeRxGwpfjBglRbqBJAyYhvgl6Yal-MqUWatpxdAqazgvrIrzUaCsMYZE0hUxCtqdepXar6YFYb0WErsRm_nPyDh1U54wTOqc6p/s1600/50.P7210594.JPG) Amânat: diferență de epocă: modelul urmează releveul din 1961
 - [ ] **mica**: Gardul spre piață (altă epocă). În fotografie: Gard de lemn din scânduri și un șir des de pomi în fața fațadei. [fotografia](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDTQ7jnPveCP5g_rjsa9GMWn8y853kC_DtrzkvyX6MXg6kYgCJK2TM25erDKGTPKbFGDjax32BEkiwW6ZmYMwZgiAInR0y7ep-F0U0oO0o_8htxTTbUJMcYGnpoPeC6QV3hJEWJC32StWq/s1600/poza-color-1.tif) Amânat: diferență de epocă
 
 ### Grădina cu fântână a spitalului `gradina`
