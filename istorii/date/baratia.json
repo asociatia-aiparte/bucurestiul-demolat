@@ -119,21 +119,24 @@
     "ce": "Intrarea din turn are alt arc",
     "in_fotografie": "Arc înalt, frânt, deschis ca un gang",
     "in_randare": "Arc rotund cu ușă de lemn",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Fereastra de jos a turnului și lanterna diferă",
     "in_fotografie": "Fereastră în arc frânt; lanternă închisă la culoare",
     "in_randare": "Fereastră în arc rotund; lanternă albă",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Arborele de lângă turn e altul",
     "in_fotografie": "Plop înalt, desfrunzit, ceva mai la stânga",
     "in_randare": "Chiparos des lipit de turn",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

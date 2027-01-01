@@ -129,21 +129,25 @@
     "ce": "Acoperișul turlei are altă formă",
     "in_fotografie": "Calotă bulbată în fațete",
     "in_randare": "Calotă joasă, aproape plată",
-    "imagine": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg"
+    "imagine": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Crucea turlei e mult prea mică",
     "in_fotografie": "Cruce mare, ornamentată, ancorată cu tiranți",
     "in_randare": "Cruce mică simplă",
-    "imagine": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg"
+    "imagine": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Treptele par prea puține în raport cu una dintre fotografii",
     "in_fotografie": "Scară cu multe trepte spre intrare",
     "in_randare": "Câteva trepte joase",
-    "imagine": "https://dosaresecrete.ro/wp-content/uploads/2024/05/02_biserica.jpg"
+    "imagine": "https://dosaresecrete.ro/wp-content/uploads/2024/05/02_biserica.jpg",
+    "stare": "amanat",
+    "nota": "Nu e o greșeală: în fotografia cu multe trepte e o scară provizorie de lemn, pusă peste treptele de piatră. Cealaltă fotografie arată cinci trepte late, ca în model."
    }
   ]
  }

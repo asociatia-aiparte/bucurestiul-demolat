@@ -109,28 +109,32 @@
     "ce": "Lipsește etajul retras de deasupra colonadei",
     "in_fotografie": "Peste loggia cu coloane mai e un nivel cu ferestre mici între două corpuri rotunjite",
     "in_randare": "Fațada se oprește la loggie și cornișă",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Piesele de colț de sus arată ca niște vase bombate",
     "in_fotografie": "Balconașe poligonale închise, cu parapet plin",
     "in_randare": "Două volume ovoidale mari",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Lipsesc firmele",
     "in_fotografie": "Firmă verticală lungă „HOTEL MARNA” pe fațadă și firmă roșu-albastră sus pe calcan",
     "in_randare": "O plăcuță mică orizontală la parter",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hotel_Marna.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hotel_Marna.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Ferestrele nu au tăbliile în romburi de sus",
     "in_fotografie": "Partea superioară a ferestrelor e împărțită în romburi",
     "in_randare": "Ferestre cu cercevele drepte",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

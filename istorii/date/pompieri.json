@@ -141,14 +141,16 @@
     "ce": "Volumul statuilor",
     "in_fotografie": "Grup compact, cu draperii ample și voluminoase.",
     "in_randare": "Figuri subțiri și netede, draperie aproape dreaptă.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Gardul de fier",
     "in_fotografie": "În fotografiile vechi nu există gard de fier, doar un mic spațiu verde cu bordură.",
     "in_randare": "Gard de fier cu stâlpi de piatră în jur.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

@@ -99,21 +99,24 @@
     "ce": "Turnul de deasupra balconului nu se vede în fotografie",
     "in_fotografie": "Deasupra balconului, etaj cu ferestre înalte sub mansardă",
     "in_randare": "Turn pătrat cu acoperiș piramidal",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-14-e1297799141477.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-14-e1297799141477.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Sub balcon lipsește intrarea",
     "in_fotografie": "Parter cu uși sub balcon",
     "in_randare": "Zid orb cu dungi orizontale",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-14-e1297799141477.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-14-e1297799141477.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Decor mai sărac",
     "in_fotografie": "Frontoane arcuite bogat ornamentate și lucarne decorate",
     "in_randare": "Ancadramente simple și lucarne mici",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-14-e1297799141477.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-14-e1297799141477.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

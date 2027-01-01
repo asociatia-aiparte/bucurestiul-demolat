@@ -197,14 +197,16 @@
     "ce": "Gardul",
     "in_fotografie": "Treptele intrării dau direct în stradă; lateral este zid plin tencuit, cu stâlpi",
     "in_randare": "Grilaj de fier continuu cu stâlpi cu vase, chiar în fața intrării",
-    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml-panoramic1.jpg"
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml-panoramic1.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Paraclisul nu se vede în această randare",
     "in_fotografie": "Capelă cu cupolă închisă la culoare și lanternă, lângă corpul institutului",
     "in_randare": "Nu apare în cadru; prezența lui în model trebuie verificată din alt unghi",
-    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml.jpg"
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

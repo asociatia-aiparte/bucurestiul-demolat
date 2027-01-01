@@ -121,14 +121,16 @@
     "ce": "Arcadele de la parter sunt prea multe și prea mici",
     "in_fotografie": "Arcade mari și rare, cam una la două axe de ferestre",
     "in_randare": "Zece arcade, câte una pe fiecare axă",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-13-e1297546247372.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-13-e1297546247372.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Partea de sus",
     "in_fotografie": "Cornișă și un etaj retras cu fereastră",
     "in_randare": "Atic plin, fără ferestre",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-13-e1297546247372.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-13-e1297546247372.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

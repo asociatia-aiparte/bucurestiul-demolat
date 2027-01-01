@@ -3,24 +3,116 @@
  "nume": "Biserica Sf. Nicolae-Vlădica",
  "rezumat": "Parohie din fosta mahala a Vlădicăi, pornită din ctitoria unui mitropolit din secolul al XVIII-lea. Biserica de azi a înlocuit două lăcașuri unite și a rămas pe loc.",
  "sectiuni": [
-  {"titlu": "Construcția", "text": "Prima biserică de zid a fost ridicată de mitropolitul Neofit Cretanul, care a păstorit între 1738 și 1753. Ea stătea în locul numit Țigănia Mitropoliei, devenit mahalaua Vlădicăi. Apare pe o hartă a Bucureștiului din 1761 ca biserică din zid.", "surse": ["s1"]},
-  {"titlu": "Evoluția", "text": "Când s-a trasat Bulevardul Maria, azi Regina Maria, o parte din terenul parohiei a fost expropriată. Delavrancea, pe atunci primar, a obținut unirea parohiilor Sf. Nicolae Vlădica și Sf. Nicolae din Prund și ridicarea unei biserici noi, cu ambele nume. Fațada de azi are două turnuri, un arc mare central, rozete și un pridvor pe coloane grupate.", "surse": ["s1", "s2"]},
-  {"titlu": "Povești", "text": "În 1794, protopopul Stoica, soția și fiica lor au făcut donații bisericii, între care vase sfinte noi. La mijlocul secolului al XIX-lea, epitropa Maria Arion a dăruit parohiei o casă. O cruce de piatră din vechea ctitorie se păstrează într-o curte de pe bulevardul Regina Maria.", "surse": ["s1"]},
-  {"titlu": "Azi", "text": "Biserica există și este în uz, la capătul străzii Justiției.", "surse": ["s2"]},
-  {"titlu": "Ce nu se știe", "text": "Sursele citite nu dau anul exact al bisericii noi și nici arhitectul.", "surse": ["s1", "s3"]}
+  {
+   "titlu": "Construcția",
+   "text": "Prima biserică de zid a fost ridicată de mitropolitul Neofit Cretanul, care a păstorit între 1738 și 1753. Ea stătea în locul numit Țigănia Mitropoliei, devenit mahalaua Vlădicăi. Apare pe o hartă a Bucureștiului din 1761 ca biserică din zid.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Când s-a trasat Bulevardul Maria, azi Regina Maria, o parte din terenul parohiei a fost expropriată. Delavrancea, pe atunci primar, a obținut unirea parohiilor Sf. Nicolae Vlădica și Sf. Nicolae din Prund și ridicarea unei biserici noi, cu ambele nume. Fațada de azi are două turnuri, un arc mare central, rozete și un pridvor pe coloane grupate.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În 1794, protopopul Stoica, soția și fiica lor au făcut donații bisericii, între care vase sfinte noi. La mijlocul secolului al XIX-lea, epitropa Maria Arion a dăruit parohiei o casă. O cruce de piatră din vechea ctitorie se păstrează într-o curte de pe bulevardul Regina Maria.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Biserica există și este în uz, la capătul străzii Justiției.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu dau anul exact al bisericii noi și nici arhitectul.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  }
  ],
- "fapte": {"an_constructie": "prima biserică între 1738 și 1753; cea de azi fără an în surse", "arhitect": "", "ctitor_sau_comanditar": "mitropolitul Neofit Cretanul; biserica nouă cu sprijinul primarului Delavrancea", "proprietar_interbelic": "parohia", "adresa": "zona străzii Justiției și bulevardului Regina Maria", "an_demolare": "", "azi_pe_loc": "biserica există"},
- "contradictii": ["O lucrare a protopopiatului trece Sf. Nicolae din Prund între bisericile din vremea lui Brâncoveanu, iar Vlădica într-o listă din secolul al XVIII-lea."],
+ "fapte": {
+  "an_constructie": "prima biserică între 1738 și 1753; cea de azi fără an în surse",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "mitropolitul Neofit Cretanul; biserica nouă cu sprijinul primarului Delavrancea",
+  "proprietar_interbelic": "parohia",
+  "adresa": "zona străzii Justiției și bulevardului Regina Maria",
+  "an_demolare": "",
+  "azi_pe_loc": "biserica există"
+ },
+ "contradictii": [
+  "O lucrare a protopopiatului trece Sf. Nicolae din Prund între bisericile din vremea lui Brâncoveanu, iar Vlădica într-o listă din secolul al XVIII-lea."
+ ],
  "surse": [
-  {"id": "s1", "titlu": "Biserica Vlădicăi din Țigănia Mitropoliei", "autor": "Jurnalul", "an": "", "url": "https://jurnalul.ro/special-jurnalul/reportaje/bucuresti-555-biserica-vladicai-din-tigania-mitropoliei-680972.html", "tip": "presă", "citita": true},
-  {"id": "s2", "titlu": "Fotografie a bisericii, 2017, Wikimedia Commons", "autor": "", "an": "2017", "url": "https://commons.wikimedia.org/wiki/File:Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg", "tip": "arhivă", "citita": true},
-  {"id": "s3", "titlu": "Istoric Protoieria II Capitală", "autor": "Protopopiatul 2 Capitală", "an": "2014", "url": "https://protopopiatul2capitala.ro/wp-content/uploads/2014/12/Istoric-Prot-2.pdf", "tip": "oficial", "citita": true}
+  {
+   "id": "s1",
+   "titlu": "Biserica Vlădicăi din Țigănia Mitropoliei",
+   "autor": "Jurnalul",
+   "an": "",
+   "url": "https://jurnalul.ro/special-jurnalul/reportaje/bucuresti-555-biserica-vladicai-din-tigania-mitropoliei-680972.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Fotografie a bisericii, 2017, Wikimedia Commons",
+   "autor": "",
+   "an": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg",
+   "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Istoric Protoieria II Capitală",
+   "autor": "Protopopiatul 2 Capitală",
+   "an": "2014",
+   "url": "https://protopopiatul2capitala.ro/wp-content/uploads/2014/12/Istoric-Prot-2.pdf",
+   "tip": "oficial",
+   "citita": true
+  }
  ],
  "imagini": [
-  {"url_imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg", "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg", "descriere": "Fațada de vest cu turnurile și pridvorul", "autor": "", "an": "2017", "licenta": "", "vazuta": true}
+  {
+   "url_imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg",
+   "descriere": "Fațada de vest cu turnurile și pridvorul",
+   "autor": "",
+   "an": "2017",
+   "licenta": "",
+   "vazuta": true
+  }
  ],
- "verificare": {"imagini_comparate": 1, "concluzie": "corespunde", "diferente": [
-  {"gravitate": "medie", "ce": "Cupola mare din spate nu se vede", "in_fotografie": "O cupolă mare apare între turnuri, în spatele turnului din dreapta", "in_randare": "Din unghi apropiat de sol nu se vede nicio cupolă mare; de verificat modelul", "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg"},
-  {"gravitate": "mica", "ce": "Culoarea pietrei și a rozetelor", "in_fotografie": "Alb luminos, rozete cu sticlă roșie, ornament dantelat bogat pe arc", "in_randare": "Gri mai închis, rozete întunecate, ornament mai simplu", "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg"}
- ]}
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Cupola mare din spate nu se vede",
+    "in_fotografie": "O cupolă mare apare între turnuri, în spatele turnului din dreapta",
+    "in_randare": "Din unghi apropiat de sol nu se vede nicio cupolă mare; de verificat modelul",
+    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Culoarea pietrei și a rozetelor",
+    "in_fotografie": "Alb luminos, rozete cu sticlă roșie, ornament dantelat bogat pe arc",
+    "in_randare": "Gri mai închis, rozete întunecate, ornament mai simplu",
+    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucure%C8%99ti-Biserica%20Sf.%20Nicolae%E2%80%93Vl%C4%83dic%C4%83%2C%20din%20Prund-1.jpg",
+    "stare": "rezolvat"
+   }
+  ]
+ }
 }

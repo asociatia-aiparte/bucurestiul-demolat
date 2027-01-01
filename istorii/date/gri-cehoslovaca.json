@@ -82,21 +82,24 @@
     "ce": "Lipsește reclama pictată de pe calcan",
     "in_fotografie": "Siluetă mare, pictată pe verticală lângă colțul calcanului",
     "in_randare": "Doar o placă orizontală cu numele magazinului",
-    "imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg"
+    "imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Ferestrele de la stradă nu formează benzi",
     "in_fotografie": "Ferestre late, aproape continue, cu multe ochiuri pe fiecare etaj",
     "in_randare": "Ferestre mici separate, într-un caroiaj",
-    "imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg"
+    "imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Calcanul nu are caroiajul de grinzi și forma de sus",
     "in_fotografie": "Rețea de benzi mai închise și coamă în pantă",
     "in_randare": "Perete uniform, cu colț ridicat",
-    "imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg"
+    "imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

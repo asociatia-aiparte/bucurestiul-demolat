@@ -99,14 +99,16 @@
     "ce": "Colțul nu are balcoane deschise",
     "in_fotografie": "Balcoane curbe retrase, cu parapet plin, la etajele din mijloc; benzi de geam doar la unele niveluri",
     "in_randare": "Aceeași bandă de ferestre pe fiecare etaj, fără balcoane",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-05-e1297798805188.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-05-e1297798805188.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Ultimul nivel și culoarea",
     "in_fotografie": "Ultim nivel retras și tencuială gri-bej",
     "in_randare": "Volum drept până sus, bej deschis",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-05-e1297798805188.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-05-e1297798805188.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

@@ -149,14 +149,16 @@
     "ce": "Gardul de la poalele dealului",
     "in_fotografie": "Gard jos, rar, abia vizibil; lângă foișor sunt arbuști deși și o alee șerpuită.",
     "in_randare": "Gard de lemn cu uluci, înalt și foarte vizibil.",
-    "imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00151-1920x1454.jpg"
+    "imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00151-1920x1454.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Corpul înalt neoromânesc (de verificat pe alte unghiuri)",
     "in_fotografie": "Pe o latură e un corp cu trei niveluri, acoperișuri foarte abrupte, turn-pavilion ieșit și grupuri de ferestre arcuite.",
     "in_randare": "În randarea spre râu nu apare; vederea arată doar aripa joasă. Nu am putut confirma dacă există în model.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mihai_Vod%C4%83_Monastery%2C_Bucharest%2C_Romania%2C_during_its_demolition_in_1986.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mihai_Vod%C4%83_Monastery%2C_Bucharest%2C_Romania%2C_during_its_demolition_in_1986.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

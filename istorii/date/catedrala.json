@@ -119,21 +119,24 @@
     "ce": "Turlele sunt prea scunde și prea simple",
     "in_fotografie": "Trei turle înalte, vizibile din față, cu multe nișe și ferestre înguste, cruci mari lucrate",
     "in_randare": "Turle mai scunde, octogonale, cu puține ferestre; din față se văd în principal două",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Lipsesc calotele metalice de pe acoperișul pridvorului",
     "in_fotografie": "Trei cupole joase de tablă deasupra cornișei",
     "in_randare": "Acoperiș fără calote în față",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Lipsesc treptele late din fața intrării",
     "in_fotografie": "Trepte semicirculare și porțițe de fier între coloane",
     "in_randare": "Pridvorul stă direct pe pavaj",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

@@ -99,21 +99,24 @@
     "ce": "Balconul este în altă parte și are altă formă",
     "in_fotografie": "La capătul îndepărtat al fațadei, balcon curbat de fier forjat",
     "in_randare": "Spre mijloc, mai aproape de privitor, balcon drept cu bare simple",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-02-e1297798683961.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-02-e1297798683961.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Lipsește decorul de la etaj și de la cornișă",
     "in_fotografie": "Ancadramente proeminente, cornișă cu console și ornamente pe marginea acoperișului",
     "in_randare": "Ancadramente simple și cornișă netedă",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-02-e1297798683961.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-02-e1297798683961.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Firma",
     "in_fotografie": "Litere direct pe zid",
     "in_randare": "Panou închis la culoare și copertine în dungi",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-02-e1297798683961.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-02-e1297798683961.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

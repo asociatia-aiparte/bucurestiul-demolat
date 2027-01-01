@@ -98,21 +98,26 @@
     "ce": "Clădirea cu turn de la capătul podului",
     "in_fotografie": "Imediat lângă pod, o casă de colț cu turn ascuțit, balcon și firme (farmacie, frizerie).",
     "in_randare": "Din unghiul randării nu apare; în fundal sunt blocuri simple. Trebuie verificat dacă e modelată.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/04/91804810_3058493744172301_1473631149300383744_o.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/04/91804810_3058493744172301_1473631149300383744_o.jpg",
+    "stare": "amanat",
+    "nota": "farmacia Stoenescu, cu turn pe colț, e atestată lângă pod, dar nu știu la ce capăt; nu am așezat-o la întâmplare"
    },
    {
     "gravitate": "mica",
     "ce": "Decorul parapetului",
     "in_fotografie": "Panouri dreptunghiulare simple între stâlpi.",
     "in_randare": "Panouri cu mici motive în diagonală.",
-    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg"
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Felinarele și tramvaiul",
     "in_fotografie": "Felinare pe trotuar, în fața parapetului; în 1961 trece tramvaiul.",
     "in_randare": "Felinare la capete, fără șine.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/04/91804810_3058493744172301_1473631149300383744_o.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/04/91804810_3058493744172301_1473631149300383744_o.jpg",
+    "stare": "amanat",
+    "nota": "felinarele stau pe trotuar, în fața parapetului, ca în fotografia interbelică; șinele nu sunt puse, traseul lor nu e documentat"
    }
   ]
  }

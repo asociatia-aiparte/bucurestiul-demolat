@@ -128,21 +128,24 @@
     "ce": "Cornișa de sus a turnului iese prea mult în lateral, ceea ce face vârful să pară prea mare",
     "in_fotografie": "Cornișa depășește turnul cu aproximativ 10-20% din lățimea lui",
     "in_randare": "Cornișa depășește turnul cu aproximativ o treime",
-    "imagine": "https://curatorial.ro/wp-content/uploads/2025/07/01-Cinema-Marconi-Bucuresti.jpg"
+    "imagine": "https://curatorial.ro/wp-content/uploads/2025/07/01-Cinema-Marconi-Bucuresti.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Aripa din stânga pare prea îngustă față de turn",
     "in_fotografie": "Aripa stângă are cam 80% din lățimea turnului",
     "in_randare": "Are cam jumătate; o parte poate veni din unghiul de vedere",
-    "imagine": "https://curatorial.ro/wp-content/uploads/2025/07/01-Cinema-Marconi-Bucuresti.jpg"
+    "imagine": "https://curatorial.ro/wp-content/uploads/2025/07/01-Cinema-Marconi-Bucuresti.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Literele sunt prea groase, albe și ieșite în relief",
     "in_fotografie": "Litere subțiri de culoarea ruginii, discrete",
     "in_randare": "Litere masive, care domină turnul",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/a/ac/137_Calea_Grivi%C8%9Bei%2C_Bucharest_%2803%29.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/a/ac/137_Calea_Grivi%C8%9Bei%2C_Bucharest_%2803%29.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

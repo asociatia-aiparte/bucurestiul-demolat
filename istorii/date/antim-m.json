@@ -131,21 +131,24 @@
     "ce": "Treapta de sus are streașină și arcaturi diferite",
     "in_fotografie": "Streașină lată și întunecată, șiruri de arcade oarbe în mai multe registre, ferestre în nișe arcuite",
     "in_randare": "Cornișă îngustă, o singură friză sub ea, ferestre fără nișe",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Medalionul de deasupra porții e gol",
     "in_fotografie": "Mozaic rotund colorat cu o icoană",
     "in_randare": "Disc deschis, fără imagine",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Cupola e mai mare și mai deschisă",
     "in_fotografie": "Cupolă mică, verde închis, pe jumătate ascunsă de streașină",
     "in_randare": "Cupolă bulbucată mare, verde pal",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

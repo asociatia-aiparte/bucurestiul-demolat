@@ -130,21 +130,24 @@
     "ce": "Decorația etajului lipsește",
     "in_fotografie": "Pilaștri între ferestre și ghirlande de stuc deasupra fiecărei ferestre.",
     "in_randare": "Perete neted, cu ferestre simple.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Inscripția de la intrare",
     "in_fotografie": "Literele „HANUL MANUC” urmează arcul gangului.",
     "in_randare": "Plăcuță dreaptă pusă sub galerie.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Culorile pereților",
     "in_fotografie": "Parter alb și etaj crem, despărțite de o cornișă clară.",
     "in_randare": "O singură nuanță gri-deschis.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG",
+    "stare": "rezolvat"
    }
   ]
  }

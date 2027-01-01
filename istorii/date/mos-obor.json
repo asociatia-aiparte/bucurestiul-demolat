@@ -99,21 +99,24 @@
     "ce": "Lipsește acoperișul de deasupra mansardei",
     "in_fotografie": "Învelitoare de tablă în pantă cu coșuri, peste mansardă",
     "in_randare": "Mansarda se termină drept, fără coșuri",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Colțul spre piață",
     "in_fotografie": "Fațada se frânge și continuă în jurul colțului",
     "in_randare": "Fațadă dreaptă, într-un singur plan",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Culoarea mansardei și firmele",
     "in_fotografie": "Solzi sau plăci cu textură; mai multe firme înguste",
     "in_randare": "Suprafață aproape neagră; o singură firmă MAGAZIN UNIVERSAL",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

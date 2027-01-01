@@ -123,14 +123,16 @@
     "ce": "Blocul din spate are altă siluetă",
     "in_fotografie": "Bloc îngust cu retrageri și terase la partea de sus",
     "in_randare": "Bloc lat, drept, cu rânduri egale de ferestre",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Lipsesc antenele și coșul de la capăt",
     "in_fotografie": "Multe antene pe acoperiș",
     "in_randare": "Fără antene",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

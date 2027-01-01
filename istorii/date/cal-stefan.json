@@ -98,28 +98,33 @@
     "ce": "Lipsesc medalioanele de pe zidurile lungi",
     "in_fotografie": "Șir de medalioane rotunde sub streașină de jur împrejur",
     "in_randare": "Medalioane doar pe pridvor; pe zidul lung sunt arcade goale",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Turla nu are baza în trepte",
     "in_fotografie": "Turlă înaltă pe o bază pătrată cu acoperiș propriu și două ferestre rotunde",
     "in_randare": "Turlă scundă care iese direct din acoperiș",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Biserica_Sf%C3%A2ntul_%C8%98tefan_-_Calea_C%C4%83l%C4%83ra%C8%99i%2C_Bucure%C8%99ti_%281%29.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Biserica_Sf%C3%A2ntul_%C8%98tefan_-_Calea_C%C4%83l%C4%83ra%C8%99i%2C_Bucure%C8%99ti_%281%29.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Poziția turlei",
     "in_fotografie": "Deasupra pronaosului, aproape de pridvor",
     "in_randare": "Spre mijlocul și partea din spate a acoperișului",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Gardul",
     "in_fotografie": "Stâlpi deschiși la culoare și plasă verde deschis",
     "in_randare": "Bare negre de fier",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg",
+    "stare": "amanat",
+    "nota": "Gardul verde cu plasă e recent, din anii 2000; modelul arată epoca dinainte de demolări. Diferență de epocă."
    }
   ]
  }

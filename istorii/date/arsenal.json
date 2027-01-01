@@ -137,21 +137,24 @@
     "ce": "Acoperișul aripilor",
     "in_fotografie": "Deasupra cornișei se vede un acoperiș înclinat, cu coșuri și mici piese de coronament.",
     "in_randare": "Aripile par cu acoperiș plat; nu se vede învelitoare.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Piatra și ornamentele ferestrelor",
     "in_fotografie": "Ancadramente cu colonete subțiri și capiteluri bogate, în relief puternic; ferestre înalte cu gratii la parter.",
     "in_randare": "Ancadramente mai simple și mai groase, fără gratii.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Catargul de pe turnul porții",
     "in_fotografie": "Pe turnul porții se vede un catarg.",
     "in_randare": "Lipsește.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png",
+    "stare": "rezolvat"
    }
   ]
  }

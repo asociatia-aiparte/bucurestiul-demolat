@@ -167,21 +167,24 @@
     "ce": "Stâlpii de nocturnă",
     "in_fotografie": "În vederea aeriană sunt stâlpi înalți pe ambele laturi lungi.",
     "in_randare": "Stâlpi doar pe latura cu tribuna mare; latura opusă nu are.",
-    "imagine": "https://b365.ro/wp-content/uploads/2025/07/whatsapp-image-2025-07-28-at-112645-3.jpeg"
+    "imagine": "https://b365.ro/wp-content/uploads/2025/07/whatsapp-image-2025-07-28-at-112645-3.jpeg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Vegetația din jur",
     "in_fotografie": "Dealul împădurit din spatele tribunei și al peluzei, cu mulți copaci în jur.",
     "in_randare": "Teren aproape gol, cu iarbă și foarte puține tufe.",
-    "imagine": "https://b365.ro/wp-content/uploads/strawberry/2025/07/whatsapp-image-2025-07-28-at-112645-c-1260x709.webp"
+    "imagine": "https://b365.ro/wp-content/uploads/strawberry/2025/07/whatsapp-image-2025-07-28-at-112645-c-1260x709.webp",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Copertina tribunei",
     "in_fotografie": "Copertină plată, închisă la culoare, cu o galerie de ferestre sub ea.",
     "in_randare": "Copertină deschisă, cu nervuri dese; galeria din spate nu se distinge.",
-    "imagine": "https://b365.ro/wp-content/uploads/strawberry/2025/07/whatsapp-image-2025-07-28-at-112645-c-1260x709.webp"
+    "imagine": "https://b365.ro/wp-content/uploads/strawberry/2025/07/whatsapp-image-2025-07-28-at-112645-c-1260x709.webp",
+    "stare": "rezolvat"
    }
   ]
  }

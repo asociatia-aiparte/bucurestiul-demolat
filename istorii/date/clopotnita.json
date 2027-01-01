@@ -120,14 +120,16 @@
     "ce": "Culoarea și volumul cupolei",
     "in_fotografie": "Cupolă verde, lată și înaltă, cu nervuri; deasupra, lanternă pătrată, bulb mare și cruce.",
     "in_randare": "Cupolă gri, mai mică și parțial ascunsă de cornișă; vârful și crucea ies din cadru.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Manastirea_Mihai_Voda_prezent.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Manastirea_Mihai_Voda_prezent.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Golurile foișorului",
     "in_fotografie": "Ferestre înalte cu jaluzele de lemn închise la culoare.",
     "in_randare": "Goluri deschise prin care se vede cerul.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Manastirea_Mihai_Voda_prezent.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Manastirea_Mihai_Voda_prezent.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

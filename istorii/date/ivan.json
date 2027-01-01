@@ -76,28 +76,32 @@
     "ce": "Zidul de la stradă",
     "in_fotografie": "Zid tencuit înalt, cât un om, cu stâlpi și panouri verzi deasupra.",
     "in_randare": "Soclu scund cu panouri verzi.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Înălțarea față de stradă",
     "in_fotografie": "Casa stă vizibil mai sus decât trotuarul.",
     "in_randare": "Casa e aproape la nivelul străzii.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Fereastra mică de sus",
     "in_fotografie": "O fereastră mică pătrată în dreapta sus, sub parapetul în trepte.",
     "in_randare": "Nu se vede.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Culoarea tencuielii",
     "in_fotografie": "Gri închis, cu nuanță albăstruie.",
     "in_randare": "Gri foarte deschis.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

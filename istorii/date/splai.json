@@ -119,14 +119,18 @@
     "ce": "Blocul de colț cu balcoane rotunjite (amplasare de verificat)",
     "in_fotografie": "Bloc interbelic înalt, cu colț și balcoane rotunjite și firma „ISVOR”, lângă pod și chei.",
     "in_randare": "Blocul mare din stânga e o cutie plată cu cinci niveluri; nu e sigur că e același loc.",
-    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg"
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg",
+    "stare": "amanat",
+    "nota": "locul blocului ISVOR nu reiese sigur din fotografie; nu am schimbat clădirea și nu am inventat amplasarea"
    },
    {
     "gravitate": "mica",
     "ce": "Șinele de tramvai",
     "in_fotografie": "Tramvaiul trece pe pod și pe chei.",
     "in_randare": "Pavaj fără șine pe malul modelat.",
-    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg"
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg",
+    "stare": "amanat",
+    "nota": "fotografia e din 1961, iar traseul șinelor dincolo de pod nu e documentat; în fotografia interbelică a aceluiași pod nu se văd șine"
    }
   ]
  }

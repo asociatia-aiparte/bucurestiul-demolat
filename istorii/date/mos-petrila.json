@@ -99,14 +99,16 @@
     "ce": "Lipsește acoperișul vizibil cu lucarnă",
     "in_fotografie": "Acoperiș de tablă în pantă, cu o lucarnă deasupra intrării",
     "in_randare": "Acoperiș care nu se vede, fără lucarnă",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-04-e1297798762927.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-04-e1297798762927.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Firma și intrarea",
     "in_fotografie": "LOCAL FAMILIAL deasupra numelui; ușă dublă în zid, pe colț",
     "in_randare": "Doar PETRILA; vitrină mare pe colț",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-04-e1297798762927.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-04-e1297798762927.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

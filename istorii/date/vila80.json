@@ -81,14 +81,16 @@
     "ce": "Lipsește bradul",
     "in_fotografie": "Brad înalt lângă casă",
     "in_randare": "Niciun brad",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Gardul",
     "in_fotografie": "Gard de plasă turcoaz",
     "in_randare": "Gard din bare verzi-cenușii",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

@@ -125,14 +125,16 @@
     "ce": "Statuia ecvestră din față",
     "in_fotografie": "În 1971 statuia lui Mihai Viteazul stă pe soclu în fața fațadei.",
     "in_randare": "Nu apare în piață.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Lucarnele cupolei de colț",
     "in_fotografie": "Trei lucarne mari, bogat ornamentate, și un lanternou înalt.",
     "in_randare": "Lucarne mici și simple. Restul rotondei corespunde bine.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg",
+    "stare": "rezolvat"
    }
   ]
  }

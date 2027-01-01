@@ -64,7 +64,7 @@ for z,n in ZONE:
         r+=['',f'### {l[2]} `{l[0]}`','']
         if l[0] not in F:r+=['- [ ] de scris fișa de istorie']
         elif not d:r+=['- [ ] de găsit o fotografie pentru verificare']
-        r+=[f'- [ ] **{q["gravitate"]}**: {q["ce"]}. În fotografie: {q.get("in_fotografie","")}'.rstrip('. ')+'.'+(f' [fotografia]({q["imagine"].replace("(","%28").replace(")","%29").replace(" ","%20")})' if str(q.get('imagine','')).startswith('http') else '') for q in d]
+        r+=[f'- [ ] **{q["gravitate"]}**: {q["ce"]}. În fotografie: {q.get("in_fotografie","")}'.rstrip('. ')+'.'+(f' [fotografia]({q["imagine"].replace("(","%28").replace(")","%29").replace(" ","%20")})' if str(q.get('imagine','')).startswith('http') else '')+(f' Amânat: {q["nota"]}' if q.get('stare')=='amanat' and q.get('nota') else '') for q in d]
     if r:S+=[f'## {n}']+r+['']
 (R/'docs/SARCINI.md').write_text('\n'.join(S)+'\n')
 print(len(F),'fișe din',len(LOC),'locuri;',', '.join(f'{k} {len(v)}' for k,v in V.items()));

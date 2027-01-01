@@ -99,21 +99,24 @@
     "ce": "Balconul de pe colț",
     "in_fotografie": "Balcon lat de fier forjat, pe colțul tăiat, deasupra firmei RADIO",
     "in_randare": "Balcon mic, mutat spre latura din dreapta",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Elementul de pe acoperiș",
     "in_fotografie": "Fronton decorativ mic, multe lucarne și coșuri",
     "in_randare": "Turnuleț poligonal cu coif conic și acoperiș aproape gol",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Firma magazinului de radio",
     "in_fotografie": "RADIO, pe colțul tăiat",
     "in_randare": "RADIO · TELEVIZOR, pe latura din dreapta",
-    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg"
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

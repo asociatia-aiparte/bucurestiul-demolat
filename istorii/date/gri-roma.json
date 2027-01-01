@@ -95,14 +95,16 @@
     "ce": "Firma verticală e un panou roșu gol",
     "in_fotografie": "Firmă verticală albă cu litere roșii „HOTEL ROMA” și text despre camere și baie",
     "in_randare": "Dreptunghi roșu fără litere",
-    "imagine": "https://www.bucharest.ro/tthumbs/13897/800x600.jpg"
+    "imagine": "https://www.bucharest.ro/tthumbs/13897/800x600.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Lipsește aglomerația de firme",
     "in_fotografie": "Fațada e acoperită de firme suprapuse, plus marchize albe",
     "in_randare": "Două firme mici și marchize în dungi",
-    "imagine": "https://www.bucharest.ro/tthumbs/13897/800x600.jpg"
+    "imagine": "https://www.bucharest.ro/tthumbs/13897/800x600.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

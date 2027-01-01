@@ -130,21 +130,24 @@
     "ce": "Forma ferestrelor",
     "in_fotografie": "Ferestre arcuite, mari la un nivel de jos, și ferestre triple sub cornișă",
     "in_randare": "Ferestre mici, dreptunghiulare, identice",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Acoperișul corpului alb",
     "in_fotografie": "Streașină lată, închisă la culoare, cu un șir de lucarne de ventilație pe margine",
     "in_randare": "Acoperiș de tablă fără streașină lată, cu coșuri cubice în spate",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Culoare",
     "in_fotografie": "Un corp tencuit alb, celălalt cu cărămidă aparentă",
     "in_randare": "Ambele în aceeași nuanță gălbuie",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabrica_de_bere_Bragadiru_01.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

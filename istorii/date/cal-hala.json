@@ -117,21 +117,24 @@
     "ce": "Frontonul are altă formă",
     "in_fotografie": "Fronton triunghiular cu cartuș sculptat și numele HALA TRAIAN gravat",
     "in_randare": "Coronament rotunjit cu un cerc; numele pe o firmă deasupra ușii",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Luminatorul de pe acoperiș aproape lipsește",
     "in_fotografie": "Bandă lungă de ferestre de-a lungul coamei",
     "in_randare": "Doar un mic volum cu geam lângă fațadă, din acest unghi",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Arcul mare",
     "in_fotografie": "Arc larg cu ancadrament alb și fronton mic în interiorul vitrajului",
     "in_randare": "Arc mai îngust, cu bolțari alternanți roșu și alb, fără frontonul mic",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

@@ -3,24 +3,118 @@
  "nume": "Liceul nr. 26 „Al. I. Cuza”",
  "rezumat": "Școală de pe malul stâng al Dâmboviței, imediat după Piața Unirii, cu o clădire din 1898 și o aripă nouă din beton. A fost demolată în anii 1980.",
  "sectiuni": [
-  {"titlu": "Construcția", "text": "Clădirea veche a fost ridicată în 1898. Școala s-a numit mai întâi Carol I. Arhitectul nu apare în sursele citite.", "surse": ["s1", "s2"]},
-  {"titlu": "Evoluția", "text": "Deși era numită liceu, sursele spun că funcționa de fapt ca școală generală. Pe planul din 1984 apare ca Școala generală 79. Un fost elev spune că școala s-a extins în jurul anului 1970, cu aripa nouă. Aceasta avea patru niveluri și fusese renovată cu puțin înainte de demolare.", "surse": ["s1", "s2"]},
-  {"titlu": "Povești", "text": "Autorul fotografiilor din Căuzași povestește că mama lui a predat engleza aici, prin 1980. Un cititor își amintește că profesorii intrau dinspre Splai, iar elevii din strada Negru Vodă. Altul amintește de orchestra școlii, cunoscută în epocă. Un al treilea spune că aripa nouă a fost construită de deținuți. Aceasta este o amintire personală, neconfirmată.", "surse": ["s2"]},
-  {"titlu": "Demolarea", "text": "Cristian Popescu a fotografiat clădirea veche la 5 august 1985, în ajunul demolării. La o fotografiere ulterioară, corpul vechi părea deja dispărut, iar aripa nouă rămăsese doar cu scheletul de beton.", "surse": ["s1", "s2"]},
-  {"titlu": "Azi", "text": "Zona se află pe traseul bulevardului Unirii.", "surse": ["s1"]}
+  {
+   "titlu": "Construcția",
+   "text": "Clădirea veche a fost ridicată în 1898. Școala s-a numit mai întâi Carol I. Arhitectul nu apare în sursele citite.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Deși era numită liceu, sursele spun că funcționa de fapt ca școală generală. Pe planul din 1984 apare ca Școala generală 79. Un fost elev spune că școala s-a extins în jurul anului 1970, cu aripa nouă. Aceasta avea patru niveluri și fusese renovată cu puțin înainte de demolare.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Autorul fotografiilor din Căuzași povestește că mama lui a predat engleza aici, prin 1980. Un cititor își amintește că profesorii intrau dinspre Splai, iar elevii din strada Negru Vodă. Altul amintește de orchestra școlii, cunoscută în epocă. Un al treilea spune că aripa nouă a fost construită de deținuți. Aceasta este o amintire personală, neconfirmată.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Cristian Popescu a fotografiat clădirea veche la 5 august 1985, în ajunul demolării. La o fotografiere ulterioară, corpul vechi părea deja dispărut, iar aripa nouă rămăsese doar cu scheletul de beton.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Zona se află pe traseul bulevardului Unirii.",
+   "surse": [
+    "s1"
+   ]
+  }
  ],
- "fapte": {"an_constructie": "1898", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Splaiul Unirii, lângă strada Negru Vodă și strada Banu Mărăcine", "an_demolare": "1985 (corpul vechi)", "azi_pe_loc": "traseul bulevardului Unirii"},
- "contradictii": ["Înălțimea corpului vechi: articolul îl descrie ca P+1, un comentator își amintește subsol, parter și două etaje. Fotografia din 1985 arată parter și un etaj peste demisol.", "Autorul de pe Simply Bucharest datează fotografiile sale în toamna 1985 în titlu și în 1987 în text."],
+ "fapte": {
+  "an_constructie": "1898",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Splaiul Unirii, lângă strada Negru Vodă și strada Banu Mărăcine",
+  "an_demolare": "1985 (corpul vechi)",
+  "azi_pe_loc": "traseul bulevardului Unirii"
+ },
+ "contradictii": [
+  "Înălțimea corpului vechi: articolul îl descrie ca P+1, un comentator își amintește subsol, parter și două etaje. Fotografia din 1985 arată parter și un etaj peste demisol.",
+  "Autorul de pe Simply Bucharest datează fotografiile sale în toamna 1985 în titlu și în 1987 în text."
+ ],
  "surse": [
-  {"id": "s1", "titlu": "Fostele clădiri de pe traseul bulevardului Unirii (II)", "autor": "Bucureștii Vechi și Noi", "an": "2010", "url": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/", "tip": "blog", "citita": true},
-  {"id": "s2", "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare (articol și comentarii)", "autor": "Cristian Malide", "an": "2012", "url": "https://www.simplybucharest.ro/?p=10816", "tip": "blog", "citita": true}
+  {
+   "id": "s1",
+   "titlu": "Fostele clădiri de pe traseul bulevardului Unirii (II)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare (articol și comentarii)",
+   "autor": "Cristian Malide",
+   "an": "2012",
+   "url": "https://www.simplybucharest.ro/?p=10816",
+   "tip": "blog",
+   "citita": true
+  }
  ],
  "imagini": [
-  {"url_imagine": "http://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/09/17-foto-01-e1297631296421.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/", "descriere": "Fațada lungă a clădirii vechi, la 5 august 1985", "autor": "Cristian Popescu", "an": "1985", "licenta": "", "vazuta": true},
-  {"url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/cauzasi1985-044.jpg", "url_pagina": "https://www.simplybucharest.ro/?p=10816", "descriere": "Aripa nouă din beton, văzută de pe bloc", "autor": "Cristian Malide", "an": "1985 sau 1987", "licenta": "", "vazuta": true}
+  {
+   "url_imagine": "http://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/09/17-foto-01-e1297631296421.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/",
+   "descriere": "Fațada lungă a clădirii vechi, la 5 august 1985",
+   "autor": "Cristian Popescu",
+   "an": "1985",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/cauzasi1985-044.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=10816",
+   "descriere": "Aripa nouă din beton, văzută de pe bloc",
+   "autor": "Cristian Malide",
+   "an": "1985 sau 1987",
+   "licenta": "",
+   "vazuta": true
+  }
  ],
- "verificare": {"imagini_comparate": 2, "concluzie": "corespunde în mare", "diferente": [
-  {"gravitate": "medie", "ce": "Lipsește curtea din față cu gard și copaci", "in_fotografie": "Între stradă și fațadă sunt un grilaj și copaci mari care acoperă parterul", "in_randare": "Fațada stă direct la trotuar, fără grilaj și fără copaci", "imagine": "http://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/09/17-foto-01-e1297631296421.jpg"},
-  {"gravitate": "mica", "ce": "Aripa nouă din beton", "in_fotografie": "Patru niveluri cu benzi orizontale de ferestre late, despărțite de lamele verticale", "in_randare": "Patru niveluri cu ferestre mici, dese, într-un limbaj apropiat de corpul vechi", "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/cauzasi1985-044.jpg"}
- ]}
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește curtea din față cu gard și copaci",
+    "in_fotografie": "Între stradă și fațadă sunt un grilaj și copaci mari care acoperă parterul",
+    "in_randare": "Fațada stă direct la trotuar, fără grilaj și fără copaci",
+    "imagine": "http://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/09/17-foto-01-e1297631296421.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Aripa nouă din beton",
+    "in_fotografie": "Patru niveluri cu benzi orizontale de ferestre late, despărțite de lamele verticale",
+    "in_randare": "Patru niveluri cu ferestre mici, dese, într-un limbaj apropiat de corpul vechi",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/cauzasi1985-044.jpg",
+    "stare": "rezolvat"
+   }
+  ]
+ }
 }

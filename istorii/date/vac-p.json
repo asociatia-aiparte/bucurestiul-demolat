@@ -131,21 +131,24 @@
     "ce": "Vârful turlei",
     "in_fotografie": "Acoperiș mic bulbat, cu lanternă și cruce.",
     "in_randare": "Fleșă conică înaltă, netedă.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/81/Biserica_Vacaresti.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/81/Biserica_Vacaresti.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Poziția foișorului de fântână",
     "in_fotografie": "Foișorul stă chiar în fața paraclisului, în ax.",
     "in_randare": "Foișorul apare mult lateral, în prim-planul din stânga (poate fi efect de perspectivă).",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/81/Biserica_Vacaresti.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/81/Biserica_Vacaresti.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Coloanele coridorului paraclisului",
     "in_fotografie": "Coloane cu fus acoperit de solzi sculptați.",
     "in_randare": "Coloanele galeriei par netede.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/64/Coridorul_paraclisului_de_la_Manastirea_Vacaresti.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/64/Coridorul_paraclisului_de_la_Manastirea_Vacaresti.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

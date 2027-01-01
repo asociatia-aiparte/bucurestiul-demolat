@@ -121,21 +121,27 @@
     "ce": "Cupola de la capăt nu se vede în cadru",
     "in_fotografie": "Cupolă mare pe tambur la capătul șirului, dominantă",
     "in_randare": "Doar un vârf mic în spatele casei din stânga; de verificat din alt unghi",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/1/12/Old_photo_of_Palatul_Bragadiru%2C_Bucharest.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/1/12/Old_photo_of_Palatul_Bragadiru%2C_Bucharest.jpg",
+    "stare": "rezolvat",
+    "nota": "Refăcut pe 1 ianuarie 2027 după fotografiile de pe Wikimedia Commons."
    },
    {
     "gravitate": "medie",
     "ce": "Parterul",
     "in_fotografie": "Uși și vitrine înalte de lemn, între pilaștri, cu chei de boltă sculptate",
     "in_randare": "Ferestre late și scunde, o singură ușă",
-    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_(Romania).jpg"
+    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_(Romania).jpg",
+    "stare": "rezolvat",
+    "nota": "Refăcut pe 1 ianuarie 2027 după fotografiile de pe Wikimedia Commons."
    },
    {
     "gravitate": "medie",
     "ce": "Relația cu strada și firma de pe fațadă",
     "in_fotografie": "Fațada stă direct pe trotuarul Căii Rahovei, fără firma „Casa de cultură”",
     "in_randare": "În cadru apare o curte cu iarbă și gard în față; firma „Casa de cultură” ține de perioada de după 1948",
-    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_(Romania).jpg"
+    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/147-153,_Calea_Rahovei,_Bucharest_(Romania).jpg",
+    "stare": "rezolvat",
+    "nota": "Refăcut pe 1 ianuarie 2027 după fotografiile de pe Wikimedia Commons."
    }
   ]
  }

@@ -3,18 +3,80 @@
  "nume": "Strada Popa Nan",
  "rezumat": "Stradă veche de mahala, numită după preotul Nanu, trimis aici în 1719. Despre partea demolată nu am găsit fotografii sau o istorie anume.",
  "sectiuni": [
-  {"titlu": "Construcția", "text": "În 1719 Mitropolia l-a trimis pe tânărul preot Nanu într-o zonă de margine a orașului, cu circa 90 de case risipite printre livezi și câmp. Preotul și enoriașii au ridicat o biserică, iar mahalaua a crescut în jurul ei. De la el vine numele străzii.", "surse": ["s1"]},
-  {"titlu": "Evoluția", "text": "În secolul al XIX-lea strada a devenit comercială, cu negustori greci, evrei, macedoneni și români. Biserica de la numărul 47A a fost reparată de mai multe ori și s-a prăbușit într-o noapte din iulie 1910. Cea nouă, proiectată de Cristofi Cerchez, s-a construit între 1910 și 1918.", "surse": ["s1", "s2"]},
-  {"titlu": "Povești", "text": "Cântăreața Maria Tănase a locuit pe această stradă în ultimii ani de viață, cu chirie, într-o clădire acoperită cu iederă.", "surse": ["s1"]},
-  {"titlu": "Azi", "text": "Strada pornește din bulevardul Pache Protopopescu, trece de Calea Călărașilor și bulevardul Matei Basarab și se termină lângă Piața Alba Iulia. Are locuințe, birouri, restaurante și mici afaceri.", "surse": ["s1"]},
-  {"titlu": "Ce nu se știe", "text": "Sursele citite nu vorbesc despre demolarea capătului de sud al străzii, despre casele dispărute sau despre proprietarii lor.", "surse": ["s1", "s2"]}
+  {
+   "titlu": "Construcția",
+   "text": "În 1719 Mitropolia l-a trimis pe tânărul preot Nanu într-o zonă de margine a orașului, cu circa 90 de case risipite printre livezi și câmp. Preotul și enoriașii au ridicat o biserică, iar mahalaua a crescut în jurul ei. De la el vine numele străzii.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În secolul al XIX-lea strada a devenit comercială, cu negustori greci, evrei, macedoneni și români. Biserica de la numărul 47A a fost reparată de mai multe ori și s-a prăbușit într-o noapte din iulie 1910. Cea nouă, proiectată de Cristofi Cerchez, s-a construit între 1910 și 1918.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Cântăreața Maria Tănase a locuit pe această stradă în ultimii ani de viață, cu chirie, într-o clădire acoperită cu iederă.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Strada pornește din bulevardul Pache Protopopescu, trece de Calea Călărașilor și bulevardul Matei Basarab și se termină lângă Piața Alba Iulia. Are locuințe, birouri, restaurante și mici afaceri.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu vorbesc despre demolarea capătului de sud al străzii, despre casele dispărute sau despre proprietarii lor.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
  ],
- "fapte": {"an_constructie": "mahalaua se formează după 1719", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Strada Popa Nan", "an_demolare": "", "azi_pe_loc": "strada există, capătul de sud spre Piața Alba Iulia"},
- "contradictii": ["Proiectul spune că strada se pierdea spre sud în Calea Dudești. Azi se termină lângă Piața Alba Iulia."],
+ "fapte": {
+  "an_constructie": "mahalaua se formează după 1719",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Popa Nan",
+  "an_demolare": "",
+  "azi_pe_loc": "strada există, capătul de sud spre Piața Alba Iulia"
+ },
+ "contradictii": [
+  "Proiectul spune că strada se pierdea spre sud în Calea Dudești. Azi se termină lângă Piața Alba Iulia."
+ ],
  "surse": [
-  {"id": "s1", "titlu": "Popa Nan: the street, the church and the man", "autor": "Bucharest.ro", "an": "", "url": "https://www.bucharest.ro/articles/popa-nan-the-street-the-church-and-the-man-where-the-name-of-one-of-bucharest-s-best-known-areas-comes-from-1077", "tip": "articol", "citita": true},
-  {"id": "s2", "titlu": "Popa Nan Church", "autor": "Wikipedia", "an": "", "url": "https://en.wikipedia.org/wiki/Popa_Nan_Church", "tip": "enciclopedie", "citita": true}
+  {
+   "id": "s1",
+   "titlu": "Popa Nan: the street, the church and the man",
+   "autor": "Bucharest.ro",
+   "an": "",
+   "url": "https://www.bucharest.ro/articles/popa-nan-the-street-the-church-and-the-man-where-the-name-of-one-of-bucharest-s-best-known-areas-comes-from-1077",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Popa Nan Church",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Popa_Nan_Church",
+   "tip": "enciclopedie",
+   "citita": true
+  }
  ],
  "imagini": [],
- "verificare": {"imagini_comparate": 0, "concluzie": "nu s-a putut verifica", "diferente": []}
+ "verificare": {
+  "imagini_comparate": 0,
+  "concluzie": "nu s-a putut verifica",
+  "diferente": []
+ }
 }

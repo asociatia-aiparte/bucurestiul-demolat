@@ -128,14 +128,16 @@
     "ce": "Turnul de capăt",
     "in_fotografie": "Turn îngust, mai înalt decât aripa, cu foișor și acoperiș piramidal.",
     "in_randare": "În cadru apare doar un colț de foișor tăiat, fără silueta turnului.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_07.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_07.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Decorația și ferestrele",
     "in_fotografie": "Piatră bogat sculptată, brâuri, medalioane; ferestre cu tâmplărie și menouri.",
     "in_randare": "Pereți aproape netezi și goluri negre uniforme.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_05.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_05.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

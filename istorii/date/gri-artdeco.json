@@ -109,14 +109,16 @@
     "ce": "Loggiile de sus sunt dispuse altfel",
     "in_fotografie": "Loggii la ultimul etaj de o parte și de alta a colțului",
     "in_randare": "O singură loggie la capătul opus colțului",
-    "imagine": "http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg"
+    "imagine": "http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Colțul e prea rotunjit",
     "in_fotografie": "Colț ușor curbat, aproape teșit, cu intrare în ax",
     "in_randare": "Rotunjire cu ferestre dese, fără intrare pe colț",
-    "imagine": "http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg"
+    "imagine": "http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

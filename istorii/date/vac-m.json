@@ -150,21 +150,25 @@
     "ce": "Acoperișul turlelor din față",
     "in_fotografie": "Turlele au deasupra cornișei câte o calotă, cu cruce susținută de tiranți.",
     "in_randare": "Turlele se termină plat, fără calotă vizibilă.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Antoniu_-_l%27Eglise_Vacaresti.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Antoniu_-_l%27Eglise_Vacaresti.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Turla mare de pe naos",
     "in_fotografie": "O turlă mult mai înaltă, în două registre, cu coronament dantelat; o turlă se vede și între cele două din față.",
     "in_randare": "Din unghiul randării apar numai două turle egale. Turla mare poate fi ascunsă; trebuie verificat în model.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/25/Biserica_Manastirii_Vacaresti.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/25/Biserica_Manastirii_Vacaresti.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Soclul pridvorului",
     "in_fotografie": "Pridvorul este aproape la nivelul curții.",
     "in_randare": "Platformă înaltă, bine conturată.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Antoniu_-_l%27Eglise_Vacaresti.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Antoniu_-_l%27Eglise_Vacaresti.jpg",
+    "stare": "amanat",
+    "nota": "Fotografia din 1901 arată și ea un soclu cu trepte sub coloane, iar tufa din mijloc ascunde restul. Nu se poate stabili altă înălțime."
    }
   ]
  }

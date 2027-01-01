@@ -93,14 +93,16 @@
     "ce": "Liniile de tramvai",
     "in_fotografie": "Linii care se curbează și se ramifică în intersecție.",
     "in_randare": "Linii aproape drepte și paralele.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Pavajul și firele",
     "in_fotografie": "Piatră cubică și multe fire aeriene de tramvai.",
     "in_randare": "Asfalt neted, fără fire.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

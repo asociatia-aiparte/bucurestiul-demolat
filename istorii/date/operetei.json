@@ -101,21 +101,24 @@
     "ce": "Corpul alb cu pilaștri de lângă blocul din dreapta",
     "in_fotografie": "Imediat după blocul cu rotondă urmează o clădire albă, înaltă, cu pilaștri pe câteva etaje.",
     "in_randare": "După blocul cu rotondă urmează clădiri joase, gri.",
-    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg"
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Coronamentul rotondei",
     "in_fotografie": "Tambur cu colonetă dreaptă și un inel simplu deasupra.",
     "in_randare": "În golul inelului apare un model ca o roată cu spițe.",
-    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg"
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Parterul",
     "in_fotografie": "La parter sunt firme și vitrine diferite.",
     "in_randare": "Parter uniform, fără firme.",
-    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg"
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

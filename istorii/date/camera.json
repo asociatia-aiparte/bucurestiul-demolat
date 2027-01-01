@@ -117,21 +117,24 @@
     "ce": "Cupola sălii e prea netedă",
     "in_fotografie": "Cupolă cu nervuri groase, tambur cu ferestre rotunde și lanternă mare",
     "in_randare": "Cupolă netedă, lanternă mică (vizibilă în randarea mitropolia.jpg)",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dealul_Patriarhiei_din_Bucure%C8%99ti_2.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dealul_Patriarhiei_din_Bucure%C8%99ti_2.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Mansardele nu au lucarnele ovale bogate",
     "in_fotografie": "Lucarne ovale cu rame sculptate și creastă de fier densă",
     "in_randare": "Acoperiș aproape neted pe corpul de intrare",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dealul_Patriarhiei_din_Bucure%C8%99ti_2.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dealul_Patriarhiei_din_Bucure%C8%99ti_2.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Cununile de pe pilonii de la intrare sunt simplificate",
     "in_fotografie": "Cartușe sculptate la ambele capete",
     "in_randare": "Cunună simplă",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Palatul_Camerei_Deputatilor1.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Palatul_Camerei_Deputatilor1.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

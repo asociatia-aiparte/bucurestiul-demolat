@@ -109,14 +109,16 @@
     "ce": "Lipsește latura lungă de pe strada laterală, cu multe ferestre ornamentate",
     "in_fotografie": "Lungă fațadă cu un șir de ferestre cu ornamente și un zid înalt în spate",
     "in_randare": "Latura laterală nu se vede; casa pare scurtă",
-    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/9.jpg"
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/9.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Firma atelierului nu se vede",
     "in_fotografie": "Firmă „Atelier fotografie” deasupra ușii de pe colțul teșit",
     "in_randare": "Nicio firmă vizibilă din acest unghi",
-    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/9.jpg"
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/9.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

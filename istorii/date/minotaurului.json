@@ -84,21 +84,24 @@
     "ce": "Fereastra de pe latura laterală",
     "in_fotografie": "Latura din stânga are o fereastră înaltă încadrată.",
     "in_randare": "Latura din stânga este un perete orb.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Streașina cu console",
     "in_fotografie": "Console de lemn pe ambele laturi vizibile.",
     "in_randare": "Console doar pe fața cu fereastră.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Ferestrele de demisol",
     "in_fotografie": "Ferestruică de demisol la bază, în stânga.",
     "in_randare": "Lipsește.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

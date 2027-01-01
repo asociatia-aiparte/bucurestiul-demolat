@@ -116,28 +116,32 @@
     "ce": "Firma de sus este tăiată și incompletă",
     "in_fotografie": "Firmă pe două rânduri, „HOTEL INTERCONTINENTAL” și „BUCUREȘTI”.",
     "in_randare": "Se citește doar „TERCONTINEN”, fără „BUCUREȘTI”.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Balcoanele",
     "in_fotografie": "Benzi albe orizontale continue, cu capete în dinți de fierăstrău, care dau dungi puternice.",
     "in_randare": "Goluri separate, ca o grilă de ferestre.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Etajele de sus",
     "in_fotografie": "Un etaj vitrat luminos, cu tambur curb ieșit în consolă.",
     "in_randare": "Un rând de goluri pătrate închise.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556b.jpeg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556b.jpeg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Emblemele",
     "in_fotografie": "Câte o stemă în vârful celor două ziduri pline.",
     "in_randare": "Lipsesc.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556b.jpeg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556b.jpeg",
+    "stare": "rezolvat"
    }
   ]
  }

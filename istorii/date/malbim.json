@@ -3,26 +3,134 @@
  "nume": "Sinagoga Malbim",
  "rezumat": "Sinagogă din strada Bravilor 4, în Căuzași, numită după rabinul Malbim. A fost demolată în 1987 pentru bulevardul Unirii.",
  "sectiuni": [
-  {"titlu": "Construcția", "text": "Wikipedia spune că sinagoga a fost terminată în 1864, la inițiativa marelui rabin Meir Leibush Wisser, cunoscut ca Malbim. El a fost mare rabin al Bucureștiului și al României între 1858 și 1864. Era o clădire din cărămidă.", "surse": ["s1"]},
-  {"titlu": "Evoluția", "text": "A fost reconstruită în 1912. În 1941 legionarii au devastat-o. După al Doilea Război Mondial a fost refăcută și a rămas în folosință până în 1987.", "surse": ["s1"]},
-  {"titlu": "Povești", "text": "Sinagoga stătea la capătul de sus al străzii Căuzași, colț cu strada Bravilor. Lângă ea era o alimentară. În 1985 era una dintre puținele clădiri mari rămase în picioare printre demolări, împreună cu blocul vecin și institutul medico-legal.", "surse": ["s2", "s3"]},
-  {"titlu": "Demolarea", "text": "A fost dărâmată în 1987, odată cu Templul Spaniol Mic, ca să facă loc bulevardului Unirii.", "surse": ["s1"]},
-  {"titlu": "Ce nu se știe", "text": "Nu am găsit în sursele citite arhitectul și numărul de locuri.", "surse": ["s1"]}
+  {
+   "titlu": "Construcția",
+   "text": "Wikipedia spune că sinagoga a fost terminată în 1864, la inițiativa marelui rabin Meir Leibush Wisser, cunoscut ca Malbim. El a fost mare rabin al Bucureștiului și al României între 1858 și 1864. Era o clădire din cărămidă.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "A fost reconstruită în 1912. În 1941 legionarii au devastat-o. După al Doilea Război Mondial a fost refăcută și a rămas în folosință până în 1987.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Sinagoga stătea la capătul de sus al străzii Căuzași, colț cu strada Bravilor. Lângă ea era o alimentară. În 1985 era una dintre puținele clădiri mari rămase în picioare printre demolări, împreună cu blocul vecin și institutul medico-legal.",
+   "surse": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost dărâmată în 1987, odată cu Templul Spaniol Mic, ca să facă loc bulevardului Unirii.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit în sursele citite arhitectul și numărul de locuri.",
+   "surse": [
+    "s1"
+   ]
+  }
  ],
- "fapte": {"an_constructie": "1864, reconstruită în 1912", "arhitect": "", "ctitor_sau_comanditar": "la inițiativa rabinului Malbim", "proprietar_interbelic": "", "adresa": "Strada Bravilor nr. 4", "an_demolare": "1987", "azi_pe_loc": "zona bulevardului Unirii"},
- "contradictii": ["Proiectul notează 1904-1912, Wikipedia dă 1864 pentru construcție și 1912 pentru reconstrucție.", "Fotografia de pe Wikimedia Commons datată 1900 este color și seamănă cu o fotografie mult mai târzie. Anul ei trebuie privit cu rezervă."],
+ "fapte": {
+  "an_constructie": "1864, reconstruită în 1912",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "la inițiativa rabinului Malbim",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Bravilor nr. 4",
+  "an_demolare": "1987",
+  "azi_pe_loc": "zona bulevardului Unirii"
+ },
+ "contradictii": [
+  "Proiectul notează 1904-1912, Wikipedia dă 1864 pentru construcție și 1912 pentru reconstrucție.",
+  "Fotografia de pe Wikimedia Commons datată 1900 este color și seamănă cu o fotografie mult mai târzie. Anul ei trebuie privit cu rezervă."
+ ],
  "surse": [
-  {"id": "s1", "titlu": "Malbim Synagogue", "autor": "Wikipedia", "an": "", "url": "https://en.wikipedia.org/wiki/Malbim_Synagogue", "tip": "enciclopedie", "citita": true},
-  {"id": "s2", "titlu": "Fostele clădiri de pe traseul bulevardului Unirii (II)", "autor": "Bucureștii Vechi și Noi", "an": "2010", "url": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/", "tip": "blog", "citita": true},
-  {"id": "s3", "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare", "autor": "Cristian Malide", "an": "2012", "url": "https://www.simplybucharest.ro/?p=10816", "tip": "blog", "citita": true}
+  {
+   "id": "s1",
+   "titlu": "Malbim Synagogue",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Malbim_Synagogue",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Fostele clădiri de pe traseul bulevardului Unirii (II)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare",
+   "autor": "Cristian Malide",
+   "an": "2012",
+   "url": "https://www.simplybucharest.ro/?p=10816",
+   "tip": "blog",
+   "citita": true
+  }
  ],
  "imagini": [
-  {"url_imagine": "https://upload.wikimedia.org/wikipedia/commons/5/52/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_1900.jpg", "url_pagina": "https://commons.wikimedia.org/wiki/File:Malbim_Synagogue,_named_after_Rabbi_Meir_Leibish_Malbim_(1809-1879),_on_4_Strada_Bravilor,_in_Bucharest,_1900.jpg", "descriere": "Colțul cu anexa și fațada lungă, color", "autor": "Mireille Marseille (încărcare)", "an": "1900 (nesigur)", "licenta": "CC0", "vazuta": true},
-  {"url_imagine": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_January_1941.jpg", "url_pagina": "https://commons.wikimedia.org/wiki/File:Malbim_Synagogue,_named_after_Rabbi_Meir_Leibish_Malbim_(1809-1879),_on_4_Strada_Bravilor,_in_Bucharest,_January_1941.jpg", "descriere": "Fațada cu fronton după devastare", "autor": "Mireille Marseille (încărcare)", "an": "ianuarie 1941", "licenta": "CC0", "vazuta": true},
-  {"url_imagine": "http://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/09/17-z-foto-07-e1297632383577.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/", "descriere": "Alimentara de pe colț și sinagoga în spate", "autor": "Cristian Popescu", "an": "1985", "licenta": "", "vazuta": true}
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/5/52/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_1900.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Malbim_Synagogue,_named_after_Rabbi_Meir_Leibish_Malbim_(1809-1879),_on_4_Strada_Bravilor,_in_Bucharest,_1900.jpg",
+   "descriere": "Colțul cu anexa și fațada lungă, color",
+   "autor": "Mireille Marseille (încărcare)",
+   "an": "1900 (nesigur)",
+   "licenta": "CC0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_January_1941.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Malbim_Synagogue,_named_after_Rabbi_Meir_Leibish_Malbim_(1809-1879),_on_4_Strada_Bravilor,_in_Bucharest,_January_1941.jpg",
+   "descriere": "Fațada cu fronton după devastare",
+   "autor": "Mireille Marseille (încărcare)",
+   "an": "ianuarie 1941",
+   "licenta": "CC0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "http://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/09/17-z-foto-07-e1297632383577.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/",
+   "descriere": "Alimentara de pe colț și sinagoga în spate",
+   "autor": "Cristian Popescu",
+   "an": "1985",
+   "licenta": "",
+   "vazuta": true
+  }
  ],
- "verificare": {"imagini_comparate": 3, "concluzie": "corespunde în mare", "diferente": [
-  {"gravitate": "medie", "ce": "Împrejurimile fațadei principale", "in_fotografie": "Fațada dă spre stradă pavată și trotuar", "in_randare": "În față este o curte cu iarbă, tufe, copaci și magazii", "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/52/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_1900.jpg"},
-  {"gravitate": "mica", "ce": "Panourile dintre ferestrele de jos", "in_fotografie": "Stele în șase colțuri pe panourile de lângă fereastra oarbă din mijloc", "in_randare": "Ornamente mici, fără stele vizibile", "imagine": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_January_1941.jpg"}
- ]}
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Împrejurimile fațadei principale",
+    "in_fotografie": "Fațada dă spre stradă pavată și trotuar",
+    "in_randare": "În față este o curte cu iarbă, tufe, copaci și magazii",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/52/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_1900.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Panourile dintre ferestrele de jos",
+    "in_fotografie": "Stele în șase colțuri pe panourile de lângă fereastra oarbă din mijloc",
+    "in_randare": "Ornamente mici, fără stele vizibile",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Malbim_Synagogue%2C_named_after_Rabbi_Meir_Leibish_Malbim_%281809-1879%29%2C_on_4_Strada_Bravilor%2C_in_Bucharest%2C_January_1941.jpg",
+    "stare": "rezolvat"
+   }
+  ]
+ }
 }

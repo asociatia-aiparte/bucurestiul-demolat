@@ -112,21 +112,24 @@
     "ce": "Lipsesc balcoanele de fier forjat",
     "in_fotografie": "Balcon pe colț și alte balcoane pe laturi",
     "in_randare": "Fațada vizibilă nu are niciun balcon",
-    "imagine": "https://playtech.ro/wp-content/uploads/2025/02/Hotel-Grivita-fost-Hotel-Bratu-1964-din-Calea-Grivitei-colt-cu-Strada-Polizu.-Foto-Studiourile-Buftea-800x504.jpg"
+    "imagine": "https://playtech.ro/wp-content/uploads/2025/02/Hotel-Grivita-fost-Hotel-Bratu-1964-din-Calea-Grivitei-colt-cu-Strada-Polizu.-Foto-Studiourile-Buftea-800x504.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Ferestrele nu au frontoanele și ornamentele reale",
     "in_fotografie": "Frontoane triunghiulare și arcuite la etajul principal",
     "in_randare": "Cornișe drepte simple deasupra ferestrelor",
-    "imagine": "https://www.bucharest.ro/tthumbs/5343/800x600.jpg"
+    "imagine": "https://www.bucharest.ro/tthumbs/5343/800x600.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Acoperișul mansardat e mai puțin accentuat",
     "in_fotografie": "Pavilioane înalte la colț și la mijloc, învelite în gri-albăstrui",
     "in_randare": "Mansardă joasă cu lucarne; colțul nu se vede în această imagine",
-    "imagine": "https://www.bucharest.ro/tthumbs/5343/800x600.jpg"
+    "imagine": "https://www.bucharest.ro/tthumbs/5343/800x600.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

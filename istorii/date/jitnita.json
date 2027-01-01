@@ -3,28 +3,151 @@
  "nume": "Biserica Sf. Nicolae-Jitnița",
  "rezumat": "Biserică ridicată între 1711 și 1718, lângă o stație de tramvai de pe Calea Văcărești. A fost demolată în 1986.",
  "sectiuni": [
-  {"titlu": "Construcția", "text": "Biserica a fost ridicată între 1711 și 1718. Sursele citite nu numesc ctitorul.", "surse": ["s1"]},
-  {"titlu": "Evoluția", "text": "În ultimii ani avea corpul deschis la culoare, în formă de navă, și două turle. Clopotnița era pătrată și mai închisă la culoare, iar turla mare avea mai multe laturi. Stătea pe o platformă de la care terenul cobora spre Dâmbovița.", "surse": ["s2"]},
-  {"titlu": "Povești", "text": "Fiind cu spatele la Calea Văcărești, cum cere orientarea spre răsărit, a rămas în memorie ca biserica din stația de tramvai. Un fost locuitor își amintește de un chioșc din stație, cu gogoși și sirop cu sifon. Era adesea confundată cu Sf. Nicolae-Sârbi, care îi semăna și avea același hram principal.", "surse": ["s2"]},
-  {"titlu": "Demolarea", "text": "Lista lui Marius Comper dă demolarea între 18 și 23 august 1986. O fotografie color din Fototeca Ortodoxiei arată un excavator lângă biserică, înainte de dărâmare.", "surse": ["s1", "s3"]},
-  {"titlu": "Azi", "text": "Locul nu este sigur. Comper îl pune printre blocurile dintre strada Sfânta Vineri și bulevardul Unirii. Comentatori de pe Simply Bucharest indică zona Tribunalului și a Administrației Financiare a sectorului 3. Autorul articolului presupusese inițial Biblioteca Națională.", "surse": ["s1", "s2"]},
-  {"titlu": "Ce nu se știe", "text": "Nu am găsit în sursele citite confirmarea refacerii din 1851, menționată în proiect.", "surse": ["s1", "s2"]}
+  {
+   "titlu": "Construcția",
+   "text": "Biserica a fost ridicată între 1711 și 1718. Sursele citite nu numesc ctitorul.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În ultimii ani avea corpul deschis la culoare, în formă de navă, și două turle. Clopotnița era pătrată și mai închisă la culoare, iar turla mare avea mai multe laturi. Stătea pe o platformă de la care terenul cobora spre Dâmbovița.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Fiind cu spatele la Calea Văcărești, cum cere orientarea spre răsărit, a rămas în memorie ca biserica din stația de tramvai. Un fost locuitor își amintește de un chioșc din stație, cu gogoși și sirop cu sifon. Era adesea confundată cu Sf. Nicolae-Sârbi, care îi semăna și avea același hram principal.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Lista lui Marius Comper dă demolarea între 18 și 23 august 1986. O fotografie color din Fototeca Ortodoxiei arată un excavator lângă biserică, înainte de dărâmare.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Locul nu este sigur. Comper îl pune printre blocurile dintre strada Sfânta Vineri și bulevardul Unirii. Comentatori de pe Simply Bucharest indică zona Tribunalului și a Administrației Financiare a sectorului 3. Autorul articolului presupusese inițial Biblioteca Națională.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit în sursele citite confirmarea refacerii din 1851, menționată în proiect.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
  ],
- "fapte": {"an_constructie": "1711-1718", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Calea Văcărești, lângă strada Nicolae Jitniță", "an_demolare": "1986", "azi_pe_loc": "zona blocurilor și instituțiilor dintre Sfânta Vineri și bulevardul Unirii"},
- "contradictii": ["Simply Bucharest spune 1985-1986, Marius Comper dă 18-23 august 1986.", "Pentru amplasamentul actual circulă trei variante: Biblioteca Națională, Tribunal sau Administrația Financiară a sectorului 3."],
+ "fapte": {
+  "an_constructie": "1711-1718",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Văcărești, lângă strada Nicolae Jitniță",
+  "an_demolare": "1986",
+  "azi_pe_loc": "zona blocurilor și instituțiilor dintre Sfânta Vineri și bulevardul Unirii"
+ },
+ "contradictii": [
+  "Simply Bucharest spune 1985-1986, Marius Comper dă 18-23 august 1986.",
+  "Pentru amplasamentul actual circulă trei variante: Biblioteca Națională, Tribunal sau Administrația Financiară a sectorului 3."
+ ],
  "surse": [
-  {"id": "s1", "titlu": "Bisericile Bucureștilor", "autor": "Marius Comper", "an": "", "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/", "tip": "articol", "citita": true},
-  {"id": "s2", "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare (articol și comentarii)", "autor": "Cristian Malide", "an": "2012", "url": "https://www.simplybucharest.ro/?p=10816", "tip": "blog", "citita": true},
-  {"id": "s3", "titlu": "Biserica Sf. Nicolae Jitniță din București înaintea demolării", "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina", "an": "1986", "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/alte-biserici-demolate-in-secolul-al-xx-lea/biserica-sf-nicolae-jitnita-din-bucuresti-inaintea-demolarii-1321.html", "tip": "arhivă", "citita": true}
+  {
+   "id": "s1",
+   "titlu": "Bisericile Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare (articol și comentarii)",
+   "autor": "Cristian Malide",
+   "an": "2012",
+   "url": "https://www.simplybucharest.ro/?p=10816",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Biserica Sf. Nicolae Jitniță din București înaintea demolării",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "1986",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/alte-biserici-demolate-in-secolul-al-xx-lea/biserica-sf-nicolae-jitnita-din-bucuresti-inaintea-demolarii-1321.html",
+   "tip": "arhivă",
+   "citita": true
+  }
  ],
  "imagini": [
-  {"url_imagine": "", "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/alte-biserici-demolate-in-secolul-al-xx-lea/biserica-sf-nicolae-jitnita-din-bucuresti-inaintea-demolarii-1321.html", "descriere": "Fotografie color dinspre abside, cu excavator", "autor": "Ziarul Lumina", "an": "1986", "licenta": "", "vazuta": true},
-  {"url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg", "url_pagina": "https://www.simplybucharest.ro/?p=10816", "descriere": "Biserica, stația și tramvaiul", "autor": "Șerban Lăcrițeanu", "an": "", "licenta": "toate drepturile autorului (marcaj ©)", "vazuta": true}
+  {
+   "url_imagine": "",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/alte-biserici-demolate-in-secolul-al-xx-lea/biserica-sf-nicolae-jitnita-din-bucuresti-inaintea-demolarii-1321.html",
+   "descriere": "Fotografie color dinspre abside, cu excavator",
+   "autor": "Ziarul Lumina",
+   "an": "1986",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=10816",
+   "descriere": "Biserica, stația și tramvaiul",
+   "autor": "Șerban Lăcrițeanu",
+   "an": "",
+   "licenta": "toate drepturile autorului (marcaj ©)",
+   "vazuta": true
+  }
  ],
- "verificare": {"imagini_comparate": 2, "concluzie": "corespunde în mare", "diferente": [
-  {"gravitate": "medie", "ce": "Culoarea și materialul clopotniței și turlei", "in_fotografie": "Pereți închiși, bruni-cenușii la clopotniță; învelitori din tablă închisă", "in_randare": "Clopotniță și turlă albăstrui-deschise, cu aspect de scândură la clopotniță", "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg"},
-  {"gravitate": "medie", "ce": "Forma acoperișului turlei mari", "in_fotografie": "Cupolă rotunjită, bombată, peste un tambur zvelt", "in_randare": "Acoperiș mai turtit, fațetat, cu arcuri metalice; turla pare mai lată", "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg"},
-  {"gravitate": "medie", "ce": "Terenul și împrejmuirea spre tramvai", "in_fotografie": "Biserica pe o platformă ridicată, cu taluz cu iarbă spre linie, fără grilaj înalt", "in_randare": "Teren plat, cu stradă pietruită și grilaje de fier", "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg"},
-  {"gravitate": "mica", "ce": "Turnuleț în plus la capătul de vest", "in_fotografie": "Nu se vede", "in_randare": "Un turnuleț mic cu cruce deasupra colțului din stânga", "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg"}
- ]}
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Culoarea și materialul clopotniței și turlei",
+    "in_fotografie": "Pereți închiși, bruni-cenușii la clopotniță; învelitori din tablă închisă",
+    "in_randare": "Clopotniță și turlă albăstrui-deschise, cu aspect de scândură la clopotniță",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Forma acoperișului turlei mari",
+    "in_fotografie": "Cupolă rotunjită, bombată, peste un tambur zvelt",
+    "in_randare": "Acoperiș mai turtit, fațetat, cu arcuri metalice; turla pare mai lată",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Terenul și împrejmuirea spre tramvai",
+    "in_fotografie": "Biserica pe o platformă ridicată, cu taluz cu iarbă spre linie, fără grilaj înalt",
+    "in_randare": "Teren plat, cu stradă pietruită și grilaje de fier",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg",
+    "stare": "amanat",
+    "nota": "taluz cu iarbă adăugat; grilajul stradal rămâne, vine din generatorul comun"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Turnuleț în plus la capătul de vest",
+    "in_fotografie": "Nu se vede",
+    "in_randare": "Un turnuleț mic cu cruce deasupra colțului din stânga",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis3.jpg",
+    "stare": "rezolvat"
+   }
+  ]
+ }
 }

@@ -3,25 +3,126 @@
  "nume": "Șoseaua Crângași",
  "rezumat": "Artera principală a unei mahalale de case cu curți de lângă Dâmbovița. Casele din zona vetrei vechi au fost demolate în 1986 pentru Lacul Morii.",
  "sectiuni": [
-  {"titlu": "Evoluția", "text": "În 1835 Crângași apare pe o hartă statistică drept cătun cu cinci gospodării. După 1920 o parte a intrat în oraș, iar între 1940 și 1960 au venit familii sărace. Zona suferea de inundații. Majoritatea caselor nu aveau apă curentă: la recensământul din 1948 aveau doar 15 din 806. După 1960 au apărut primele blocuri, pe bulevardul Constructorilor.", "surse": ["s1", "s2"]},
-  {"titlu": "Povești", "text": "Pe șosea erau cinematograful Crângași, o cofetărie vizavi și Ateneul Popular „Mihail Eminescu”, atestat în 1931. Autobuzul 38 lega cartierul de Gara de Nord și avea capătul la cimitir.", "surse": ["s1", "s2"]},
-  {"titlu": "Demolarea", "text": "Lucrările au început la 21 mai 1986 și au durat circa două luni. Au dispărut peste 400 de gospodării și străzi ca Agnita, Crivina sau Nucșoara. Oamenii au fost mutați în blocuri, cu puțin timp să își scoată lucrurile. O locuitoare povestea că a scris patru pagini la Comitetul Central ca să nu fie mutată departe și a primit o casă în apropiere.", "surse": ["s2", "s3"]},
-  {"titlu": "Azi", "text": "O parte a cartierului vechi este sub Lacul Morii, iar în jurul șoselei au apărut după anii 1980 blocuri și un parc.", "surse": ["s2"]},
-  {"titlu": "Ce nu se știe", "text": "Nu am găsit fotografii identificate sigur ca fiind Șoseaua Crângași.", "surse": ["s1"]}
+  {
+   "titlu": "Evoluția",
+   "text": "În 1835 Crângași apare pe o hartă statistică drept cătun cu cinci gospodării. După 1920 o parte a intrat în oraș, iar între 1940 și 1960 au venit familii sărace. Zona suferea de inundații. Majoritatea caselor nu aveau apă curentă: la recensământul din 1948 aveau doar 15 din 806. După 1960 au apărut primele blocuri, pe bulevardul Constructorilor.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Pe șosea erau cinematograful Crângași, o cofetărie vizavi și Ateneul Popular „Mihail Eminescu”, atestat în 1931. Autobuzul 38 lega cartierul de Gara de Nord și avea capătul la cimitir.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Lucrările au început la 21 mai 1986 și au durat circa două luni. Au dispărut peste 400 de gospodării și străzi ca Agnita, Crivina sau Nucșoara. Oamenii au fost mutați în blocuri, cu puțin timp să își scoată lucrurile. O locuitoare povestea că a scris patru pagini la Comitetul Central ca să nu fie mutată departe și a primit o casă în apropiere.",
+   "surse": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "O parte a cartierului vechi este sub Lacul Morii, iar în jurul șoselei au apărut după anii 1980 blocuri și un parc.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit fotografii identificate sigur ca fiind Șoseaua Crângași.",
+   "surse": [
+    "s1"
+   ]
+  }
  ],
- "fapte": {"an_constructie": "", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Șoseaua Crângași", "an_demolare": "1986 (zona veche de lângă Dâmbovița)", "azi_pe_loc": "Lacul Morii, blocuri și parc"},
- "contradictii": ["Blogul numește autobuzul 38, studiul vorbește despre tramvaiele 38 și 40."],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Șoseaua Crângași",
+  "an_demolare": "1986 (zona veche de lângă Dâmbovița)",
+  "azi_pe_loc": "Lacul Morii, blocuri și parc"
+ },
+ "contradictii": [
+  "Blogul numește autobuzul 38, studiul vorbește despre tramvaiele 38 și 40."
+ ],
  "surse": [
-  {"id": "s1", "titlu": "Biserica Crângași și Lacul Morii", "autor": "Baciu dixit", "an": "2011", "url": "https://bacisme.wordpress.com/2011/08/12/biserica-crangasi-si-lacul-morii/", "tip": "blog", "citita": true},
-  {"id": "s2", "titlu": "Sistematizare și modernizare socialistă: cartierul Crângași", "autor": "", "an": "2023", "url": "https://asz.ro/wp-content/uploads/2023/03/Sistematizare-si-modenizare-socialista-cartierul-Crangasi.pdf", "tip": "articol", "citita": true},
-  {"id": "s3", "titlu": "Tristele povești din adâncul Lacului Morii", "autor": "Evenimentul Zilei", "an": "", "url": "https://evz.ro/tristele-povesti-din-adancul-lacului-morii-2944.html", "tip": "presă", "citita": true}
+  {
+   "id": "s1",
+   "titlu": "Biserica Crângași și Lacul Morii",
+   "autor": "Baciu dixit",
+   "an": "2011",
+   "url": "https://bacisme.wordpress.com/2011/08/12/biserica-crangasi-si-lacul-morii/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Sistematizare și modernizare socialistă: cartierul Crângași",
+   "autor": "",
+   "an": "2023",
+   "url": "https://asz.ro/wp-content/uploads/2023/03/Sistematizare-si-modenizare-socialista-cartierul-Crangasi.pdf",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Tristele povești din adâncul Lacului Morii",
+   "autor": "Evenimentul Zilei",
+   "an": "",
+   "url": "https://evz.ro/tristele-povesti-din-adancul-lacului-morii-2944.html",
+   "tip": "presă",
+   "citita": true
+  }
  ],
  "imagini": [
-  {"url_imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/image001-copy-5.jpg", "url_pagina": "https://bacisme.wordpress.com/2011/08/12/biserica-crangasi-si-lacul-morii/", "descriere": "Stradă din cartier, pavată cu piatră de râu, cu copii", "autor": "via andreiciurcanu.wordpress.com", "an": "", "licenta": "", "vazuta": true}
+  {
+   "url_imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/image001-copy-5.jpg",
+   "url_pagina": "https://bacisme.wordpress.com/2011/08/12/biserica-crangasi-si-lacul-morii/",
+   "descriere": "Stradă din cartier, pavată cu piatră de râu, cu copii",
+   "autor": "via andreiciurcanu.wordpress.com",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
  ],
- "verificare": {"imagini_comparate": 1, "concluzie": "corespunde în mare", "diferente": [
-  {"gravitate": "medie", "ce": "Vegetația", "in_fotografie": "Copaci deși pe margini, cu trunchiuri văruite, și verdeață în fața caselor", "in_randare": "Stradă aproape fără copaci", "imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/image001-copy-5.jpg"},
-  {"gravitate": "medie", "ce": "Gardurile și trotuarele", "in_fotografie": "Garduri de scânduri și zid văruit, trotuar îngust de piatră, stâlpi de lemn", "in_randare": "Grilaje de fier pe socluri și trotuare late cu dale regulate", "imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/image001-copy-5.jpg"},
-  {"gravitate": "mica", "ce": "Pavajul", "in_fotografie": "Piatră de râu neregulată, cu margini neclare", "in_randare": "Pavele tăiate, așezate regulat", "imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/image001-copy-5.jpg"}
- ]}
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Vegetația",
+    "in_fotografie": "Copaci deși pe margini, cu trunchiuri văruite, și verdeață în fața caselor",
+    "in_randare": "Stradă aproape fără copaci",
+    "imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/image001-copy-5.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Gardurile și trotuarele",
+    "in_fotografie": "Garduri de scânduri și zid văruit, trotuar îngust de piatră, stâlpi de lemn",
+    "in_randare": "Grilaje de fier pe socluri și trotuare late cu dale regulate",
+    "imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/image001-copy-5.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Pavajul",
+    "in_fotografie": "Piatră de râu neregulată, cu margini neclare",
+    "in_randare": "Pavele tăiate, așezate regulat",
+    "imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/image001-copy-5.jpg",
+    "stare": "amanat",
+    "nota": "Lipsește încă o textură de piatră de râu."
+   }
+  ]
+ }
 }

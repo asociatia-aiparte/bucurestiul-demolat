@@ -108,14 +108,16 @@
     "ce": "Lipsește frontul lipit din stânga casei",
     "in_fotografie": "Casa e lipită de un șir continuu de clădiri cu două etaje, cu balcoane și firme",
     "in_randare": "În stânga este curte goală cu gard",
-    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/43.jpg"
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/43.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Firma și prăvăliile diferă",
     "in_fotografie": "Firmă lată peste prăvălia din stânga gangului; în dreapta ușă cu oblon",
     "in_randare": "Firmă „Încălțăminte” și două vitrine mari cu rafturi",
-    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/43.jpg"
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/43.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

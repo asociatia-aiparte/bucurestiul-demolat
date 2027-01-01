@@ -138,21 +138,24 @@
     "ce": "Culorile paramentului",
     "in_fotografie": "Piatră crem cu dungi subțiri de cărămidă roșiatică, unele în zigzag.",
     "in_randare": "Portocaliu și roșu intens, cu dungi late și uniforme.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Pridvorul e simplificat",
     "in_fotografie": "Capiteluri pictate, colonete canelate, chenare verzi și aurii ornamentate peste arce și aripi laterale mai mici.",
     "in_randare": "Trei arce albe cu margine albastră, pe patru coloane simple.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Cornișele și ferestrele laterale",
     "in_fotografie": "Friză de arcaturi mici și ferestre înalte geminate, încadrate de arce de cărămidă.",
     "in_randare": "Detaliile laterale sunt mult mai sumare.",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

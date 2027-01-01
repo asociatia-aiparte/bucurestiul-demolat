@@ -92,14 +92,16 @@
     "ce": "Casa de intrare este prea îngustă și are alt acoperiș",
     "in_fotografie": "Casă lată, cu streașină de acoperiș obișnuit, fereastră triplă și iederă bogată",
     "in_randare": "Corp îngust, cu streașină din grinzi ca o pergolă și fereastră mică",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/12/129912080_3937430279622528_6352380551716096754_o.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/12/129912080_3937430279622528_6352380551716096754_o.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Număr de ferestre sus",
     "in_fotografie": "Patru ferestre mici și un gol rotund",
     "in_randare": "Trei ferestre mici și un gol rotund",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/12/129912080_3937430279622528_6352380551716096754_o.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/12/129912080_3937430279622528_6352380551716096754_o.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

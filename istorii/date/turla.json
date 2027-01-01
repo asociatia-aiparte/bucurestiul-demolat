@@ -85,14 +85,16 @@
     "ce": "Partea de sus a turnului",
     "in_fotografie": "Sub streașină e o zonă deschisă, întunecată, ca un foișor.",
     "in_randare": "Ultimul nivel are ferestre obișnuite, ca etajele de jos.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-11.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-11.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Culoarea turnului",
     "in_fotografie": "Albastru-gri.",
     "in_randare": "Bej cald.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-11.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-11.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

@@ -111,28 +111,32 @@
     "ce": "Colțul are altă compoziție la etaj",
     "in_fotografie": "O singură fereastră arcuită mare pe axul colțului, cu balcon mic și ornament sculptat deasupra",
     "in_randare": "Două ferestre arcuite înguste, fără ornament",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg"
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Al doilea turn nu iese din fațadă ca un bovindou",
     "in_fotografie": "La capăt e un corp ieșit, cu ferestre proprii și cupolă mai mică deasupra",
     "in_randare": "A doua cupolă stă pe un acoperiș aproape plan al fațadei",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg"
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Frontoanele sculptate lipsesc",
     "in_fotografie": "Ferestre cu frontoane rupte și ornamente bogate",
     "in_randare": "Chenare și cornișe simple",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg"
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Cupola principală e prea netedă și deschisă la culoare",
     "in_fotografie": "Învelitoare închisă, cu nervuri și lucarne, vârf lucrat",
     "in_randare": "Cupolă gri deschis, netedă, cu câteva butoane albe",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg"
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

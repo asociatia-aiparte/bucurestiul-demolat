@@ -120,14 +120,17 @@
     "ce": "Parapetul și pilonii în anii 1970 (altă epocă decât modelul)",
     "in_fotografie": "Parapet plin, cu panouri de piatră, și pilon pătrat masiv la capăt.",
     "in_randare": "Parapet ajurat și candelabre subțiri, ca în 1925-1939. Dacă scena e din 1976, forma târzie e cea potrivită.",
-    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2025/07/468156073_1852286278857278_5777368965060755628_n.jpg"
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2025/07/468156073_1852286278857278_5777368965060755628_n.jpg",
+    "stare": "amanat",
+    "nota": "alegere de epocă: modelul arată parapetul ajurat din 1925-1939; forma din anii 1970 ar cere o variantă separată"
    },
    {
     "gravitate": "mica",
     "ce": "Numărul globurilor",
     "in_fotografie": "Candelabrul pare să aibă un glob în vârf și trei în jur.",
     "in_randare": "Trei globuri.",
-    "imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00151-1920x1454.jpg"
+    "imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00151-1920x1454.jpg",
+    "stare": "rezolvat"
    }
   ]
  }

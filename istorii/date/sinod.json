@@ -103,21 +103,24 @@
     "ce": "Acoperișurile sunt prea închise și prea simple",
     "in_fotografie": "Țiglă roșu-portocalie, cu mai multe pavilioane în patru ape suprapuse, unele mici, deasupra intrării",
     "in_randare": "Învelitoare maro închis, cu un singur turnuleț",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "medie",
     "ce": "Portalul nu se citește",
     "in_fotografie": "Arc adânc cu copertină curbă proeminentă și ușă de lemn, la care urcă trepte late",
     "in_randare": "Intrarea e acoperită de copaci; se văd doar treptele și coloane",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg",
+    "stare": "rezolvat"
    },
    {
     "gravitate": "mica",
     "ce": "Lipsesc arcadele mari în acoladă și ocnițele din registrul superior",
     "in_fotografie": "Brâu bogat de acolade continue și mici nișe între ele",
     "in_randare": "Doar chenare separate peste ferestre și o friză de discuri",
-    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg"
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg",
+    "stare": "rezolvat"
    }
   ]
  }
