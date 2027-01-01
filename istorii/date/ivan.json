@@ -1,0 +1,104 @@
+{
+ "id": "ivan",
+ "nume": "Casa Ivan, Meteorilor 37",
+ "rezumat": "Casă mică, cu aspect modern de tip art deco, de pe strada Meteorilor. A fost demolată în anii 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Casa era mică și avea un desen modern, pe care articolul îl consideră posibil art deco. Anul construcției și arhitectul nu sunt cunoscute din sursele citite.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Fotografia color arată o fațadă închisă la culoare, cu parapet în trepte. În față avea un corp ieșit cu dungi orizontale galbene. Casa stătea mai sus decât strada, în spatele unui zid cu stâlpi și panouri metalice verzi.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Casa a fost fotografiată de familie în timpul demolărilor din cartier. Strada Meteorilor a dispărut cu totul.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "strada Meteorilor nr. 37",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Uranus, tur de orizont",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2013",
+   "url": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Casele Bucureștilor (XXXVII): dispărute la demolări",
+   "autor": "dr. Alexandru Popescu",
+   "an": "",
+   "url": "https://www.zf.ro/ziarul-de-duminica/casele-bucurestilor-xxxvii-disparute-v-la-demolari-uranus-izvor-si-altele-de-dr-alexandru-popescu-15268404",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "descriere": "Casa de la nr. 37, cu zidul și panourile verzi.",
+   "autor": "fotografie de familie publicată în articol",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Zidul de la stradă",
+    "in_fotografie": "Zid tencuit înalt, cât un om, cu stâlpi și panouri verzi deasupra.",
+    "in_randare": "Soclu scund cu panouri verzi.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Înălțarea față de stradă",
+    "in_fotografie": "Casa stă vizibil mai sus decât trotuarul.",
+    "in_randare": "Casa e aproape la nivelul străzii.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Fereastra mică de sus",
+    "in_fotografie": "O fereastră mică pătrată în dreapta sus, sub parapetul în trepte.",
+    "in_randare": "Nu se vede.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Culoarea tencuielii",
+    "in_fotografie": "Gri închis, cu nuanță albăstruie.",
+    "in_randare": "Gri foarte deschis.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-10.jpg"
+   }
+  ]
+ }
+}

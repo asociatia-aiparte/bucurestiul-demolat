@@ -1,0 +1,133 @@
+{
+ "id": "gri-bratu",
+ "nume": "Hotelul Bratu, apoi Grivița",
+ "rezumat": "Hotel de la începutul secolului XX, pe colțul Griviței cu strada Polizu, legat de George Enescu și Hariclea Darclée. A fost restaurat și redeschis în 2014.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Antreprenorul Alexandru Bratu a făcut aici Hotelul Bratu, la începutul secolului XX. Anul exact și arhitectul nu apar în sursele citite.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Hotelul era al familiei Bratu. Fiul, Emilian Bratu (1904-1991), a devenit inginer chimist și profesor la Politehnică.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "George Enescu închiria lunar trei camere, ca să lucreze, să primească oaspeți și să doarmă. Își aducea propriul pian. Aici îl vizitau Dinu Lipatti și Mihail Jora. Soprana Hariclea Darclée și-a petrecut ultimii ani într-o cameră modestă și a murit aici în 1939. Înmormântarea a fost plătită de Ambasada Italiei.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "După naționalizare, clădirea a devenit cămin al studenților de la Politehnică. În anii 1960-1970 la parter erau magazine, o agenție CEC și o agenție Loto-Pronosport. După 1990 au cumpărat-o frații Micula și a rămas părăsită.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Hotelul nu a fost demolat.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Dorin Cocoș a cumpărat clădirea, a început restaurarea în 2012 și a redeschis Hotelul Grivița în 2014.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "începutul secolului XX",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Alexandru Bratu",
+  "proprietar_interbelic": "familia Bratu",
+  "adresa": "Calea Griviței, colț cu str. Gheorghe Polizu",
+  "an_demolare": "",
+  "azi_pe_loc": "hotel restaurat"
+ },
+ "contradictii": [
+  "Anul cumpărării de către Dorin Cocoș: începutul anilor 2000 (bucharest.ro) sau 2012 (Playtech)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "The history of Grivița Hotel",
+   "autor": "bucharest.ro",
+   "an": "",
+   "url": "https://www.bucharest.ro/articles/the-history-of-grivita-hotel-between-enescu-s-creative-refuge-and-the-tragic-end-of-soprano-hariclea-darclee-408",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Povestea Hotelului Grivița",
+   "autor": "Playtech",
+   "an": "2025",
+   "url": "https://playtech.ro/2025/povestea-hotelului-grivita-din-bucuresti-fostul-camin-al-studentilor-de-la-politehnica-locul-in-care-george-enescu-se-refugia-si-canta-la-pian-iar-hariclea-darclee-si-a-gasit-sfarsitul/",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://playtech.ro/wp-content/uploads/2025/02/Hotel-Grivita-fost-Hotel-Bratu-1964-din-Calea-Grivitei-colt-cu-Strada-Polizu.-Foto-Studiourile-Buftea-800x504.jpg",
+   "url_pagina": "https://playtech.ro/2025/povestea-hotelului-grivita-din-bucuresti-fostul-camin-al-studentilor-de-la-politehnica-locul-in-care-george-enescu-se-refugia-si-canta-la-pian-iar-hariclea-darclee-si-a-gasit-sfarsitul/",
+   "descriere": "Colțul hotelului, cu agenția CEC la parter",
+   "autor": "Studiourile Buftea",
+   "an": "1964",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.bucharest.ro/tthumbs/5343/800x600.jpg",
+   "url_pagina": "https://www.bucharest.ro/articles/the-history-of-grivita-hotel-between-enescu-s-creative-refuge-and-the-tragic-end-of-soprano-hariclea-darclee-408",
+   "descriere": "Hotelul restaurat, văzut de peste stradă",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsesc balcoanele de fier forjat",
+    "in_fotografie": "Balcon pe colț și alte balcoane pe laturi",
+    "in_randare": "Fațada vizibilă nu are niciun balcon",
+    "imagine": "https://playtech.ro/wp-content/uploads/2025/02/Hotel-Grivita-fost-Hotel-Bratu-1964-din-Calea-Grivitei-colt-cu-Strada-Polizu.-Foto-Studiourile-Buftea-800x504.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Ferestrele nu au frontoanele și ornamentele reale",
+    "in_fotografie": "Frontoane triunghiulare și arcuite la etajul principal",
+    "in_randare": "Cornișe drepte simple deasupra ferestrelor",
+    "imagine": "https://www.bucharest.ro/tthumbs/5343/800x600.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Acoperișul mansardat e mai puțin accentuat",
+    "in_fotografie": "Pavilioane înalte la colț și la mijloc, învelite în gri-albăstrui",
+    "in_randare": "Mansardă joasă cu lucarne; colțul nu se vede în această imagine",
+    "imagine": "https://www.bucharest.ro/tthumbs/5343/800x600.jpg"
+   }
+  ]
+ }
+}

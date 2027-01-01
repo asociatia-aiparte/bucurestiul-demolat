@@ -1,0 +1,207 @@
+{
+ "id": "gri-hala",
+ "nume": "Hala Matache",
+ "rezumat": "Hală de cartier de lângă Calea Griviței, ridicată din 1887 și extinsă la sfârșitul secolului XIX. A fost demolată în 2013 pentru bulevardul Buzești-Berzei.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Piața este legată de apropierea Gării de Nord și de mutarea unor piețe mai vechi. În 1879 s-a aprobat planul pieței „Matache Măcelaru”. Numele vine de la un măcelar cu prăvălie pe colțul Griviței cu Buzești. În 1887 s-a ridicat o piață acoperită din cărămidă și fier, cu beciuri pentru carne. Avea 268 mp și proiectul a fost făcut de serviciul tehnic al primăriei.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Extinderea a fost cerută în 1898 și terminată în 1899, cu antreprenorul Ion Nicolau. Hala a ajuns să aibă trei corpuri metalice identice, legate de un corp central cu luminator. Pereții laterali erau din lemn și sticlă. În jurul anilor 1940 lemnul a fost înlocuit cu zidărie. Atunci au apărut arcadele și basorelieful de pe fațadă. Șarpanta metalică a rămas vizibilă în interior.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Despre Matache se povestește că tranșa carnea pe butuci, în fața clienților. Piața s-a numit oficial și Haralambie Botescu, după un medic, sau Ilie Pintilie, în anii socialismului. Bucureștenii au continuat să-i spună Matache. Basorelieful arată negustori cu marfa lor.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Demolările din zonă au început la sfârșitul lui 2010, pentru bulevardul Buzești-Berzei-Uranus. Organizații civice și asociația Salvați Bucureștiul s-au opus. Au susținut că bulevardul putea fi trasat cu hala pe loc. Primăria a susținut mutarea. Demolarea a început pe 25 martie 2013. Primăria promitea refacerea halei la 37 de metri distanță, cu elemente originale restaurate.",
+   "surse": [
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "În ianuarie 2024 elementele decorative ale halei, unele degradate, erau depozitate într-o hală din Sectorul 4, pe Drumul Bercenarului. Consiliul Sectorului 1 aprobase refacerea pieței, cu reconstruirea halei într-o a doua etapă, cu fațada din 1887. În noiembrie 2025 primarul vorbea încă despre o amenajare temporară a Piațetei Matache, până la finalizarea proiectului de mutare a halei.",
+   "surse": [
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit când ar putea începe reconstruirea halei.",
+   "surse": [
+    "s6"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1887, extinsă 1898-1899",
+  "arhitect": "Serviciul Tehnic al Comunei (proiect)",
+  "ctitor_sau_comanditar": "Primăria Capitalei",
+  "proprietar_interbelic": "",
+  "adresa": "Piața Haralambie Botescu, lângă Calea Griviței și str. Popa Tatu",
+  "an_demolare": "2013",
+  "azi_pe_loc": "Hala nu a fost reconstruită; elementele decorative erau depozitate (2024)"
+ },
+ "contradictii": [
+  "Data transformării în zidărie: 1940-1941 (Bucureștiul Uitat) față de o etapă 1936-1943 (blog Adevărul).",
+  "Platforma Matache presupune o renovare din anii 1950; fotografiile și celelalte surse indică perioada 1936-1943.",
+  "Proiectul din 2024 vorbește de fațada din 1887, deși înfățișarea cunoscută din zidărie e din anii 1940."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Piața și Hala Matache",
+   "autor": "Georges Eneas",
+   "an": "2022",
+   "url": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Hala Matache",
+   "autor": "",
+   "an": "2013",
+   "url": "https://adevarul.ro/blogurile-adevarul/hala-matache-1414308.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Buzești-Berzei: Recviem (2)",
+   "autor": "",
+   "an": "2010",
+   "url": "https://platformamatache.ro/buzesti-berzei-recviem-2/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Hala Matache: întâi măcelul, apoi protecția",
+   "autor": "",
+   "an": "2013",
+   "url": "https://www.bursa.ro/hala-matache-intai-macelul-apoi-protectia-20310026",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Bucharest City Hall starts demolition of Hala Matache",
+   "autor": "",
+   "an": "2013",
+   "url": "https://www.romania-insider.com/bucharest-city-hall-starts-demolition-of-19th-century-hala-matache-to-make-room-for-new-boulevard-plans-to-rebuild-it-close-by",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s6",
+   "titlu": "Cum ar putea arăta Piața Matache reconstruită",
+   "autor": "Alina Mihai",
+   "an": "2024",
+   "url": "https://www.g4media.ro/foto-cum-ar-putea-arata-piata-matache-reconstruita-de-la-zero-in-doua-etape-apar-zece-magazine-individuale-cu-terase-o-parcare-subterana-apoi-se-va-reconstitui-hala-matache-cu-fatada-din-1887.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s7",
+   "titlu": "Amenajare temporară în Piațeta Matache",
+   "autor": "",
+   "an": "2025",
+   "url": "https://g4media.ro/foto-primaria-sector-1-anunta-un-desert-de-piatra-cu-pomi-plantati-in-ghivece-in-piateta-matache-de-langa-piata-victoriei-ce-spune-primarul-george-tuta-e-o-amenajare-temporara.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEgAGqaL3otXvQ3AnMPKh47yT91Lf6FBda--aGuGLegtrb220kTVxVXOPAqcc6VaX7Pmnq-U1qvq7kEPMWawLtPkrmrGFduoeZjkdGidwUW4zxyt2sDDYPCcEWHA6acFIuNsx7wjNxI3OYdSiZZgVI1vYlkkhSYl0ccTMRaMFuGaPB7XzZYy8aajREV-dg=s1200",
+   "url_pagina": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "descriere": "Hala din lemn, dinspre piață, 1936",
+   "autor": "",
+   "an": "1936",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEjN3tYBPz8WubuRKLy78y87rgX2eCkufqqNxaW6ywtHwiqI3qUj_MiCh3BRQ6kfyCoiifsmh_HtxGvsxqrGjDIBckMAMqm-wmiXo2ZkdNj1_QxqexAGtXtfYhBm1LVkygmfM4-CUrDBLLp4KQpopkcf3RzGd53ycZegfy1MQpDTNCDFhmhH6I8zzwvx6g=s600",
+   "url_pagina": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "descriere": "Pavilionul central cu basorelief, anii 2000",
+   "autor": "rezistenta.net",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEipEpMOePgPy9PvZR7I9k9dIJhtywWRHULW5PdHRrZpH_80gQ5tC3wYQOipLPqK6BnfmaOMkjKMi47Np5vdcEf1gF9sEfxE4F3Fq2o76nnpX3dYERwraAl-DmUwgnQlPoa0cw6eB4UQRF5S7KzpjWaVRlvH5HDBPTZl3vGJqq9iUGt0O1edettzokkjQg=s900",
+   "url_pagina": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "descriere": "Toată latura cu arcade, anii 2010",
+   "autor": "punctedefuga.ro",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEi-b8xLbbp8M3JY62CEj6baCGkC7IRO5PxSVxAXAWhdlQ6CZpJJWCLqccs36lY2vDm_6ohUwMO8aiFrMeEifSMSI8MiVABwtGmFi6xHvrUj1_33DMiBr03WVa3gdkQ6WB494JsFbdTZzaZFT2VfHN_6yGA2g61cde2uNb0hDABgjmu2i0yrhqXyhUJUOA=s1824",
+   "url_pagina": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "descriere": "Arcadele și pavilionul central în timpul demolărilor",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEj1cIcDB33PXT0P8WBJ6eahutEkKkgq_FYxCK4dnpdKv7F1f_qEILRqZWe-FBEwyzBHi6SSzwEnPyPaWgj58V_hy0b8ILoPPSfP3uZzxha1GaCTZsi5hEr7oz_kTW3PYGyf48UcI1rQ5_R2V_lzwaxxkUDqc6zdKY3K0U7YYqUV7RlAGJYUoSvMee911A=s1900",
+   "url_pagina": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "descriere": "Strada Berzei cu hala în stânga, 1990",
+   "autor": "Norihiro Haruta",
+   "an": "1990",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 5,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsește șirul de arcade adânci în plin cintru de la parter, pe toată lungimea halei și pe pavilioanele de capăt",
+    "in_fotografie": "Arcade mari continue, cu arhivolte reliefate și stâlpi între ele",
+    "in_randare": "Perete neted cu patru ferestre dreptunghiulare sub copertine albe și o singură arcadă la capătul din dreapta",
+    "imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEipEpMOePgPy9PvZR7I9k9dIJhtywWRHULW5PdHRrZpH_80gQ5tC3wYQOipLPqK6BnfmaOMkjKMi47Np5vdcEf1gF9sEfxE4F3Fq2o76nnpX3dYERwraAl-DmUwgnQlPoa0cw6eB4UQRF5S7KzpjWaVRlvH5HDBPTZl3vGJqq9iUGt0O1edettzokkjQg=s900"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Pavilionul central nu are fereastra mare arcuită văzută pe una dintre laturi și cartușul decorativ din fronton",
+    "in_fotografie": "Fronton cu cartuș în relief deasupra basoreliefului; pe altă latură, fereastră înaltă semicirculară",
+    "in_randare": "Fronton neted deasupra basoreliefului",
+    "imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEjN3tYBPz8WubuRKLy78y87rgX2eCkufqqNxaW6ywtHwiqI3qUj_MiCh3BRQ6kfyCoiifsmh_HtxGvsxqrGjDIBckMAMqm-wmiXo2ZkdNj1_QxqexAGtXtfYhBm1LVkygmfM4-CUrDBLLp4KQpopkcf3RzGd53ycZegfy1MQpDTNCDFhmhH6I8zzwvx6g=s600"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Pavilionul de capăt are prea puține ferestre",
+    "in_fotografie": "Mai multe grupuri de ferestre mici arcuite deasupra unui portic cu arcade",
+    "in_randare": "Un singur grup de patru ferestre pe un calcan mare gol",
+    "imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEipEpMOePgPy9PvZR7I9k9dIJhtywWRHULW5PdHRrZpH_80gQ5tC3wYQOipLPqK6BnfmaOMkjKMi47Np5vdcEf1gF9sEfxE4F3Fq2o76nnpX3dYERwraAl-DmUwgnQlPoa0cw6eB4UQRF5S7KzpjWaVRlvH5HDBPTZl3vGJqq9iUGt0O1edettzokkjQg=s900"
+   }
+  ]
+ }
+}

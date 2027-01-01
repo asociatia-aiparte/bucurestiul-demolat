@@ -1,0 +1,119 @@
+{
+ "id": "sfgheorghe",
+ "nume": "Biserica Sf. Gheorghe Nou",
+ "rezumat": "Ctitorie a lui Constantin Brâncoveanu, sfințită în 1707, în care se află mormântul domnitorului.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Pe loc fusese o biserică din secolul XV, refăcută de mai multe ori. Brâncoveanu a dărâmat-o în 1705 și a ridicat alta. Sfințirea a avut loc în 1707, cu patriarhul Hrisant al Ierusalimului. Arhitectul a fost poate un italian, iar zugravul Pârvu Mutu.",
+   "surse": [
+    "ng",
+    "pg"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Biserica a suferit de incendii și cutremure: în 1718, cutremurul din 1802 i-a prăbușit bolțile și turlele, apoi au urmat focul din 1847 și cutremurele din 1940 și 1977. Xavier Villacrosse a condus reparații în 1851-1855, cu pictură de Constantin Lecca și Mișu Popp. Ștefan Balș a restaurat-o din 1968 până spre 1987, căutând forma de început.",
+   "surse": [
+    "ng",
+    "pg"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În biserică se află mormântul lui Brâncoveanu. Aici s-a oficiat în 1889 slujba de înmormântare a lui Mihai Eminescu. Brâncovenii au fost canonizați în 1992.",
+   "surse": [
+    "pg",
+    "ng"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "În fața bisericii stă statuia lui Brâncoveanu, de Oscar Han. Monumentul Kilometrului Zero se află lângă biserică.",
+   "surse": [
+    "pg",
+    "ng"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1705-1707",
+  "arhitect": "nesigur, poate un arhitect italian",
+  "ctitor_sau_comanditar": "Constantin Brâncoveanu",
+  "proprietar_interbelic": "",
+  "adresa": "Piața Sf. Gheorghe",
+  "an_demolare": "",
+  "azi_pe_loc": "biserica există"
+ },
+ "contradictii": [
+  "Anul terminării: 1706 în Wikipedia, cu sfințire în 1707; altă sursă dă terminarea la 29 iunie 1707.",
+  "Descrierea din site pune kilometrul zero „în față”; Wikipedia spune că monumentul este lateral."
+ ],
+ "surse": [
+  {
+   "id": "ng",
+   "titlu": "New St. George Church, Bucharest",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/New_St._George_Church",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "pg",
+   "titlu": "Atunci și acum: Piața Sfântul Gheorghe",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2021",
+   "url": "https://bucurestiivechisinoi.ro/2021/03/atunci-si-acum-piata-sfantul-gheorghe/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "cg",
+   "titlu": "Biserica Sfântul Gheorghe cel Nou, fațada",
+   "autor": "Wikimedia Commons",
+   "an": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:Bucuresti%2C%20Romania.%20Biserica%20SFANTUL%20GHEORGHE%20cel%20NOU.%20%28fatada%29%20%28B-II-m-A-18225%29.jpg",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucuresti%2C%20Romania.%20Biserica%20SFANTUL%20GHEORGHE%20cel%20NOU.%20%28fatada%29%20%28B-II-m-A-18225%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucuresti%2C%20Romania.%20Biserica%20SFANTUL%20GHEORGHE%20cel%20NOU.%20%28fatada%29%20%28B-II-m-A-18225%29.jpg",
+   "descriere": "Fațada de vest cu pridvorul, cornișa, mozaicul și turla",
+   "autor": "",
+   "an": "2018",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Turla din spate pare deplasată spre dreapta",
+    "in_fotografie": "Turla e aproape pe axul fațadei, în dreptul mozaicului",
+    "in_randare": "Turla e vizibil la dreapta mozaicului",
+    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucuresti%2C%20Romania.%20Biserica%20SFANTUL%20GHEORGHE%20cel%20NOU.%20%28fatada%29%20%28B-II-m-A-18225%29.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește crucea de piatră din fața treptelor",
+    "in_fotografie": "Cruce sculptată înaltă pe axul intrării (stare de azi)",
+    "in_randare": "Nicio cruce în fața treptelor",
+    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucuresti%2C%20Romania.%20Biserica%20SFANTUL%20GHEORGHE%20cel%20NOU.%20%28fatada%29%20%28B-II-m-A-18225%29.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Mozaicul e schematic",
+    "in_fotografie": "Mozaic cu mai multe personaje și cruce",
+    "in_randare": "O singură siluetă pe fond colorat",
+    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucuresti%2C%20Romania.%20Biserica%20SFANTUL%20GHEORGHE%20cel%20NOU.%20%28fatada%29%20%28B-II-m-A-18225%29.jpg"
+   }
+  ]
+ }
+}

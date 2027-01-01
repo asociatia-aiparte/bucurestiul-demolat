@@ -1,0 +1,127 @@
+{
+ "id": "clopotnita-m",
+ "nume": "Clopotnița Mitropoliei",
+ "rezumat": "Poarta cu turn-clopotniță ridicată în 1698 din porunca lui Constantin Brâncoveanu. Există și azi, la capătul urcușului dinspre Piața Unirii.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Constantin Brâncoveanu a poruncit în 1698 ridicarea unei porți de intrare în formă de clopotniță.",
+   "surse": [
+    "dm"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Turnul a fost restaurat în 1956-1958. Este monument istoric, în ansamblul patriarhal.",
+   "surse": [
+    "dm",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Ținea de ansamblul Mitropoliei și Patriarhiei.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "La 20 iunie 1862, pe la ora 17, Barbu Catargiu, primul prim-ministru al României, a fost asasinat sub acest turn. Nu apucase să vorbească în Adunarea Deputaților.",
+   "surse": [
+    "dm"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Nu a fost demolat.",
+   "surse": [
+    "dm"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Este poarta de intrare pe dealul Patriarhiei.",
+   "surse": [
+    "dm"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1698",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Constantin Brâncoveanu",
+  "proprietar_interbelic": "Mitropolia și Patriarhia",
+  "adresa": "Dealul Mitropoliei",
+  "an_demolare": "",
+  "azi_pe_loc": "turnul"
+ },
+ "contradictii": [
+  "Wikipedia EN despre catedrală spune că asasinatul a avut loc în timp ce trăsura trecea pe lângă catedrală; altă pagină spune sub clopotniță."
+ ],
+ "surse": [
+  {
+   "id": "dm",
+   "titlu": "Dealul Mitropoliei",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Dealul_Mitropoliei",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s1",
+   "titlu": "Catedrala Patriarhală din București",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://ro.wikipedia.org/wiki/Catedrala_Patriarhal%C4%83_din_Bucure%C8%99ti",
+   "tip": "enciclopedie",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucuresti,_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._(B-II-m-A-18571.02).jpg",
+   "descriere": "Turnul văzut din axul aleii",
+   "autor": "Britchi Mirela",
+   "an": "2016",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Materialul și culoarea sunt greșite",
+    "in_fotografie": "Cărămidă roșie aparentă, cu brâie",
+    "in_randare": "Tencuială albă pe tot turnul",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Golurile etajelor nu corespund",
+    "in_fotografie": "Etajul de sus are un singur gol mare arcuit pe latură; cel de mijloc are trei arcade alăturate",
+    "in_randare": "Sus sunt două ferestre, la mijloc una",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Acoperișul are altă formă",
+    "in_fotografie": "Calotă joasă de tablă cu streașină lată și cruce",
+    "in_randare": "Acoperiș piramidal ascuțit, fără cruce vizibilă",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Baza nu are corpurile laterale",
+    "in_fotografie": "Parter mai lat, cu aripi mici și nișe de o parte și de alta a porții",
+    "in_randare": "Bază pătrată fără aripi",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bucuresti%2C_Romania._TURNUL_CLOPOTNITA_de_pe_Dealul_Mitropoliei._%28B-II-m-A-18571.02%29.jpg"
+   }
+  ]
+ }
+}

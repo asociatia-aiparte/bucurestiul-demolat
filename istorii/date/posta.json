@@ -1,0 +1,135 @@
+{
+ "id": "posta",
+ "nume": "Poșta Vitan",
+ "rezumat": "Clădire mare de poștă și telefoane din anii 1950, în Piața Vitan. Există și azi.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Fișa proiectului dă anul 1956. Un participant pe forum publică însă o fotografie datată 1955. Nu am găsit arhitectul într-o sursă sigură.",
+   "surse": [
+    "s6"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Clădirea domina Piața Vitan, cunoscută și după oficiul poștal. Fotografiile din anii 1980 arată parterul cu arcade înalte și mai multe etaje cu ferestre dese. Compania de telefonie Telekom România a deținut-o până la vânzare.",
+   "surse": [
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Utilizatori ai unui forum scriu că de aici s-a transmis prima emisiune experimentală de televiziune din România de după război, în august 1955. Ei nu se înțeleg asupra zilei, 21 sau 23 august. Informația nu este verificată într-o sursă oficială.",
+   "surse": [
+    "s6"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Clădirea nu a fost demolată. În jurul ei, cartierul vechi a dispărut în 1987.",
+   "surse": [
+    "s3",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "În 2019 presa a anunțat vânzarea ei. Era listată la 3,9 milioane de euro, cu 8.840 mp construiți. În 2022 un trecător scria că părea părăsită și avea un spațiu de închiriat la parter.",
+   "surse": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm cine a cumpărat-o și ce folosință are în prezent.",
+   "surse": [
+    "s5"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Piața Vitan",
+  "an_demolare": "",
+  "azi_pe_loc": "clădirea există"
+ },
+ "contradictii": [
+  "Anul 1956 din fișa proiectului nu se potrivește cu fotografia datată 1955 pe forum.",
+  "Articolul despre ianuarie 1980 spune că toate clădirile pomenite, inclusiv poșta, au fost demolate în 1987. Vânzarea din 2019 arată că poșta încă exista."
+ ],
+ "surse": [
+  {
+   "id": "s3",
+   "titlu": "Calea Dudești așa cum arăta în ianuarie 1980",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2021",
+   "url": "https://bucurestiivechisinoi.ro/2021/04/calea-dudesti-asa-cum-arata-in-ianuarie-1980/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Telekom România a vândut Poșta Vitan",
+   "autor": "Profit.ro",
+   "an": "2019",
+   "url": "https://profit.ro/stiri/telekom-romania-a-vandut-posta-vitan-19177836",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s6",
+   "titlu": "Bucureștii de altădată, discuție despre Poșta Vitan (pagina 7344)",
+   "autor": "utilizatori Forumul Softpedia",
+   "an": "2022",
+   "url": "https://forum.softpedia.com/topic/568094-bucurestii-de-altadata/page__st__7344",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-13-e1297546247372.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Piața Vitan spre strada Theodor Speranția, cu poșta",
+   "autor": "Cristian Popescu",
+   "an": "1985",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Arcadele de la parter sunt prea multe și prea mici",
+    "in_fotografie": "Arcade mari și rare, cam una la două axe de ferestre",
+    "in_randare": "Zece arcade, câte una pe fiecare axă",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-13-e1297546247372.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Partea de sus",
+    "in_fotografie": "Cornișă și un etaj retras cu fereastră",
+    "in_randare": "Atic plin, fără ferestre",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-13-e1297546247372.jpg"
+   }
+  ]
+ }
+}

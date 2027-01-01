@@ -1,0 +1,27 @@
+{
+ "id": "sfilie",
+ "nume": "Biserica Sf. Ilie-Rahova",
+ "rezumat": "Biserică ridicată în 1837-1838 în locul unui lăcaș mai vechi. În iunie 1984 a fost mutată cu 49 de metri și există și azi, în spatele blocurilor.",
+ "sectiuni": [
+  {"titlu": "Construcția", "text": "Aici fusese biserica Gorgănel, întemeiată în 1706 de Safta, fiica lui Constantin Brâncoveanu, și distrusă de cutremurul din 1802. Refacerea a fost pornită de vornicul Fotache Știrbey. După moartea lui, în 1828, au continuat-o Neofit, episcopul Râmnicului, și banul George Filipescu. Biserica de azi a fost ridicată în 1837-1838.", "surse": ["s1"]},
+  {"titlu": "Evoluția", "text": "Are plan dreptunghiular de 27,4 pe 12 metri, o absidă semicirculară, o cupolă deasupra naosului și un turn pătrat peste pronaos. În 1874 a trecut printr-o restaurare mare, iar Gheorghe Tattarescu a pictat-o. Tot atunci au apărut clădiri noi în locul vechilor chilii. După cutremurul din 1940 a fost strânsă cu cabluri și cercuri de fier, ceea ce a salvat cupola.", "surse": ["s1", "s2"]},
+  {"titlu": "Povești", "text": "O fotografie veche, probabil din vremea Războiului de Independență, arată biserica și clădirile din jur aproape neschimbate timp de un secol.", "surse": ["s2"]},
+  {"titlu": "Demolarea", "text": "Demolările din 1982-1985 au adus-o în pragul dispariției. Preotul și enoriașii au protestat. Clădirile din jur au fost dărâmate, iar în iunie 1984 biserica a fost mutată cu 49 de metri.", "surse": ["s1", "s2"]},
+  {"titlu": "Azi", "text": "Se află în spatele blocurilor, la adresa din strada Constantin Silvestru 79, după Wikipedia. A fost renovată după 1989 și resfințită în 1994. Este monument istoric.", "surse": ["s1"]}
+ ],
+ "fapte": {"an_constructie": "1837-1838", "arhitect": "", "ctitor_sau_comanditar": "Fotache Știrbey, apoi episcopul Neofit și banul George Filipescu", "proprietar_interbelic": "", "adresa": "Calea Rahovei (azi strada Constantin Silvestru 79)", "an_demolare": "mutată în 1984", "azi_pe_loc": "biserica există, mutată cu 49 de metri"},
+ "contradictii": ["ZF spune că ctitorii de după 1738 au fost meșteșugari, între care cizmari. Wikipedia îi numește pentru refacerea din secolul al XIX-lea pe Știrbey, Neofit și Filipescu."],
+ "surse": [
+  {"id": "s1", "titlu": "St. Elijah–Rahova Church", "autor": "Wikipedia", "an": "", "url": "https://en.wikipedia.org/wiki/St._Elijah%E2%80%93Rahova_Church", "tip": "enciclopedie", "citita": true},
+  {"id": "s2", "titlu": "Peregrinarea silită a bisericii Sf. Ilie din Rahova", "autor": "Ziarul de Duminică (ZF)", "an": "2008", "url": "https://www.zf.ro/ziarul-de-duminica/peregrinarea-silita-a-bisericii-sf-ilie-din-rahova-3481098", "tip": "presă", "citita": true}
+ ],
+ "imagini": [
+  {"url_imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Biserica_Sf._Ilie_Rahova_02.JPG", "url_pagina": "https://commons.wikimedia.org/wiki/File:Biserica_Sf._Ilie_Rahova_02.JPG", "descriere": "Fațada și turnul, azi", "autor": "", "an": "", "licenta": "", "vazuta": true},
+  {"url_imagine": "", "url_pagina": "https://commons.wikimedia.org/wiki/File:Biserica_Sf._Ilie_Rahova_01.JPG", "descriere": "Fațada, azi", "autor": "", "an": "", "licenta": "", "vazuta": false}
+ ],
+ "verificare": {"imagini_comparate": 1, "concluzie": "corespunde în mare", "diferente": [
+  {"gravitate": "medie", "ce": "Mozaicurile de pe fațadă", "in_fotografie": "Panou mare colorat deasupra pridvorului, două panouri cu sfinți în lateral și mozaic în frontonul pridvorului", "in_randare": "Doar un panou mic punctat; lateralele și frontonul sunt goale (mozaicurile pot fi adaosuri recente)", "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Biserica_Sf._Ilie_Rahova_02.JPG"},
+  {"gravitate": "medie", "ce": "Compoziția frontonului", "in_fotografie": "Corp central ieșit cu fronton, flancat de travee laterale cu cornișă dreaptă", "in_randare": "Un singur fronton pe toată lățimea", "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Biserica_Sf._Ilie_Rahova_02.JPG"},
+  {"gravitate": "mica", "ce": "Fereastra turnului", "in_fotografie": "Arc ascuțit", "in_randare": "Arc rotund", "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Biserica_Sf._Ilie_Rahova_02.JPG"}
+ ]}
+}

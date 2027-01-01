@@ -1,0 +1,80 @@
+{
+ "id": "han",
+ "nume": "Fostul han, nr. 85",
+ "rezumat": "Fost han cu etaj, cu gang boltit spre curte. În ultimii ani avea la parter o vopsitorie de articole din piele și un magazin de pâine.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Clădirea de la nr. 85 fusese han. La parter funcționau un atelier de vopsitorie și un magazin de pâine. În fotografie, etajul are un balcon de fier peste gang, iar coronamentul are un mic fronton cu medalion.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Cristian Popescu a fotografiat zona pe 18 august 1985, cu un anume risc, fiindcă Miliția primise ordin să urmărească fotografii.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "În dreapta și stânga, strada a fost demolată în anii 1980. Biserica de lângă a căzut în octombrie 1987. Data exactă pentru han nu am găsit-o.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit când a fost ridicat hanul, numele lui și proprietarii.",
+   "surse": [
+    "g"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești nr. 85",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-12-e1297546210996.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Fațada fostului han cu firmele „Vopsitorie” și „Pîine”",
+   "autor": "Cristian Popescu",
+   "an": "1985",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Coronamentul e mai înalt și are alt ornament central",
+    "in_fotografie": "Atic scund cu un medalion oval mic în stucatură",
+    "in_randare": "Fronton înalt cu ochi rotund deschis",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-12-e1297546210996.jpg"
+   }
+  ]
+ }
+}

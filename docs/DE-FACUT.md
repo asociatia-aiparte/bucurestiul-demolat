@@ -1,8 +1,8 @@
 # Ce lipsește
 
 ## Clădiri și zone
-- [ ] Calea Moșilor, între Obor și bulevardul Carol; în model ar fi la x 330…1500, z -600…-1900
-- [ ] Calea Griviței și Hala Matache; în model ar fi la x -1700…-2500, z -1500…-2200
+Lista pe clădiri, făcută din verificările față de fotografii, este în [SARCINI.md](SARCINI.md).
+
 - [ ] Biserica Sfânta Treime-Dudești: fără nicio fotografie, forma este presupusă
 - [ ] Clădirile din Dudești și Speranța, Liceul 26, Stadionul Republicii și casele cu nume din Uranus: de comparat din nou cu fotografii
 - [ ] Poșta Puișor: portalul și soclul sunt presupuse
@@ -21,5 +21,5 @@
 - [ ] Scriptul de miniaturi a fost încercat doar cu pagini de test, nu pe un Mac
 
 ## Repository
-- [ ] Licența codului și a modelului 3D: de hotărât de asociație
-- [ ] Verificare automată la fiecare pull request
+- [x] Licența: MIT pentru cod, CC BY-SA 4.0 pentru model și texte (1 ianuarie 2027)
+- [x] Verificare automată la fiecare pull request

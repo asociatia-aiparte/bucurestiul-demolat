@@ -1,0 +1,117 @@
+{
+ "id": "tribunal",
+ "nume": "Palatul de Justiție",
+ "rezumat": "Palat de justiție pe cheiul Dâmboviței, ridicat în 1890-1895 după proiectul lui Albert Ballu. Funcționează și azi.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Palatul a fost gândit în timpul reformei judiciare din 1890, ca să rezolve lipsa de spațiu a vechiului tribunal. Regele Carol I a pus piatra de temelie în 1890. Arhitectul francez Albert Ballu a făcut proiectul, în stil neorenascentist francez, iar Ion Mincu a lucrat la finisaje și interioare, între care Sala Pașilor Pierduți. Inaugurarea a fost în 1895. Costul a urcat de la 3 la 6,5 milioane de lei. Statuile de pe fațadă sunt alegorii ale Legii, Justiției, Adevărului, Forței și Prudenței, de Carol și Frederic Storck.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Clădirea era a justiției. Între 1932 și 1937 a fost reparată și extinsă cu patru corpuri, cu finanțare de la Uniunea Avocaților. Aici se aflau biblioteca și cancelaria Baroului.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În 1946 interiorul a fost refăcut pentru mai mulți angajați. În 1954-1956 au avut loc lucrări mari ca să devină Palat al Culturii. Cutremurul din 1977 a afectat-o serios și a fost consolidată parțial. Restaurarea majoră a avut loc în 2003-2006, cu piatră din județul Buzău.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Nu a fost demolată.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Aici funcționează Curtea de Apel București, Judecătoria Sectorului 5 și organizații ale avocaților. Are 690 de încăperi.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1890-1895",
+  "arhitect": "Albert Ballu; Ion Mincu (finisaje și interioare)",
+  "ctitor_sau_comanditar": "statul român (Ministerul Justiției)",
+  "proprietar_interbelic": "statul (justiție)",
+  "adresa": "Splaiul Independenței",
+  "an_demolare": "",
+  "azi_pe_loc": "Palatul de Justiție"
+ },
+ "contradictii": [
+  "Wikipedia îi numește coautori pe Ballu și Mincu; Romania Insider îi dă lui Ballu proiectul și lui Mincu finisajele."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Palace of Justice, Bucharest",
+   "autor": "",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Palace_of_Justice,_Bucharest",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Bucharest Centennial: The Palace of Justice",
+   "autor": "",
+   "an": "2018",
+   "url": "https://www.romania-insider.com/news/bucharest-centennial-palace-justice-landmark-2018",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bucharest_-_Palace_of_Justice_%28Justizpalast%29_-_no_filter_%2829340923631%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucharest_-_Palace_of_Justice_(Justizpalast)_-_no_filter_(29340923631).jpg",
+   "descriere": "Fațada spre Dâmbovița, frontal",
+   "autor": "Ștefan Jurcă",
+   "an": "2016",
+   "licenta": "CC BY 2.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Palace_of_Justice%2C_Bucharest-2.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Palace_of_Justice,_Bucharest-2.jpg",
+   "descriere": "Detaliu: ceas, capiteluri și statui",
+   "autor": "Yair-haklai",
+   "an": "2024",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Sculptura de la coronament",
+    "in_fotografie": "Frontoanele de la colțuri și ceasul au multă sculptură; sub cornișă e o inscripție și o friză de ghirlande.",
+    "in_randare": "Forme mai simple, fără inscripție vizibilă.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Palace_of_Justice%2C_Bucharest-2.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Trecerea de pietoni din prim-plan (fără legătură cu clădirea)",
+    "in_fotografie": "Nu apare în fotografie; observație doar pe randare.",
+    "in_randare": "Dungi decalate în diagonală și o a doua bucată ruptă lângă bordura îndepărtată; arată nefiresc.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bucharest_-_Palace_of_Justice_%28Justizpalast%29_-_no_filter_%2829340923631%29.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "id": "arsenal",
+ "nume": "Arsenalul, Cazarma Alexandria",
+ "rezumat": "Clădirea de cărămidă cu poartă crenelată prin care se intra în Arsenalul armatei, pe Dealul Spirii. Complexul a fost demolat în anii 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Lucrările la clădirea principală și la poartă au început în 1860 și s-au încheiat în 1861. Clădirea este în stil neogotic. Unii cercetători o atribuie, cu rezerve, lui Luigi Lipizer.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La 23 noiembrie 1861 a fost înființată o direcție care reunea Arsenalul, Pirotehnia și pulberăria din Târgșor. În 1863 a început în curte o fabrică de arme, cu mașini cumpărate din Belgia. Pirotehnia s-a mutat la Cotroceni în 1873. Complexul avea o cazarmă pentru 400 de soldați, o școală de artificieri, depozite și ateliere. Intrarea se făcea prin Cazarma Alexandria, a cărei fațadă s-a schimbat în timp.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Arsenalul aparținea armatei. Între 1928 și 1936 aici a funcționat o școală de ucenici. Arsenalul a fost evacuat la 1 iulie 1943 și unit cu cel din Târgoviște.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În 1881, Carol I a cerut ca aici să-i fie făcută coroana de oțel dintr-un tun Krupp capturat. Aurel Vlaicu și-a asamblat și încercat aici primul avion, în 1909 și 1910. Din 1893 în incintă a existat și un Muzeu al Artileriei.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Clădirile Arsenalului au fost demolate în anii 1980, pentru Casa Poporului. Dealul a fost săpat și pentru fundația actualei Case a Academiei.",
+   "surse": [
+    "s1",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Zona este ocupată de ansamblul ridicat în jurul Palatului Parlamentului. Un articol din Ziarul de Duminică pune Casa Academiei pe locul vechiului Arsenal.",
+   "surse": [
+    "s4"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1860-1861",
+  "arhitect": "posibil Luigi Lipizer (atribuire nesigură)",
+  "ctitor_sau_comanditar": "armata română",
+  "proprietar_interbelic": "armata (Ministerul de Război)",
+  "adresa": "Dealul Arsenalului, în fața Monumentului Pompierilor",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": "Casa Academiei și ansamblul Palatului Parlamentului"
+ },
+ "contradictii": [
+  "Descrierea proiectului pune cazarma pe Calea 13 Septembrie, iar articolul din 2010 o leagă de strada Uranus, unde începea complexul.",
+  "Sursele citite nu explică de unde vine numele Cazarma Alexandria și nu dau o dată exactă a demolării."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Bucharest Army Arsenal",
+   "autor": "Wikipedia (en)",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Bucharest_Army_Arsenal",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Uranus, o stradă pentru eternitate",
+   "autor": "G. Graur (Aventurierul)",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/05/uranus-%E2%80%93-o-strada-pentru-eternitate/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Uranus, tur de orizont",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2013",
+   "url": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Casele Bucureștilor (XXXVII): dispărute la demolări",
+   "autor": "dr. Alexandru Popescu",
+   "an": "",
+   "url": "https://www.zf.ro/ziarul-de-duminica/casele-bucurestilor-xxxvii-disparute-v-la-demolari-uranus-izvor-si-altele-de-dr-alexandru-popescu-15268404",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Întoarcere pe Maidanul Academiei",
+   "autor": "Raiden, Bucureștii Vechi și Noi",
+   "an": "2011",
+   "url": "https://bucurestiivechisinoi.ro/2011/08/intoarcere-pe-maidanul-academiei/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png",
+   "descriere": "Carte poștală: fațada, poarta și Monumentul Pompierilor.",
+   "autor": "reproducere: Neoclassicism Enthusiast",
+   "an": "circa 1900",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/05/9-foto-07.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/05/uranus-%E2%80%93-o-strada-pentru-eternitate/",
+   "descriere": "Carte poștală „Salutări din Bucuresci. Arsenalul”, cu tramvai cu cai.",
+   "autor": "editor Adolph Maier",
+   "an": "circa 1900",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Acoperișul aripilor",
+    "in_fotografie": "Deasupra cornișei se vede un acoperiș înclinat, cu coșuri și mici piese de coronament.",
+    "in_randare": "Aripile par cu acoperiș plat; nu se vede învelitoare.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Piatra și ornamentele ferestrelor",
+    "in_fotografie": "Ancadramente cu colonete subțiri și capiteluri bogate, în relief puternic; ferestre înalte cu gratii la parter.",
+    "in_randare": "Ancadramente mai simple și mai groase, fără gratii.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Catargul de pe turnul porții",
+    "in_fotografie": "Pe turnul porții se vede un catarg.",
+    "in_randare": "Lipsește.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png"
+   }
+  ]
+ }
+}

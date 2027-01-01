@@ -1,0 +1,146 @@
+{
+ "id": "mos-farmacia",
+ "nume": "Farmacia cu cupolă",
+ "rezumat": "Clădire de colț cu cupolă, spre bulevardul Republicii, cu farmacie la parter. A fost demolată în noiembrie și decembrie 1982.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul construcției și nici arhitectul.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Casa stătea pe colțul cu bulevardul Republicii, fost Carol I. Avea o cupolă pe colț și farmacie la parter. Sursa o descrie cu două etaje. În fotografiile din 1981 se văd balcoane pe colț și un text mare pictat sub cupolă.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Imobilul a fost dărâmat în noiembrie și decembrie 1982, printre ultimele de pe traseu. Cristian Popescu l-a fotografiat de la distanță în septembrie 1981. După cutremurul din 1977, strada veche a primit ordin de lărgire. Dărâmările au început dinspre Bucur Obor și au înaintat spre bulevardul Republicii. S-au încheiat spre sfârșitul anului 1982.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Farmacia s-a mutat într-un bloc nou de lângă rondul Izvorul Rece.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În vara anului 1982, arhitectul Peter Derer a recuperat detalii de fațadă și de interior din case demolate pe Calea Moșilor și în Uranus. Fotograful Dan Vartanian a surprins strada înainte și după dărâmare. Sursa nu spune dacă vreun detaliu salvat provine din această clădire.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am aflat cine a fost proprietar, cine ținea farmacia în interbelic și cum se numea ea.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Moșilor, colț cu bulevardul Republicii (fost Carol I)",
+  "an_demolare": "1982",
+  "azi_pe_loc": "farmacia s-a mutat în blocul nou de lângă rondul Izvorul Rece"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hoinar pe vechea Cale a Moșilor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Moșilor, septembrie 1982",
+   "autor": "G. Graur",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/05/calea-mosilor-septembrie-1982/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "București desfigurat, episodul 3",
+   "autor": "Europa Liberă",
+   "an": "",
+   "url": "https://romania.rferl.org/a/bucuresti-desfigurat-episod-trei/33030505.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-18-e1297799301983.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Clădirea cu cupolă de la colț, înainte de demolare",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-19.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Aceeași clădire, văzută de la distanță",
+   "autor": "Cristian Popescu",
+   "an": "1981",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Clădirea este prea lungă și are prea multe axe",
+    "in_fotografie": "Latura din stânga are circa 4 axe plus colțul îngust cu 2 goluri pe etaj",
+    "in_randare": "Circa 6 axe pe o latură și 9 sau mai multe pe cealaltă",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-18-e1297799301983.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Baza cupolei are altă formă",
+    "in_fotografie": "Deasupra cornișei, un corp cilindric neted cu inscripție mare; cupola are lucarne mici rotunde",
+    "in_randare": "Tambur din două inele suprapuse, fără inscripție, cupolă fără lucarne",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-18-e1297799301983.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lipsesc balcoanele de pe colț",
+    "in_fotografie": "Balcoane curbe pe colț la ambele etaje",
+    "in_randare": "Colț fără balcoane",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-18-e1297799301983.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Parter cu copertine și firmă care nu apar în fotografie",
+    "in_fotografie": "Vitrine simple, fără copertine în dungi",
+    "in_randare": "Copertine roșu cu alb și firmă FARMACIE",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-18-e1297799301983.jpg"
+   }
+  ]
+ }
+}

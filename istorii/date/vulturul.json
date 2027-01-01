@@ -1,0 +1,126 @@
+{
+ "id": "vulturul",
+ "nume": "La Vulturul de Mare cu Peștele în Ghiare",
+ "rezumat": "Magazin de pânzeturi deschis de Theodor Atanasiu în 1878, mutat apoi în clădirea cu cupolă ridicată ca Galeriile Langhaus.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Clădirea cu cupolă de la întâlnirea străzii Bărăției cu Calea Moșilor a fost ridicată spre sfârșitul anilor 1920 ca Galeriile Langhaus. Arhitectul a fost H. Clejan. Sursa o numește prima clădire din București făcută anume pentru un magazin universal.",
+   "surse": [
+    "o"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Theodor Atanasiu a pornit afacerea în 1878, pe strada Bazaca nr. 1, pe locul fostului han Bazaca din 1812. Firma a fost condusă apoi de fiul său, Atanasie Th. Atanasiu, cu asociați. Între 1925 și 1935 reclamele au fost făcute de graficianul H. Furch.",
+   "surse": [
+    "o"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În 1936 exproprierea pentru bulevard lovea vechile clădiri ale firmei. Proprietarii au propus Primăriei un schimb cu un teren lângă Piața Sf. Anton. Planul pare să nu se fi realizat, iar magazinul s-a mutat în Galeriile Langhaus.",
+   "surse": [
+    "o"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Magazinul aparținea societății Theodor Atanasiu & Co. Sursa nu spune limpede cine deținea Casa Langhaus după mutare.",
+   "surse": [
+    "o"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "După război firma a fost naționalizată, iar numele a mai fost folosit până prin anii 1970-1980. Clădirea există, iar în 2017 sursa spunea că spațiul aparține unei bănci.",
+   "surse": [
+    "o"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "sfârșitul anilor 1920 (clădirea); firma din 1878",
+  "arhitect": "H. Clejan",
+  "ctitor_sau_comanditar": "Langhaus (Galeriile Langhaus)",
+  "proprietar_interbelic": "magazinul: Theodor Atanasiu & Co",
+  "adresa": "Strada Bărăției colț cu Calea Moșilor",
+  "an_demolare": "",
+  "azi_pe_loc": "clădirea există"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "o",
+   "titlu": "La Vulturul de Mare cu Peștele în Ghiare",
+   "autor": "Once Upon a Time in Bucharest",
+   "an": "2017",
+   "url": "https://ouatib.blogspot.com/2017/06/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHSxhQeg0hpV6lKFWnHFdKGiyMi386pz-fjTlBkNWt2tti7NqkXhHy5DXrQKN0H-e1YEIh7XVwnwmxsiiYciyhU-HOgJFulfBitMkoBXkqPP-3RH8M6AbghbbWCbex30kJgJIMf_aUKfwM/s1600/1928++ian-mai+1928%255D-casa-langhaus-baratiei-clejan-ilustratia-1928.JPG",
+   "url_pagina": "https://ouatib.blogspot.com/2017/06/",
+   "descriere": "Casa Langhaus din str. Bărăției, ilustrație de presă",
+   "autor": "",
+   "an": "1928",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifKwJpJZgDQVQXq3TtLREp61hcaBzfLnbUcRaR3IvLq_bi-AgLwUaD88faZt6Q0dUtIfMm9VDe8720qk1zh5ssNiWpwJkyce0kwQe9EytgQNFEgeZT38yNpMl-Cx5pCQIA2gnIr8hngM6G/s1600/2017+Vulturul+de+Mare+2017+2.jpg",
+   "url_pagina": "https://ouatib.blogspot.com/2017/06/",
+   "descriere": "Clădirea în prezent, cu cupolă brună și frontoane",
+   "autor": "Google Street View, prin blog",
+   "an": "2017",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8hGVJFI6qkH498RqCrMU8F_1kwPHFbTmJMRWW9yb-hZLp1xwEmQ6aJ73jMeuXDmF7Q_Z8g83MDyd1Alim7aDDFjG5SUn-u4IW5j2PVibMJjvX9bCpXoTA-O7IjMr83Q40vJYe-PH-dhsY/s1600/1938-Vulturul+de+mare.jpg",
+   "url_pagina": "https://ouatib.blogspot.com/2017/06/",
+   "descriere": "Reclamă colorată cu noul sediu și firma pe acoperiș",
+   "autor": "",
+   "an": "1938",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsesc cele două frontoane curbe de pe fațade",
+    "in_fotografie": "Câte un fronton mare, rotunjit, pe fiecare latură, vizibil și azi",
+    "in_randare": "Cornișă continuă cu lucarne mici, fără frontoane",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHSxhQeg0hpV6lKFWnHFdKGiyMi386pz-fjTlBkNWt2tti7NqkXhHy5DXrQKN0H-e1YEIh7XVwnwmxsiiYciyhU-HOgJFulfBitMkoBXkqPP-3RH8M6AbghbbWCbex30kJgJIMf_aUKfwM/s1600/1928++ian-mai+1928%255D-casa-langhaus-baratiei-clejan-ilustratia-1928.JPG"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Cupola are altă formă și culoare",
+    "in_fotografie": "Cupolă rotunjită, închisă la culoare (brun-roșcat azi), cu lanternă mică și catarg subțire",
+    "in_randare": "Cupolă verzuie, ascuțită, cu vârf în formă de bulb",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifKwJpJZgDQVQXq3TtLREp61hcaBzfLnbUcRaR3IvLq_bi-AgLwUaD88faZt6Q0dUtIfMm9VDe8720qk1zh5ssNiWpwJkyce0kwQe9EytgQNFEgeZT38yNpMl-Cx5pCQIA2gnIr8hngM6G/s1600/2017+Vulturul+de+Mare+2017+2.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Etajele de sus sunt împărțite altfel",
+    "in_fotografie": "Două rânduri de ferestre înalte, cornișă cu balustradă, apoi un rând de ferestre mici sub mansardă",
+    "in_randare": "Trei rânduri egale de ferestre înalte, apoi cornișa",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHSxhQeg0hpV6lKFWnHFdKGiyMi386pz-fjTlBkNWt2tti7NqkXhHy5DXrQKN0H-e1YEIh7XVwnwmxsiiYciyhU-HOgJFulfBitMkoBXkqPP-3RH8M6AbghbbWCbex30kJgJIMf_aUKfwM/s1600/1928++ian-mai+1928%255D-casa-langhaus-baratiei-clejan-ilustratia-1928.JPG"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Golurile de sub cupolă sunt prea mari",
+    "in_fotografie": "Ferestre mici arcuite și lucarne rotunde",
+    "in_randare": "Ovale mari negre pe un tambur alb",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifKwJpJZgDQVQXq3TtLREp61hcaBzfLnbUcRaR3IvLq_bi-AgLwUaD88faZt6Q0dUtIfMm9VDe8720qk1zh5ssNiWpwJkyce0kwQe9EytgQNFEgeZT38yNpMl-Cx5pCQIA2gnIr8hngM6G/s1600/2017+Vulturul+de+Mare+2017+2.jpg"
+   }
+  ]
+ }
+}

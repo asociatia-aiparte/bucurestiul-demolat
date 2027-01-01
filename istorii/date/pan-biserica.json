@@ -1,0 +1,135 @@
+{
+ "id": "pan-biserica",
+ "nume": "Biserica Mănăstirii Pantelimon",
+ "rezumat": "Biserica din mijlocul așezământului-spital ctitorit de Grigore II Ghica pe insula din lacul Pantelimon. A fost demolată de regimul comunist în anii 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Grigore II Ghica a început ansamblul în 1733-1735; hrisovul de fondare e din 12 octombrie 1735. Inaugurarea a fost în 1750. Biserica era o navă cu absidă semicirculară și pridvor, de 24,7 pe 9 metri, în centrul incintei.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Cutremurul din 1802 a dărâmat-o. A fost refăcută din temelii până în 1813 și reparată în 1824. A fost restaurată la sfârșitul secolului XIX. În 1943 s-au alocat bani pentru arcade și o cupolă pe cadru de beton și o șarpantă nouă. În 1943-1944 pictorul Velisaratu a refăcut pictura pridvorului.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Biserica era necropolă domnească. Aici erau înmormântați Grigore II Ghica, doamna Zoe și Alexandru II Ghica. Din 1750 a avut moaște ale Sfântului Pantelimon. Spitalul de pe lângă ea a crescut de la 12 paturi în 1752 la 260 în 1889.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "În 1965 biserica nu mai funcționa și planul de restaurare a rămas pe hârtie. Studiul arheologic spune că a fost demolată în iulie 1985. Un interviu din B365 plasează demolarea în 1987, cu deținuți, și povestește că sicriul domnitorului a stat o noapte afară.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe locul navei s-a făcut o fântână arteziană, în complexul Lebăda. Din 2004 terenul și clădirile aparțin Bisericii Ortodoxe.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele spun că din 1832 spitalele au trecut sub o autoritate a statului. Nu am găsit cine administra așezământul în interbelic.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1735-1750, refăcută până în 1813",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Grigore II Ghica",
+  "proprietar_interbelic": "",
+  "adresa": "insula din lacul Pantelimon",
+  "an_demolare": "1985",
+  "azi_pe_loc": "complexul Lebăda, fântână pe locul bisericii"
+ },
+ "contradictii": [
+  "Anul demolării: 1985 (studiu arheologic) sau 1987 (B365).",
+  "B365 reproduce și o ilustrată veche cu o biserică cu turlă și pridvor pe coloane subțiri. Nu e sigur că este aceasta. Dacă este, modelul fără turlă arată doar etapa târzie.",
+  "Un cercetător din 1985 presupunea un plan treflat; săpăturile din 2008 nu îl confirmă."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Mănăstirea Sfântul Pantelimon: cercetările din 2008",
+   "autor": "Ene, Păunescu, Paraschiv-Grigore",
+   "an": "",
+   "url": "https://cercetari-arheologice.ro/wp-content/uploads/2020/01/CA17-13-EnePaunescu-I-Paraschiv-Grigore_compressed.pdf",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Hotelul Lebăda pe locul mănăstirii-spital",
+   "autor": "B365",
+   "an": "2024",
+   "url": "https://b365.ro/exclusiv-un-secret-de-4-stele-cum-a-fost-construit-hotelul-lebada-de-pe-insula-pantelimon-pe-locul-fostei-manastiri-spital-unde-santierul-a-reinviat-un-vechi-pericol-538490/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Așezământul Sfântul Pantelimon (rezumat)",
+   "autor": "Cercetări Arheologice",
+   "an": "",
+   "url": "https://cercetari-arheologice.ro/articol/ca17_13/",
+   "tip": "articol",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://b365.ro/wp-content/uploads/2024/08/whatsapp-image-2024-08-04-at-112553.jpeg",
+   "url_pagina": "https://b365.ro/exclusiv-un-secret-de-4-stele-cum-a-fost-construit-hotelul-lebada-de-pe-insula-pantelimon-pe-locul-fostei-manastiri-spital-unde-santierul-a-reinviat-un-vechi-pericol-538490/",
+   "descriere": "Biserica dinspre sud-vest, cu pridvorul",
+   "autor": "Ziarul Lumina / Fototeca Ortodoxiei Românești",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://b365.ro/wp-content/uploads/2024/08/whatsapp-image-2024-08-04-at-112555.jpeg",
+   "url_pagina": "https://b365.ro/exclusiv-un-secret-de-4-stele-cum-a-fost-construit-hotelul-lebada-de-pe-insula-pantelimon-pe-locul-fostei-manastiri-spital-unde-santierul-a-reinviat-un-vechi-pericol-538490/",
+   "descriere": "Ilustrată cu o biserică cu turlă, identificare nesigură",
+   "autor": "Ziarul Lumina / Fototeca Ortodoxiei Românești",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Pridvorul are alte proporții",
+    "in_fotografie": "Arcade largi și înalte, care urcă aproape până la brâul bisericii, cu stâlpi groși",
+    "in_randare": "Arcade mai mici pe coloane subțiri, sub un acoperiș separat, mai jos",
+    "imagine": "https://b365.ro/wp-content/uploads/2024/08/whatsapp-image-2024-08-04-at-112553.jpeg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Învelitoarea pare netedă",
+    "in_fotografie": "Tablă în fâșii verticale, închisă la culoare",
+    "in_randare": "Suprafață pătată, deschisă",
+    "imagine": "https://b365.ro/wp-content/uploads/2024/08/whatsapp-image-2024-08-04-at-112553.jpeg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "pan-turn",
+ "nume": "Turnul-clopotniță de la Pantelimon",
+ "rezumat": "Turnul de intrare de pe latura de vest a așezământului Ghica. Un turn refăcut se vede în complexul Lebăda.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Turnul stătea în mijlocul laturii de vest, între chilii, și prin el se intra în incintă. Axul lui se potrivea aproape cu al bisericii. Ansamblul s-a ridicat între 1735 și 1750, sub Grigore II Ghica.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Cutremurul din 1802 l-a prăbușit. Hrisovul din 1813 arată că a fost refăcut, odată cu biserica. În 1985 arheologii au ajuns la baza fundației lui.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Spitalul s-a mutat în 1973 într-o clădire nouă din oraș. Clădirile au trecut apoi prin alte folosințe și au devenit complex hotelier.",
+   "surse": [
+    "s3",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Complexul Lebăda, amenajat în anii 1980, are un turn de belvedere cu 90 de trepte. O fotografie din presa vremii arată un turn cu ferestre mici sus, lângă un corp cu arcade.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit o fotografie a turnului vechi și nici cât din cel de azi urmează forma lui. Sursele spun că din 1832 spitalele au trecut sub o autoritate a statului. Nu am găsit cine administra așezământul în interbelic.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1735-1750; refăcut după 1802",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Grigore II Ghica",
+  "proprietar_interbelic": "",
+  "adresa": "insula din lacul Pantelimon",
+  "an_demolare": "",
+  "azi_pe_loc": "turn refăcut în complexul Lebăda"
+ },
+ "contradictii": [
+  "Nu e sigur că turnul de belvedere al hotelului este turnul-clopotniță refăcut; legătura e dedusă din fotografie și din descrierea noastră."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Mănăstirea Sfântul Pantelimon: cercetările din 2008",
+   "autor": "Ene, Păunescu, Paraschiv-Grigore",
+   "an": "",
+   "url": "https://cercetari-arheologice.ro/wp-content/uploads/2020/01/CA17-13-EnePaunescu-I-Paraschiv-Grigore_compressed.pdf",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Hotelul Lebăda pe locul mănăstirii-spital",
+   "autor": "B365",
+   "an": "2024",
+   "url": "https://b365.ro/exclusiv-un-secret-de-4-stele-cum-a-fost-construit-hotelul-lebada-de-pe-insula-pantelimon-pe-locul-fostei-manastiri-spital-unde-santierul-a-reinviat-un-vechi-pericol-538490/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Așezământul Sfântul Pantelimon (rezumat)",
+   "autor": "Cercetări Arheologice",
+   "an": "",
+   "url": "https://cercetari-arheologice.ro/articol/ca17_13/",
+   "tip": "articol",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://b365.ro/wp-content/uploads/2024/08/whatsapp-image-2024-08-04-at-112556-6.jpeg",
+   "url_pagina": "https://b365.ro/exclusiv-un-secret-de-4-stele-cum-a-fost-construit-hotelul-lebada-de-pe-insula-pantelimon-pe-locul-fostei-manastiri-spital-unde-santierul-a-reinviat-un-vechi-pericol-538490/",
+   "descriere": "Decupaj de presă cu turnul și pavilionul cu arcade, anii 1980",
+   "autor": "simplybucharest.ro",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Ultimul nivel al turnului actual are alte goluri",
+    "in_fotografie": "Mai multe ferestre mici alăturate sub un acoperiș jos",
+    "in_randare": "Două goluri mari arcuite și acoperiș în patru ape cu cruce",
+    "imagine": "https://b365.ro/wp-content/uploads/2024/08/whatsapp-image-2024-08-04-at-112556-6.jpeg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Vecinătatea turnului e alta în complexul actual",
+    "in_fotografie": "Lângă turn sunt corpuri joase cu arcade",
+    "in_randare": "De o parte și de alta sunt aripi cu etaj și ferestre dreptunghiulare; pot reprezenta epoca veche",
+    "imagine": "https://b365.ro/wp-content/uploads/2024/08/whatsapp-image-2024-08-04-at-112556-6.jpeg"
+   }
+  ]
+ }
+}

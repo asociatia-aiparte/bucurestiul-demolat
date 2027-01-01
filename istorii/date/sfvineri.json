@@ -1,0 +1,168 @@
+{
+ "id": "sfvineri",
+ "nume": "Biserica Sfânta Vineri-Herasca",
+ "rezumat": "Biserică veche legată de Matei Basarab și de familia Năsturel-Herescu, demolată în iunie 1987. O biserică refăcută a fost sfințită în 2018, în apropiere.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Biserica este datată 1645 și pusă pe seama domnitorului Matei Basarab. Porecla Hereasca vine de la moșia Năsturel-Herescu, pe care se afla. Sursele amintesc și de generalul Constantin Năsturel-Herescu, legat de o mare refacere.",
+   "surse": [
+    "mc",
+    "nw",
+    "ev",
+    "ad"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "O listă recentă dă refacerea din 1839. Alături era o clădire mare care servise ca azil de bătrâni și casă de orfani. Clopotnița a fost dărâmată în anii 1950, la lărgirea străzii Sf. Vineri. Cutremurul din 1977 a avariat grav biserica.",
+   "surse": [
+    "mc",
+    "ad",
+    "pu",
+    "nw"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Ultima liturghie s-a ținut pe 14 iunie 1987. Casa parohială a început să fie dărâmată pe 16 iunie, iar biserica a căzut pe 19 iunie. Relatările pun decizia pe seama Elenei Ceaușescu. Credincioși cu lumânări au protestat; se vorbește de mii de oameni.",
+   "surse": [
+    "nw",
+    "ev",
+    "ad"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Preotul paroh Gheorghe (Gelu) Bogdan a scos obiectele de cult înainte de demolare. Unele au ajuns la Cernica, altele la muzee. Icoana Sfintei Parascheva a revenit în biserica nouă, iar catapeteasma din 1830 era în restaurare în 2018.",
+   "surse": [
+    "ad",
+    "nw",
+    "ev"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe locul vechi se află blocul 105B, în spatele Tribunalului. Biserica nouă, începută în 2008, a fost sfințită pe 11 noiembrie 2018.",
+   "surse": [
+    "mc",
+    "ev"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit într-o sursă citită anul 1913 pentru portic și nici arhitectul.",
+   "surse": [
+    "nw"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1645; refăcută 1839",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Matei Basarab; refacere legată de generalul Constantin Năsturel-Herescu",
+  "proprietar_interbelic": "",
+  "adresa": "vechea răscruce dintre Calea Văcărești și Calea Călărași",
+  "an_demolare": "1987",
+  "azi_pe_loc": "blocul 105B, în spatele Tribunalului; biserica refăcută în apropiere"
+ },
+ "contradictii": [
+  "Data ridicării: 1645 (Comper, Newsweek); un alt articol spune doar secolul XVI.",
+  "Demolarea: 19 iunie 1987 în cele mai multe surse; alții descriu lucrări între 15/16 și 19 iunie.",
+  "Comper arată că biserica nu era în Piața Unirii, ci la vechea răscruce de lângă Tribunal."
+ ],
+ "surse": [
+  {
+   "id": "mc",
+   "titlu": "Bisericile demolate și mutate ale Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "2026",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "nw",
+   "titlu": "Calendar 14-20 iunie: biserica dărâmată din ordinul Ceaușeștilor",
+   "autor": "Newsweek România",
+   "an": "2019",
+   "url": "https://newsweek.ro/istorie/calendar-14-20-iunie-biserica-daramata-din-ordinul-ceauseascai-pentru-a-construi-un-bloc",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "ev",
+   "titlu": "Sfânta Vineri-Herasca a renăscut din propria cenușă",
+   "autor": "Evenimentul Zilei",
+   "an": "2018",
+   "url": "https://evz.ro/biserica-sfanta-vineri-herasca.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "ad",
+   "titlu": "Biserica Sf. Vineri, de la dărâmare la reconstrucție",
+   "autor": "Adevărul",
+   "an": "",
+   "url": "https://adevarul.ro/stil-de-viata/cultura/biserica-sf-vineri-de-la-daramare-la-1324031.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "pu",
+   "titlu": "Piața Unirii",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2014",
+   "url": "https://bucurestiivechisinoi.ro/2014/02/piata-unirii/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "sv",
+   "titlu": "Între 19-20 iunie 1987, ansamblul din piața Sf. Vineri a fost demolat",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2023",
+   "url": "https://bucurestiivechisinoi.ro/2023/07/bucuresti-intre-19-20-iunie-1987-acest-ansamblu-din-piata-sf-vineri-a-fost-demolat/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2023/06/140660706_1725222711012643_696121330099256508_n-696x477.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2023/07/bucuresti-intre-19-20-iunie-1987-acest-ansamblu-din-piata-sf-vineri-a-fost-demolat/",
+   "descriere": "Biserica cu porticul și așezămintele din spate, iarna, înainte de 1987",
+   "autor": "Jeanine Costescu",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Lipsesc brâul închis la culoare și soclul închis",
+    "in_fotografie": "Friză închisă sub cornișă și soclu închis pe tot conturul",
+    "in_randare": "Fațade uniform deschise",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2023/06/140660706_1725222711012643_696121330099256508_n-696x477.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Porticul e alb și fără pictură",
+    "in_fotografie": "Coloane în ton de piatră ocru și pictură în intrare",
+    "in_randare": "Coloane albe, ușă simplă",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2023/06/140660706_1725222711012643_696121330099256508_n-696x477.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Acoperișul turlelor are altă culoare",
+    "in_fotografie": "Calote cenușiu-deschis, metalice",
+    "in_randare": "Calote verzui",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2023/06/140660706_1725222711012643_696121330099256508_n-696x477.jpg"
+   }
+  ]
+ }
+}

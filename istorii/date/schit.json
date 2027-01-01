@@ -1,0 +1,147 @@
+{
+ "id": "schit",
+ "nume": "Schitul Maicilor",
+ "rezumat": "Biserică brâncovenească din secolul XVIII, mutată în 1982. Chiliile din jur au fost demolate.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Tatiana Hagi Dina a ctitorit biserica Buna Vestire în vremea lui Nicolae Mavrocordat, ca mulțumire pentru scăparea din robia otomană. Anul indicat este 1726. Ea s-a călugărit apoi.",
+   "surse": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Biserica a cântărit la mutare 745 de tone și a fost împinsă pe șine în 72 de ore. Inginerul Eugeniu Iordăchescu a condus lucrarea. Slujbele ar mai fi continuat o lună după mutare, până când regimul a închis biserica.",
+   "surse": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "În iunie 1982 biserica a fost mutată din strada Schitul Maicilor nr. 23 pe strada Mitropolit Antim Ivireanu. Chiliile, cuhnia și celelalte anexe au fost dărâmate.",
+   "surse": [
+    "s3",
+    "s1",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Biserica există. Stă strânsă între clădiri mari, ascunsă după blocurile de pe Bulevardul Unirii. Vechiul loc este în incinta Palatului Parlamentului.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit informații despre viața schitului în perioada interbelică.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1726",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Tatiana Hagi Dina",
+  "proprietar_interbelic": "",
+  "adresa": "inițial strada Schitul Maicilor nr. 23; azi strada Mitropolit Antim Ivireanu",
+  "an_demolare": "1982 (biserica mutată, chiliile demolate)",
+  "azi_pe_loc": "incinta Palatului Parlamentului"
+ },
+ "contradictii": [
+  "Distanța mutării: 245 m (Basilica.ro, textul inginerului), circa 200-205 m (planul și harta citate de Marius Comper), 58 m plus 22 m (Ziarul Lumina)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Biserici translate din București: Schitul Maicilor",
+   "autor": "Basilica.ro",
+   "an": "2024",
+   "url": "https://basilica.ro/biserici-translate-din-bucuresti-schitul-maicilor-foto/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Bisericile Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Biserici mutate din calea dictatorilor",
+   "autor": "Daniela Șontică, Ziarul Lumina",
+   "an": "2008",
+   "url": "https://ziarullumina.ro/actualitate-religioasa/documentar/biserici-mutate-din-calea-dictatorilor-60124.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "La poalele dealului Mihai Vodă (Uranus)",
+   "autor": "blog Unknown Bucharest",
+   "an": "2009",
+   "url": "http://bucharestunknown.blogspot.com/2009/11/la-poalele-dealului-mihai-voda-se-afla.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Biserica de la Schitul Maicilor pregătită pentru translare",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/schitul-maicilor/biserica-de-la-schitul-maicilor-din-bucuresti-pregatita-pentru-translare-1300.html",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-de-la-schitul-maicilor-din-bucuresti-pregatita-pentru-translare-1302.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/schitul-maicilor/biserica-de-la-schitul-maicilor-din-bucuresti-pregatita-pentru-translare-1300.html",
+   "descriere": "Șantierul mutării, biserica văzută de departe.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "1982",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Schitul_Maicilor_51.jpg/1280px-Schitul_Maicilor_51.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Schitul_Maicilor_51.jpg",
+   "descriere": "Biserica azi, latura lungă.",
+   "autor": "Biruitorul",
+   "an": "2021",
+   "licenta": "CC0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Arcaturile de pe pereți",
+    "in_fotografie": "Pereții laterali au un șir de panouri înalte terminate în arc în acoladă.",
+    "in_randare": "Pereți netezi, fără panouri.",
+    "imagine": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Schitul_Maicilor_51.jpg/1280px-Schitul_Maicilor_51.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Învelitoarea (fotografie de azi, altă epocă)",
+    "in_fotografie": "Țiglă închisă la culoare pe acoperiș și pe cupola turlei.",
+    "in_randare": "Tablă gri pe acoperiș și pe cupolă.",
+    "imagine": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Schitul_Maicilor_51.jpg/1280px-Schitul_Maicilor_51.jpg"
+   }
+  ]
+ }
+}

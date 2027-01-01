@@ -1,0 +1,119 @@
+{
+ "id": "obo-stefan",
+ "nume": "Șoseaua Ștefan cel Mare, spre Lizeanu",
+ "rezumat": "Tronson de șosea cu blocuri lungi, deja ridicate în 1971 pe o parte. Între 1978 și 1982 artera a fost lărgită.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "O fotografie din mai 1971 arată deja blocurile noi, lungi, cu balcoane continue, și o stradă pavată cu tramvai.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Între 1978 și 1982 șoseaua a fost lărgită la patru benzi pe sens și fronturile de locuințe au fost refăcute. Sursa exceptează zona dintre străzile Tunari și Aurel Vlaicu.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Pentru lărgire, ingineri conduși de Eugeniu Iordăchescu au mutat blocuri în loc să le dărâme. La 27 mai 1983 un bloc de la Aurel Vlaicu 166 a fost translatat 14,4 metri în șase ore, cu locatarii înăuntru.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Lărgirea a cuprins și fronturile de locuințe de pe arteră. Sursele citite nu descriu casele vechi de pe acest tronson și nu dau o listă a celor demolate.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit fotografii ale caselor dinainte de lărgire și nici proprietarii lor.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "blocurile: înainte de 1971",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Șoseaua Ștefan cel Mare",
+  "azi_pe_loc": "șosea lărgită și blocuri"
+ },
+ "contradictii": [
+  "Arhitectura dă pentru lucrări intervalul 1978-1982, iar EVZ datează mutarea blocului de la Aurel Vlaicu 166 în mai 1983."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Problematic analogies: time jump",
+   "autor": "Adrian Bălteanu",
+   "an": "2011",
+   "url": "https://arhitectura-1906.ro/en/2011/05/problematic-analogies-time-jump/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Un bloc de 3.100 de tone a fost mutat în șase ore",
+   "autor": "Evenimentul Zilei",
+   "an": "",
+   "url": "https://evz.ro/un-bloc-de-3100-de-tone-a-fost-mutat-in-sase-ore-cu-tot-cu-oamenii-din-el.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Bukarest, neue Wohnhäuser, Boulevard Cel Mare",
+   "autor": "Willy Pragher, Staatsarchiv Freiburg",
+   "an": "1971",
+   "url": "https://commons.wikimedia.org/wiki/File:Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg",
+   "descriere": "Blocurile noi de pe Ștefan cel Mare, 19 mai 1971",
+   "autor": "Willy Pragher",
+   "an": "1971",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Blocurile nu au fațada reală",
+    "in_fotografie": "Benzi lungi, albe, de parapete de balcon pe toată fațada, alternate cu goluri adânci; antene pe acoperiș",
+    "in_randare": "Fațadă bej plană cu ferestre mici; benzi de balcon doar pe capăt",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Strada are alt pavaj și altă dotare",
+    "in_fotografie": "Piatră cubică, stâlpi cu două lămpi și fire de tramvai (în 1971)",
+    "in_randare": "Asfalt neted, fără stâlpii dubli",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Fața blocurilor e închisă cu gard de fier",
+    "in_fotografie": "Trotuar cu gard viu, copaci și intrări la parter, fără gard înalt",
+    "in_randare": "Gard de fier continuu în fața blocului",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg"
+   }
+  ]
+ }
+}

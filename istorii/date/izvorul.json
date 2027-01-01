@@ -1,0 +1,119 @@
+{
+ "id": "izvorul",
+ "nume": "Biserica Izvorul Tămăduirii",
+ "rezumat": "Biserică din secolul XVIII, cu fațada pictată și două turle, lângă strada Izvor. Demolată în august 1984.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Lista lui Marius Comper o încadrează în secolul XVIII. Nu am găsit în sursele citite ctitorul sau anul exact.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Fotografia din fototecă arată fațada pictată cu sfinți, în panouri cu arcade trilobate și în nișe mici sub streașină. Se văd o streașină lată și două turle poligonale cu cupole.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost demolată în trei zile, în august 1984. Marius Comper dă data de 4 august. Basilica.ro scrie că a dispărut în același an cu biserica Spirea Veche, pentru Casa Poporului.",
+   "surse": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Locul este pe terenul Palatului Parlamentului, spre strada Izvor. Blogul Unknown Bucharest spune că altarul a rămas sub taluzul de nord-vest, lângă intersecția cu strada B.P. Hasdeu.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Rămân necunoscute ctitorul, refacerile, rolul parohiei în interbelic și soarta obiectelor din biserică.",
+   "surse": [
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "secolul XVIII",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "zona străzii Izvor",
+  "an_demolare": "1984",
+  "azi_pe_loc": "terenul Palatului Parlamentului"
+ },
+ "contradictii": [
+  "Descrierea proiectului dă anul 1794. Sursele citite aici spun doar secolul XVIII."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "La poalele dealului Mihai Vodă (Uranus)",
+   "autor": "blog Unknown Bucharest",
+   "an": "2009",
+   "url": "http://bucharestunknown.blogspot.com/2009/11/la-poalele-dealului-mihai-voda-se-afla.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Bisericile Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Memorial cross blessed on site of church demolished under communism",
+   "autor": "Basilica.ro",
+   "an": "2026",
+   "url": "https://www.basilica.ro/en/spirea-veche-church-memorial-cross-bucharest/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Biserica Izvorul Tămăduirii înaintea demolării",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/alte-biserici-demolate-in-secolul-al-xx-lea/biserica-izvorul-tamaduirii-din-bucuresti-inaintea-demolarii-1320.html",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-izvorul-tamaduirii-din-bucuresti-inaintea-demolarii-1322.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/alte-biserici-demolate-in-secolul-al-xx-lea/biserica-izvorul-tamaduirii-din-bucuresti-inaintea-demolarii-1320.html",
+   "descriere": "Fațada pictată, cele două turle și streașina lată.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "anii 1980 (după descrierea proiectului)",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Vegetația din jur",
+    "in_fotografie": "Plopi înalți în spate și tufe lângă fațadă.",
+    "in_randare": "Iarbă deschisă în jur, fără copaci lângă biserică.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-izvorul-tamaduirii-din-bucuresti-inaintea-demolarii-1322.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "id": "operetei",
+ "nume": "Piața Operetei",
+ "rezumat": "Piața de la capătul Căii Victoriei spre Dâmbovița, azi Piața Națiunilor Unite. Și-a luat numele de la Teatrul de Operetă, demolat în 1986.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "În anii 1920 s-au ridicat aici două clădiri clasate: Agricola Foncieră, pe Calea Victoriei 2, de Paul Smărăndescu, și sediul societății Adriatica-Trieste, pe Splaiul Independenței 1, de Petre Antonescu. La sfârșitul aceluiași deceniu, Sala de Tir și Gimnastică a devenit Teatrul „Regina Maria”.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Clădirile de la colțuri țineau de societăți: Agricola Foncieră și Adriatica-Trieste. Palatul Cantacuzino-Brâncoveanu, ajuns în ruină, trecuse la stat în 1912 și a fost demolat. Pe locul lui era plănuit un Palat al Senatului, care nu s-a terminat.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Din 1950 sala de pe chei a fost sediul Operetei, iar piața i-a luat numele. La sfârșitul anilor 1950, pe fundațiile Palatului Senatului s-a ridicat blocul „Gioconda”, cu 17 etaje, de Constantin Moșinschi.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Clădirea Operetei a fost demolată în 1986, pentru Centrul Civic. Trupa s-a mutat în Sala Mică a Teatrului Național. Blocurile de la colțuri au rămas.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Piața se numește Națiunilor Unite. Pe locul teatrului este unul dintre blocurile gemene Sitraco. Opereta are sediu nou pe bulevardul Octavian Goga.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "anii 1920 (blocurile de la colțuri)",
+  "arhitect": "Petre Antonescu (Adriatica-Trieste); Paul Smărăndescu (Agricola Foncieră)",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "societățile Agricola Foncieră și Adriatica-Trieste",
+  "adresa": "Piața Națiunilor Unite",
+  "an_demolare": "1986 (teatrul)",
+  "azi_pe_loc": "Piața Națiunilor Unite; bloc Sitraco pe locul teatrului"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "ATUNCI ȘI ACUM: Piața Națiunilor Unite",
+   "autor": "Agerpres / București Vechi și Noi",
+   "an": "2018",
+   "url": "https://bucurestiivechisinoi.ro/2018/12/atunci-si-acum-piata-natiunilor-unite/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Documentar: 75 de ani de la inaugurarea Teatrului de Operetă și Musical „Ion Dacian”",
+   "autor": "Agerpres",
+   "an": "2025",
+   "url": "https://agerpres.ro/documentare/2025/11/07/documentar-75-de-ani-de-la-inaugurarea-teatrului-national-de-opereta-si-musical-ion-dacian-7-noiembr--1500759",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2018/12/atunci-si-acum-piata-natiunilor-unite/",
+   "descriere": "Piața Operetei în 1949, cele două blocuri cu coronamente (sus: astăzi)",
+   "autor": "Arhiva istorică AGERPRES",
+   "an": "1949",
+   "licenta": "© AGERPRES",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/a1colaj.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2018/12/atunci-si-acum-piata-natiunilor-unite/",
+   "descriere": "Piața Operetei în 1949, alt cadru",
+   "autor": "Arhiva istorică AGERPRES",
+   "an": "1949",
+   "licenta": "© AGERPRES",
+   "vazuta": false
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Corpul alb cu pilaștri de lângă blocul din dreapta",
+    "in_fotografie": "Imediat după blocul cu rotondă urmează o clădire albă, înaltă, cu pilaștri pe câteva etaje.",
+    "in_randare": "După blocul cu rotondă urmează clădiri joase, gri.",
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Coronamentul rotondei",
+    "in_fotografie": "Tambur cu colonetă dreaptă și un inel simplu deasupra.",
+    "in_randare": "În golul inelului apare un model ca o roată cu spițe.",
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Parterul",
+    "in_fotografie": "La parter sunt firme și vitrine diferite.",
+    "in_randare": "Parter uniform, fără firme.",
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/decembrie%202018/c1colaj.jpg"
+   }
+  ]
+ }
+}

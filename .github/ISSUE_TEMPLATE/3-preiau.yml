@@ -1,0 +1,19 @@
+name: Preiau o clădire
+description: Anunți la ce lucrezi, ca să nu se suprapună contribuțiile
+title: "[preiau] "
+labels: [în lucru]
+body:
+  - type: input
+    id: loc
+    attributes: {label: Clădirea și id-ul ei, description: "Id-ul este în docs/SARCINI.md, de exemplu mos-olari"}
+    validations: {required: true}
+  - type: dropdown
+    id: ce
+    attributes: {label: Ce vrei să faci, options: [Documentare, Modelare, Randare, Altceva]}
+    validations: {required: true}
+  - type: textarea
+    id: surse
+    attributes: {label: Ce surse ai sau de unde începi}
+  - type: input
+    id: cand
+    attributes: {label: Cam când crezi că e gata}

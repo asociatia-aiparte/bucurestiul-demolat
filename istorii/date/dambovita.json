@@ -1,0 +1,134 @@
+{
+ "id": "dambovita",
+ "nume": "Podul Izvor și Dâmbovița",
+ "rezumat": "Pod de la sfârșitul secolului XIX, numit și Podul Uranus. A dispărut la lucrările metroului.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Dâmbovița a fost adâncită și îndreptată între 1879 și 1886, de antreprenorul francez A. Boisquerin, după planurile lui Grigore Cerchez. Podurile vechi au fost dărâmate și înlocuite. Podul Izvor datează din această perioadă. Nu am găsit un proiectant anume al lui.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În interbelic fotografiile îl numesc Podul Uranus. Are un singur arc, parapet ajurat și candelabre cu globuri. După București Vechi și Noi, podurile au fost îmbunătățite în deceniile următoare, iar în anii 1930 au primit stâlpi de iluminat în stil art deco.",
+   "surse": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În jurul anului 1975, echipa de la Studiourile Buftea a fotografiat podul când căuta locații pentru filmul „Cercul Magic”. Sunt printre ultimele imagini cu el.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Podul a fost demolat pentru prima linie de metrou, deschisă în 1979.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Un pod nou Izvor, o platformă simplă peste râu, a fost făcut în 1990.",
+   "surse": [
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "c. 1879-1886",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Primăria, în lucrarea de regularizare (nu e confirmat explicit)",
+  "proprietar_interbelic": "",
+  "adresa": "peste Dâmbovița, la Izvor",
+  "an_demolare": "în jurul anilor 1975-1979",
+  "azi_pe_loc": "Podul Izvor nou (1990)"
+ },
+ "contradictii": [
+  "Fotografiile din 1925-1939 arată parapet ajurat și candelabre; cele din c. 1975 arată parapet plin cu panouri și piloni de piatră."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Podurile Dâmboviței, un scurt istoric, partea I",
+   "autor": "Once Upon A Time in Bucharest",
+   "an": "2020",
+   "url": "https://ouatib.blogspot.com/2020/01/podurile-dambovitei-un-scurt-istoric_21.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Cum arăta vechiul pod Izvor de pe Dâmbovița",
+   "autor": "",
+   "an": "2025",
+   "url": "https://bucurestiivechisinoi.ro/2025/09/cum-arata-vechiul-pod-izvor-de-pe-dambovita/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "BUC_INST_PUB_00152: ansamblul Mihai Vodă peste podul Uranus",
+   "autor": "Colecția Mihai Oroveanu",
+   "an": "c. 1925-1935",
+   "url": "https://photopastfuture.ro/en/images/buc_inst_pub_00152-en",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00152-1920x1450.jpg",
+   "url_pagina": "https://photopastfuture.ro/en/images/buc_inst_pub_00152-en",
+   "descriere": "Podul Uranus iarna, cu parapet ajurat",
+   "autor": "necunoscut",
+   "an": "c. 1925-1935",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00151-1920x1454.jpg",
+   "url_pagina": "https://photopastfuture.ro/en/images/buc_inst_pub_00151-en",
+   "descriere": "Parapetul și candelabrul de pe pod",
+   "autor": "necunoscut",
+   "an": "1939",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2025/07/468156073_1852286278857278_5777368965060755628_n.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2025/09/cum-arata-vechiul-pod-izvor-de-pe-dambovita/",
+   "descriere": "Parapetul podului spre 1975",
+   "autor": "Studiourile Buftea",
+   "an": "c. 1975",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Parapetul și pilonii în anii 1970 (altă epocă decât modelul)",
+    "in_fotografie": "Parapet plin, cu panouri de piatră, și pilon pătrat masiv la capăt.",
+    "in_randare": "Parapet ajurat și candelabre subțiri, ca în 1925-1939. Dacă scena e din 1976, forma târzie e cea potrivită.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2025/07/468156073_1852286278857278_5777368965060755628_n.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Numărul globurilor",
+    "in_fotografie": "Candelabrul pare să aibă un glob în vârf și trei în jur.",
+    "in_randare": "Trei globuri.",
+    "imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00151-1920x1454.jpg"
+   }
+  ]
+ }
+}

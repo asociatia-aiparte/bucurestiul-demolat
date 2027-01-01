@@ -1,0 +1,94 @@
+{
+ "id": "vila80",
+ "nume": "Vila de la Theodor Speranția 80",
+ "rezumat": "Vilă tip cu etaj, balcon și grădină mică la stradă. Autorul sursei spune că a fost ultima casă demolată de pe acel tronson.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul sau arhitectul. Sursa o descrie ca vilă de tip standardizat.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Casa era pe colțul cu intrarea Obștei. Avea un etaj, balcon, ușă direct spre stradă și o grădină mică cu gard turcoaz. În curtea din spate creștea un brad înalt. Desenul autorului, făcut din memorie, este singura imagine.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost ultima casă dărâmată de pe acel tronson. Autorul crede că, cu puțin noroc, ar fi putut scăpa. Data nu este dată.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm cine a deținut-o în interbelic și în ce an a dispărut.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Theodor Speranția nr. 80, colț cu intrarea Obștei",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Theodor Speranția, o stradă din zona crepusculară (I)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2015",
+   "url": "https://bucurestiivechisinoi.ro/2015/11/theodor-sperantia-o-strada-din-zona-crepusculara-i/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2015/11/theodor-sperantia-o-strada-din-zona-crepusculara-i/",
+   "descriere": "Desen din memorie al vilei de la nr. 80",
+   "autor": "Aventurierul (desen)",
+   "an": "2015",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Acoperișul are altă formă",
+    "in_fotografie": "Acoperiș în mai multe ape, cu două lucarne și două coșuri",
+    "in_randare": "Învelitoare plată în aparență, fără pante vizibile, lucarne sau coșuri",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește bradul",
+    "in_fotografie": "Brad înalt lângă casă",
+    "in_randare": "Niciun brad",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Gardul",
+    "in_fotografie": "Gard de plasă turcoaz",
+    "in_randare": "Gard din bare verzi-cenușii",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-z-foto-05-1024x792.jpg"
+   }
+  ]
+ }
+}

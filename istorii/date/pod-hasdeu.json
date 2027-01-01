@@ -1,0 +1,107 @@
+{
+ "id": "pod-hasdeu",
+ "nume": "Podul Hasdeu",
+ "rezumat": "Pod de piatră din anii 1880, numit întâi Regina Elisabeta. A dispărut odată cu lucrările de metrou.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Podul a fost făcut la regularizarea Dâmboviței din 1879-1886 și s-a numit Regina Elisabeta. Lucrarea de ansamblu a fost a antreprenorului A. Boisquerin, după planurile lui Grigore Cerchez. Nu am găsit un constructor anume pentru acest pod.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "După instaurarea regimului comunist a primit numele străzii vecine, Hasdeu. Fotografii din 1956-1975 îl arată ca un arc de piatră cu parapet plin.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Un comentariu citat de blog spune că a fost demolat pentru metroul M1. Anul exact nu apare.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm anul demolării, felinarele originale și ce s-a păstrat din el.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "c. 1879-1886",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "peste Dâmbovița, în dreptul străzii Hasdeu",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Informația despre metrou vine dintr-un comentariu, deci e slab susținută."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Podurile Dâmboviței, un scurt istoric, partea I",
+   "autor": "Once Upon A Time in Bucharest",
+   "an": "2020",
+   "url": "https://ouatib.blogspot.com/2020/01/podurile-dambovitei-un-scurt-istoric_21.html",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1_NRvK5RYaRx4lDsJL7X_jtp115RMFvwvME_MWgccfFy8G7H3Gv0kurSDeni4DXD1BpFKETajDdor-XjKM8AEEz-WRY4rrlcR1GCyDn6hBROf5BVFhWWv7XcYJcKTuqbYwNN5cVZUhCSQ/s1600/1956+Podul+Hasdeu+22.jpg",
+   "url_pagina": "https://ouatib.blogspot.com/2020/01/podurile-dambovitei-un-scurt-istoric_21.html",
+   "descriere": "Podul în 1956, cu o clădire mare de colț alături",
+   "autor": "",
+   "an": "1956",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBF0YnYKepCLhK2CkrvyxilSjjLCNy2zCfEOYRLs9dWGr6O8DqQAcuBJYPlh8kDZ1A6KEV_1xFDSkzApU9H5J7d79znIISdAlZggTTPAVkRdXqNY1ugq0rs0E-NDmeozFuCjxc9LOoHlY2/s1600/1961+Podul+Hasdeu+1961+1a.jpg",
+   "url_pagina": "https://ouatib.blogspot.com/2020/01/podurile-dambovitei-un-scurt-istoric_21.html",
+   "descriere": "Cheiul și podul în 1961",
+   "autor": "",
+   "an": "1961",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNw1o7nfCJl1qeIxuGTUGE2NPYIljN3mpUmvNw1BCtLgrDTr-EclSEPgf7ZvCVLjvQD2lnX1TkbFawZPl1pqpMzqFxgZJqbgUrffQ4w0wMWKpJogLXcx85EmkU-0z73wZOnHZG_3J6WPKW/s1600/1966+Podul+Hasdeu+1966.jpg",
+   "url_pagina": "https://ouatib.blogspot.com/2020/01/podurile-dambovitei-un-scurt-istoric_21.html",
+   "descriere": "Podul în 1966, vedere colorată",
+   "autor": "",
+   "an": "1966",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Clădirea mare de lângă pod",
+    "in_fotografie": "La un capăt stă o clădire de colț cu cinci niveluri, colț rotunjit și ferestre arcuite.",
+    "in_randare": "La capete sunt doar case mici; clădirea nu apare în cadru. Trebuie verificat pe plan.",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1_NRvK5RYaRx4lDsJL7X_jtp115RMFvwvME_MWgccfFy8G7H3Gv0kurSDeni4DXD1BpFKETajDdor-XjKM8AEEz-WRY4rrlcR1GCyDn6hBROf5BVFhWWv7XcYJcKTuqbYwNN5cVZUhCSQ/s1600/1956+Podul+Hasdeu+22.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Arborii de pe chei",
+    "in_fotografie": "Șiruri dese de arbori pe ambele maluri.",
+    "in_randare": "Aproape fără arbori lângă pod.",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNw1o7nfCJl1qeIxuGTUGE2NPYIljN3mpUmvNw1BCtLgrDTr-EclSEPgf7ZvCVLjvQD2lnX1TkbFawZPl1pqpMzqFxgZJqbgUrffQ4w0wMWKpJogLXcx85EmkU-0z73wZOnHZG_3J6WPKW/s1600/1966+Podul+Hasdeu+1966.jpg"
+   }
+  ]
+ }
+}

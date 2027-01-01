@@ -1,0 +1,131 @@
+{
+ "id": "unirea",
+ "nume": "Magazinul Unirea",
+ "rezumat": "Marele magazin universal din Piața Unirii, deschis în 1976 și extins în anii 1980. Funcționează și azi.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Proiectul i-a fost încredințat în 1975 arhitectului Gheorghe Leahu. Numele de lucru era „Magazinul Universal Central”. A fost deschis la 2 septembrie 1976, în prezența lui Ceaușescu. Prima formă avea fațade de beton și sticlă și era cel mai mare magazin universal din Capitală.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Clădirea nu exista în interbelic. Zona era ocupată de halele din piață.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În anii 1980 s-au adăugat două corpuri, spre Călărași și spre bulevardul Unirii. Wikipedia datează extinderea în 1989. În anii 1990 a devenit centru comercial.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Magazinul nu a fost demolat. Înaintea lui, în jur, erau halele pieței.",
+   "surse": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Funcționează ca Unirea Shopping Center. Fațadele au fost modificate în mare parte și poartă reclame mari.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1975-1976",
+  "arhitect": "Gheorghe Leahu",
+  "ctitor_sau_comanditar": "statul",
+  "proprietar_interbelic": "",
+  "adresa": "Piața Unirii",
+  "an_demolare": "",
+  "azi_pe_loc": "Unirea Shopping Center"
+ },
+ "contradictii": [
+  "Extinderea: „anii 1980” (bucharest.ro) sau 1989 (Wikipedia)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Unirea Shopping Center, a mirror of a changing Bucharest",
+   "autor": "",
+   "an": "",
+   "url": "https://www.bucharest.ro/articles/unirea-shopping-center-a-mirror-of-a-changing-bucharest-322",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Unirea Shopping Center",
+   "autor": "",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Unirea_Shopping_Center",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Hala Unirii",
+   "autor": "",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/12/hala-unirii/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/6/61/RO_B_Magazinul_Unirea_communism_1.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:RO_B_Magazinul_Unirea_communism_1.jpg",
+   "descriere": "Magazinul Unirea în perioada comunistă, cu piața în față",
+   "autor": "necunoscut",
+   "an": "anii 1970-1980 (data din fișier este a încărcării)",
+   "licenta": "Public domain",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Ritmul fațadei este inversat",
+    "in_fotografie": "Travei verticale: pereți-cortină înalți de sticlă, despărțiți de pilaștri albi pe toată înălțimea.",
+    "in_randare": "Șase benzi orizontale de ferestre, despărțite de fâșii de aluminiu.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/61/RO_B_Magazinul_Unirea_communism_1.jpg"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Volumetria",
+    "in_fotografie": "Volum în trepte: un corp mai înalt spre colț, retrageri, acoperiș cu etaje tehnice și o atică lată deasupra vitrajelor.",
+    "in_randare": "Un singur paralelipiped cu aceeași înălțime peste tot.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/61/RO_B_Magazinul_Unirea_communism_1.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Firmele",
+    "in_fotografie": "Emblema „U” pe verticală la colțuri și în vârf; literele „UNIREA” deasupra copertinei de la parter.",
+    "in_randare": "Un panou negru mare pe acoperiș cu „UNIREA” în roșu.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/61/RO_B_Magazinul_Unirea_communism_1.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Parterul",
+    "in_fotografie": "Copertină ieșită pe stâlpi groși, cu intrări retrase și vitrine.",
+    "in_randare": "Șir de stâlpi subțiri și vitrine identice, fără copertină.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/61/RO_B_Magazinul_Unirea_communism_1.jpg"
+   }
+  ]
+ }
+}

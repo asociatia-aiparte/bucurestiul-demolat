@@ -1,0 +1,159 @@
+{
+ "id": "balasa",
+ "nume": "Biserica Domnița Bălașa",
+ "rezumat": "Biserica Așezămintelor Brâncovenești, ridicată în forma actuală în 1881-1885. Există și azi.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Pe loc au stat mai multe biserici. Domnița Bălașa Brâncoveanu și soțul ei, banul Manolache Rangabe, au ridicat-o pe prima în 1743-1744. A urmat a doua în 1750-1751. După cutremurul din 1838 s-a clădit una neogotică, cu Safta Brâncoveanu ca ctitoră. Biserica de azi a fost zidită în 1881-1885. Wikipedia îl numește arhitect pe Alexandru Orăscu, ajutat de Carol Benesch și Friedrich Hartmann. Regele Carol I și regina Elisabeta au fost la punerea pietrei de temelie, în 14 iunie 1881. Slujba de sfințire a avut loc în septembrie 1885.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Biserica făcea parte din Așezămintele Brâncovenești, alături de spital și azil.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În biserică sunt mormintele Domniței Bălașa și al Zoiței Brâncoveanu, soția domnitorului Gheorghe Bibescu. În ansamblu s-au ridicat monumente Bălașei (1881) și Zoei Bibescu (1892) și statuia „Întristarea” a lui Ion Georgescu (1884).",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Cutremurul din 1940 și schimbarea cursului Dâmboviței au afectat clădirea. Patriarhul Justinian a condus o restaurare amplă în 1959-1962.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Biserica nu a fost demolată. Când spitalul a dispărut, în anii 1980, ea a rămas singura clădire importantă a ansamblului.",
+   "surse": [
+    "s2",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "A fost resfințită în 1994. O restaurare a avut loc în 2018-2022. Este monument istoric.",
+   "surse": [
+    "s3"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1881-1885",
+  "arhitect": "Alexandru Orăscu, cu Carol Benesch și Friedrich Hartmann",
+  "ctitor_sau_comanditar": "Așezămintele Brâncovenești; mitropolitul Calinic Miclescu a condus proiectul",
+  "proprietar_interbelic": "Așezămintele Brâncovenești",
+  "adresa": "lângă Piața Unirii",
+  "an_demolare": "",
+  "azi_pe_loc": "biserica, în funcțiune"
+ },
+ "contradictii": [
+  "Autorii proiectului: blogul numește Benisch, Orăscu și Hartmann; Wikipedia îi dă rolul principal lui Orăscu."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Așezămintele Brâncovenești (octombrie 2015)",
+   "autor": "",
+   "an": "2015",
+   "url": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Spitalul Brâncovenesc. Mărturie peste veacuri a filantropiei creștine",
+   "autor": "Alin Lupu",
+   "an": "2020",
+   "url": "https://domnitabalasa.ro/wp-content/uploads/2022/05/Spitalul-Brancovenesc-WATERMARK-2-low.pdf",
+   "tip": "carte",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Domnița Bălașa Church",
+   "autor": "",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Domni%C8%9Ba_B%C4%83la%C8%99a_Church",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Demolarea Spitalului Brâncovenesc la ordinul lui Nicolae Ceaușescu",
+   "autor": "Norbert Nemeș",
+   "an": "2025",
+   "url": "https://romania.europalibera.org/a/demolarea-spitalului-brancovenesc-la-ordinul-lui-nicolae-ceausescu-cine-se-incumeta-sa-ridice-blestemul-domnitei-safta-brancoveanu/33581392.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_(34).jpg",
+   "descriere": "Biserica azi, vedere dinspre sud-vest sau vest, cu turlele",
+   "autor": "Neoclassicism Enthusiast",
+   "an": "2023",
+   "licenta": "CC0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/9/90/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2804%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_(04).jpg",
+   "descriere": "Detaliu de intrare și paramentul",
+   "autor": "Neoclassicism Enthusiast",
+   "an": "2023",
+   "licenta": "CC0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-pYWPREabwWDqTxbKbbTTikEhkfRJSMytmz9Uh9tX6pSV8WRznC9bFKhPYkH7RgL6QnFzIfU5P6ZngiGgR7rTA9OrJu-7mJ8_8OEsYCw14kdZNzHadndp6X-LFVhycQ0gH0q0a-b6pyhs/s1600/23.P4270008.JPG",
+   "url_pagina": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "descriere": "Carte poștală veche: fațada cu pridvorul și cinci turle",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Culorile paramentului",
+    "in_fotografie": "Piatră crem cu dungi subțiri de cărămidă roșiatică, unele în zigzag.",
+    "in_randare": "Portocaliu și roșu intens, cu dungi late și uniforme.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Pridvorul e simplificat",
+    "in_fotografie": "Capiteluri pictate, colonete canelate, chenare verzi și aurii ornamentate peste arce și aripi laterale mai mici.",
+    "in_randare": "Trei arce albe cu margine albastră, pe patru coloane simple.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Cornișele și ferestrele laterale",
+    "in_fotografie": "Friză de arcaturi mici și ferestre înalte geminate, încadrate de arce de cărămidă.",
+    "in_randare": "Detaliile laterale sunt mult mai sumare.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exterior_of_the_Domni%C8%9Ba_B%C4%83la%C8%99a_Church_in_Bucharest_%2834%29.jpg"
+   }
+  ]
+ }
+}

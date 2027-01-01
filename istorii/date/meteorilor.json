@@ -1,0 +1,113 @@
+{
+ "id": "meteorilor",
+ "nume": "Strada Meteorilor",
+ "rezumat": "Stradă în pantă din cartierul Uranus, cu case mici, garduri înalte și o casă cu turn. A dispărut în demolări.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Era o stradă din Uranus pe care casele mici stăteau lângă clădiri cu etaj. Fotografiile arată o pantă vizibilă, garduri înalte de scânduri și tablă și mulți copaci. De sus se vedeau turlele bisericii Sfântul Nicolae Vlădică din Prund. Se mai știu casele de la numerele 35, 37, 43 și 61.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Strada se află pe lista străzilor dispărute din Uranus. Într-una dintre fotografii se vede deja un buldozer printre moloz. Data exactă nu apare în surse.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit când a fost deschisă strada, cine a construit casele și ce era aici în interbelic.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "strada Meteorilor, cartierul Uranus",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Uranus, tur de orizont",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2013",
+   "url": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Casele Bucureștilor (XXXVII): dispărute la demolări",
+   "autor": "dr. Alexandru Popescu",
+   "an": "",
+   "url": "https://www.zf.ro/ziarul-de-duminica/casele-bucurestilor-xxxvii-disparute-v-la-demolari-uranus-izvor-si-altele-de-dr-alexandru-popescu-15268404",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-z-foto-09.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "descriere": "Strada văzută de sus.",
+   "autor": "fotografie de familie publicată în articol",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-11.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "descriere": "Strada văzută de jos, cu buldozer.",
+   "autor": "fotografie de familie publicată în articol",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Gardurile",
+    "in_fotografie": "Garduri înalte de scânduri și tablă.",
+    "in_randare": "Garduri de zidărie și fier.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-z-foto-09.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Copacii",
+    "in_fotografie": "Castani și alți copaci mari peste garduri.",
+    "in_randare": "Strada nu are aproape niciun copac.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-z-foto-09.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Panta străzii",
+    "in_fotografie": "Stradă în pantă pronunțată.",
+    "in_randare": "Carosabilul pare aproape orizontal.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-z-foto-09.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Îmbrăcămintea străzii",
+    "in_fotografie": "Suprafață deschisă, prăfuită, cu borduri rupte (în timpul demolărilor).",
+    "in_randare": "Pavaj regulat de piatră.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-11.jpg"
+   }
+  ]
+ }
+}

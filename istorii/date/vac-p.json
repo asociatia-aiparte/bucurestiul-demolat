@@ -1,0 +1,151 @@
+{
+ "id": "vac-p",
+ "nume": "Paraclisul de la Văcărești",
+ "rezumat": "Capela Sfântul Nicolae din axul incintei, cu loggie la etaj și fronton. A dispărut odată cu mănăstirea.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Constantin Mavrocordat a adăugat paraclisul și o incintă mai mică, terminate în 1736. Paraclisul, închinat Sfântului Nicolae, a fost sfințit la 18 februarie 1739.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În vremea închisorii, arcadele au fost zidite și s-au adăugat clădiri noi. O fotografie din 1902 arată galeriile cu adaosuri de lemn și un foișor de fântână în fața paraclisului. Foișorul paraclisului a fost restaurat parțial în 1973-1977.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Ansamblul a fost demolat în etape între 1984 și 1987. La 2 decembrie 1984, soții Ceaușescu au vizitat locul cu patriarhul Iustin. Wikipedia spune că patriarhul a refuzat să se mute acolo înaintea renovării complete, iar apoi s-a ordonat demolarea. Din picturile paraclisului nu s-a putut salva nimic.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit numele meșterilor.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1736 (sfințit în 1739)",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Constantin Mavrocordat",
+  "proprietar_interbelic": "statul (închisoare)",
+  "adresa": "incinta Mănăstirii Văcărești",
+  "an_demolare": "1984-1987",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Anul 1736 este dat pentru terminare, iar 1739 pentru sfințire."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Vacaresti Monastery, a wasted treasure",
+   "autor": "Alexandru Panaitescu, Revista Arhitectura",
+   "an": "2018",
+   "url": "https://arhitectura-1906.ro/en/2018/06/vacaresti-monastery-a-wasted-treasure/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Văcărești Monastery",
+   "autor": "Wikipedia (en)",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/V%C4%83c%C4%83re%C8%99ti_Monastery",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Biserica Văcărești, fotografie din 1902",
+   "autor": "Wikimedia Commons",
+   "an": "1902",
+   "url": "https://commons.wikimedia.org/wiki/File:Biserica_Vacaresti.jpg",
+   "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Incinta mănăstirii înaintea demolării",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/manastirea-vacaresti/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1293.html",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/8/81/Biserica_Vacaresti.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Biserica_Vacaresti.jpg",
+   "descriere": "Paraclisul dinspre curte, cu foișorul fântânii.",
+   "autor": "autor necunoscut",
+   "an": "1902",
+   "licenta": "domeniu public",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/18/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1295.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/manastirea-vacaresti/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1293.html",
+   "descriere": "Loggia, frontonul și galeriile cu arcade polilobate.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "anii 1980",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/6/64/Coridorul_paraclisului_de_la_Manastirea_Vacaresti.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Coridorul_paraclisului_de_la_Manastirea_Vacaresti.jpg",
+   "descriere": "Coridorul paraclisului, coloane cu solzi.",
+   "autor": "autor necunoscut",
+   "an": "1906",
+   "licenta": "domeniu public",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Arcadele galeriei de la etaj",
+    "in_fotografie": "Arce polilobate (în trei lobi, cu acoladă), cu arhivolte profilate, pe tot șirul galeriei.",
+    "in_randare": "Arce simple, turtite, fără lobi, pe toate aripile curții.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/18/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1295.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Vârful turlei",
+    "in_fotografie": "Acoperiș mic bulbat, cu lanternă și cruce.",
+    "in_randare": "Fleșă conică înaltă, netedă.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/81/Biserica_Vacaresti.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Poziția foișorului de fântână",
+    "in_fotografie": "Foișorul stă chiar în fața paraclisului, în ax.",
+    "in_randare": "Foișorul apare mult lateral, în prim-planul din stânga (poate fi efect de perspectivă).",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/81/Biserica_Vacaresti.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Coloanele coridorului paraclisului",
+    "in_fotografie": "Coloane cu fus acoperit de solzi sculptați.",
+    "in_randare": "Coloanele galeriei par netede.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/64/Coridorul_paraclisului_de_la_Manastirea_Vacaresti.jpg"
+   }
+  ]
+ }
+}

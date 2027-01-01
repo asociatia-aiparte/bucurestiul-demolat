@@ -1,0 +1,67 @@
+{
+ "id": "cot-turn",
+ "nume": "Turnul-clopotniță de la Cotroceni",
+ "rezumat": "Clopotnița ansamblului Mănăstirii Cotroceni, despre care am găsit puține date și nicio fotografie.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Turnul purta o pisanie cu stemă, care consemna începerea zidirii mănăstirii la 26 mai 1679.",
+   "surse": [
+    "ds"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "O sursă spune că turnul-clopotniță era pe latura de sud a ansamblului, lângă un al doilea rând de chilii.",
+   "surse": [
+    "co"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit fotografii ale turnului, data dispariției lui sau cum arăta. Forma din model rămâne presupusă.",
+   "surse": [
+    "co",
+    "ds"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "latura de sud a ansamblului Cotroceni",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "De verificat în model: sursa pune clopotnița pe latura de sud."
+ ],
+ "surse": [
+  {
+   "id": "co",
+   "titlu": "Mănăstirea Cotroceni",
+   "autor": "CrestinOrtodox",
+   "an": "",
+   "url": "https://www.crestinortodox.ro/biserici-manastiri/manastirea-cotroceni-121050.html",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "ds",
+   "titlu": "Mănăstirea Cotroceni, istoria zbuciumată a unei ctitorii domnești",
+   "autor": "Dosare Secrete",
+   "an": "",
+   "url": "https://dosaresecrete.ro/manastirea-cotroceni-istoria-zbuciumata-a-unei-ctitorii-domnesti/",
+   "tip": "articol",
+   "citita": true
+  }
+ ],
+ "imagini": [],
+ "verificare": {
+  "imagini_comparate": 0,
+  "concluzie": "nu s-a putut verifica",
+  "diferente": []
+ }
+}

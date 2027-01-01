@@ -1,0 +1,113 @@
+{
+ "id": "mos-petrila",
+ "nume": "Restaurantul „Petrila”",
+ "rezumat": "Local de colț cu un singur nivel, la intersecția cu strada Făinari. A fost demolat odată cu clădirile din stânga lui.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul construcției sau arhitectul.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Restaurantul stătea la intersecția cu strada Făinari. Fotografia arată o casă joasă cu colț tăiat, cornișă decorată, acoperiș de tablă cu lucarnă și firme cu mențiunea local familial.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Localul și clădirile din stânga lui au fost dărâmate. După cutremurul din 1977, strada veche a primit ordin de lărgire. Dărâmările au început dinspre Bucur Obor și au înaintat spre bulevardul Republicii. S-au încheiat spre sfârșitul anului 1982.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În vara anului 1982, arhitectul Peter Derer a recuperat detalii de fațadă și de interior din case demolate pe Calea Moșilor și în Uranus. Fotograful Dan Vartanian a surprins strada înainte și după dărâmare. Sursa nu spune dacă vreun detaliu salvat provine din această clădire.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm de când funcționa localul, cine a fost Petrila și cine era proprietar în interbelic.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Moșilor, colț cu strada Făinari",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hoinar pe vechea Cale a Moșilor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Moșilor, septembrie 1982",
+   "autor": "G. Graur",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/05/calea-mosilor-septembrie-1982/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "București desfigurat, episodul 3",
+   "autor": "Europa Liberă",
+   "an": "",
+   "url": "https://romania.rferl.org/a/bucuresti-desfigurat-episod-trei/33030505.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-04-e1297798762927.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Intersecția Făinari cu localul Petrila",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește acoperișul vizibil cu lucarnă",
+    "in_fotografie": "Acoperiș de tablă în pantă, cu o lucarnă deasupra intrării",
+    "in_randare": "Acoperiș care nu se vede, fără lucarnă",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-04-e1297798762927.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Firma și intrarea",
+    "in_fotografie": "LOCAL FAMILIAL deasupra numelui; ușă dublă în zid, pe colț",
+    "in_randare": "Doar PETRILA; vitrină mare pe colț",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-04-e1297798762927.jpg"
+   }
+  ]
+ }
+}

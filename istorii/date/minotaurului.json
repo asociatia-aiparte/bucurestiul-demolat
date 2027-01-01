@@ -1,0 +1,104 @@
+{
+ "id": "minotaurului",
+ "nume": "Casa de pe Minotaurului 34",
+ "rezumat": "Casă galbenă cu streașină lată de lemn, fotografiată în 1982. A dispărut în demolările din Uranus.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Fotografia din 1982 arată o casă galbenă cu colțurile marcate de pilaștri și ferestre încadrate de cornișe. Avea streașină cu console, coșuri de zidărie și ferestre de demisol. Alături, la nr. 36, era o casă galbenă pe care articolul o numește barocă. Spre strada Antim erau case modeste.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Strada Minotaurului apare printre străzile dispărute din Uranus. Data demolării casei nu apare în surse.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției, arhitectul sau proprietarii.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "strada Minotaurului nr. 34",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Uranus, tur de orizont",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2013",
+   "url": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Casele Bucureștilor (XXXVII): dispărute la demolări",
+   "autor": "dr. Alexandru Popescu",
+   "an": "",
+   "url": "https://www.zf.ro/ziarul-de-duminica/casele-bucurestilor-xxxvii-disparute-v-la-demolari-uranus-izvor-si-altele-de-dr-alexandru-popescu-15268404",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "descriere": "Casa de la nr. 34 și casa vecină.",
+   "autor": "fotografie de familie publicată în articol",
+   "an": "1982",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Forma acoperișului",
+    "in_fotografie": "Acoperiș scund în mai multe ape, din tablă, cu două coșuri.",
+    "in_randare": "Placă înclinată într-o singură apă, ca un șopron.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Fereastra de pe latura laterală",
+    "in_fotografie": "Latura din stânga are o fereastră înaltă încadrată.",
+    "in_randare": "Latura din stânga este un perete orb.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Streașina cu console",
+    "in_fotografie": "Console de lemn pe ambele laturi vizibile.",
+    "in_randare": "Console doar pe fața cu fereastră.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Ferestrele de demisol",
+    "in_fotografie": "Ferestruică de demisol la bază, în stânga.",
+    "in_randare": "Lipsește.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-08.jpg"
+   }
+  ]
+ }
+}

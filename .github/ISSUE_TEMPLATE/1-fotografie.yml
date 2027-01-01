@@ -1,0 +1,36 @@
+name: Am o fotografie sau o amintire
+description: Ne ajuți să refacem mai bine o clădire sau o stradă
+title: "[fotografie] "
+labels: [fotografie]
+body:
+  - type: markdown
+    attributes:
+      value: Tot ce scrii aici este public. Pentru fotografii pe care nu vrei să le faci publice, scrie la contact@aiparte.ro
+  - type: input
+    id: loc
+    attributes: {label: Ce clădire sau stradă arată, placeholder: "de exemplu: Izvor, colț cu Mihai Vodă"}
+    validations: {required: true}
+  - type: input
+    id: an
+    attributes: {label: Când a fost făcută, description: Anul sau perioada. Scrie „nu știu” dacă nu ești sigur}
+    validations: {required: true}
+  - type: textarea
+    id: detalii
+    attributes: {label: Ce se vede sau ce îți amintești, description: "Poți trage aici fotografia, doar dacă este a ta"}
+    validations: {required: true}
+  - type: input
+    id: legatura
+    attributes: {label: "Dacă a fost publicată deja, adresa paginii"}
+  - type: dropdown
+    id: drepturi
+    attributes:
+      label: Cum o putem folosi
+      options:
+        - Este a mea și poate fi publicată sub CC BY-SA 4.0, cu numele meu
+        - Este a mea, doar pentru verificare, fără publicare
+        - Este a altcuiva, trimit doar legătura
+        - Nu trimit fotografie, doar o amintire
+    validations: {required: true}
+  - type: input
+    id: nume
+    attributes: {label: "Numele care să apară lângă ea, dacă vrei"}

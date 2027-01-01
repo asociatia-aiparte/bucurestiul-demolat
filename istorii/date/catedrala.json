@@ -1,0 +1,139 @@
+{
+ "id": "catedrala",
+ "nume": "Catedrala Patriarhală",
+ "rezumat": "Biserica ridicată între 1654 și 1658 de Constantin Șerban și doamna Bălașa pe Dealul Mitropoliei. Din 1925 este catedrală patriarhală.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Domnul Constantin Șerban și soția lui, Bălașa, au ctitorit biserica între 1654 și 1658. A fost sfințită în 1658. Numele meșterului nu s-a păstrat. Lucrările au fost supravegheate de logofătul Radu Dudescu și de Gheorghe Sufariu. Modelul a fost biserica mănăstirii Curtea de Argeș.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Din 1668 a fost catedrală mitropolitană, iar din 1925 patriarhală. A trecut prin restaurări în 1792-1799, 1834-1839, 1850, 1886 și 1932-1935. Restaurarea din 1960-1962, cu arhitectul Paul E. Miclescu, i-a redat forma veche. În 2008 s-au adăugat icoanele în mozaic din registrul de sus al pridvorului.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Era biserica Mitropoliei și apoi a Patriarhiei. Pictura exterioară neobizantină a pridvorului e semnată de Dimitrie Belizarie.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Aici se află moaștele Sfântului Dimitrie cel Nou, aduse din Bulgaria în 1774.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Catedrala nu a fost demolată.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Este catedrala Patriarhiei, în ansamblul patriarhal, monument istoric.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1654-1658",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Constantin Șerban și Bălașa",
+  "proprietar_interbelic": "Mitropolia și Patriarhia",
+  "adresa": "Aleea Dealul Mitropoliei 21",
+  "an_demolare": "",
+  "azi_pe_loc": "catedrala"
+ },
+ "contradictii": [
+  "Datele construcției: 1654-1658 (Wikipedia RO), 1655-1659 (Wikipedia EN, pagina catedralei); descrierea noastră spune 1656-1658.",
+  "Pictura lui Belizarie: 1923 (Wikipedia EN) sau 1932-1935 (Patriarhia).",
+  "Mozaicurile sunt din 2008, deci modelul nu arată exact forma de după 1960-1962."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Catedrala Patriarhală din București",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://ro.wikipedia.org/wiki/Catedrala_Patriarhal%C4%83_din_Bucure%C8%99ti",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Patriarchal Cathedral",
+   "autor": "Patriarhia Română",
+   "an": "",
+   "url": "https://patriarhia.ro/en/the-patriarch/the-patriarchal-ensemble/patriarchal-cathedral/",
+   "tip": "oficial",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Romanian Patriarchal Cathedral",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Romanian_Patriarchal_Cathedral",
+   "tip": "enciclopedie",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Catedrala_Patriarhal%C4%83_2009.jpg",
+   "descriere": "Fațada cu pridvorul, din față",
+   "autor": "Pudelek",
+   "an": "2009",
+   "licenta": "domeniu public",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Pridvorul are prea multe arcade",
+    "in_fotografie": "Șapte arcade pe latura din față",
+    "in_randare": "Nouă arcade, cu opt coloane libere",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Turlele sunt prea scunde și prea simple",
+    "in_fotografie": "Trei turle înalte, vizibile din față, cu multe nișe și ferestre înguste, cruci mari lucrate",
+    "in_randare": "Turle mai scunde, octogonale, cu puține ferestre; din față se văd în principal două",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Lipsesc calotele metalice de pe acoperișul pridvorului",
+    "in_fotografie": "Trei cupole joase de tablă deasupra cornișei",
+    "in_randare": "Acoperiș fără calote în față",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Lipsesc treptele late din fața intrării",
+    "in_fotografie": "Trepte semicirculare și porțițe de fier între coloane",
+    "in_randare": "Pridvorul stă direct pe pavaj",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/be/Catedrala_Patriarhal%C4%83_2009.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "id": "vac-m",
+ "nume": "Biserica Mănăstirii Văcărești",
+ "rezumat": "Biserica Sfânta Treime, centrul celui mai mare ansamblu mănăstiresc brâncovenesc din București. Demolată în decembrie 1986.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nicolae Mavrocordat a început ansamblul în 1716, pe dealul Văcărești. Biserica, cu hramul Sfânta Treime, a fost sfințită în 1724. Stilul este brâncovenesc, cu influențe baroce.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În interior erau circa 2.500 de metri pătrați de pictură. O turlă s-a prăbușit în 1802 și a fost refăcută din lemn. Din 1865 incinta a devenit închisoare. Închisoarea a fost evacuată în 1973, iar restaurarea a început în anii următori.",
+   "surse": [
+    "s1",
+    "s3",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "În interbelic, ansamblul era al statului, care îl confiscase în 1864 și îl folosea ca închisoare. Aici au trecut, în diferite epoci, Tudor Arghezi, Ioan Slavici și Nicolae Ceaușescu.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Nicolae Mavrocordat a murit de ciumă în 1730 și a fost îngropat în această biserică.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Ansamblul a fost demolat în etape între 1984 și 1987. La 2 decembrie 1984, soții Ceaușescu au vizitat locul cu patriarhul Iustin. Wikipedia spune că patriarhul a refuzat să se mute acolo înaintea renovării complete, iar apoi s-a ordonat demolarea. Intelectuali precum Constantin Noica, Geo Bogza, Mihail Șora și Dinu C. Giurescu au semnat un memoriu de salvare. O echipă condusă de Dan Mohanu a desprins numai circa 5% din picturi. Biserica a căzut între 11 și 15 decembrie 1986.",
+   "surse": [
+    "s2",
+    "s1",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Fragmente de frescă au ajuns la Muzeul Național de Artă și la alte instituții. După demolare s-a început un complex al Ministerului Justiției, abandonat în 1990.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1716-1724",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Nicolae Mavrocordat",
+  "proprietar_interbelic": "statul (închisoare)",
+  "adresa": "Calea Văcărești nr. 391",
+  "an_demolare": "1986",
+  "azi_pe_loc": "zona centrului comercial Sun Plaza"
+ },
+ "contradictii": [
+  "Demolarea ansamblului: ianuarie 1985 - decembrie 1986 (Arhitectura), toamna 1985 - 1987 (Wikipedia), anexe din 12 decembrie 1984 (Marius Comper).",
+  "Restaurarea din anii 1970 este atribuită echipei Lianei Bilciurescu (Wikipedia) sau proiectului condus de Niels Auner (Arhitectura)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Vacaresti Monastery, a wasted treasure",
+   "autor": "Alexandru Panaitescu, Revista Arhitectura",
+   "an": "2018",
+   "url": "https://arhitectura-1906.ro/en/2018/06/vacaresti-monastery-a-wasted-treasure/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Văcărești Monastery",
+   "autor": "Wikipedia (en)",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/V%C4%83c%C4%83re%C8%99ti_Monastery",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Văcărești Prison",
+   "autor": "Wikipedia (en)",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/V%C4%83c%C4%83re%C8%99ti_Prison",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Bisericile Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Biserica mănăstirii în timpul demolării",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/manastirea-vacaresti/biserica-manastirii-vacaresti-din-bucuresti-in-timpul-demolarii-1285.html",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Antoniu_-_l%27Eglise_Vacaresti.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Antoniu_-_l%27Eglise_Vacaresti.jpg",
+   "descriere": "Fațada principală, frontal.",
+   "autor": "autor necunoscut",
+   "an": "1901-1904",
+   "licenta": "domeniu public",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/25/Biserica_Manastirii_Vacaresti.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Biserica_Manastirii_Vacaresti.jpg",
+   "descriere": "Vedere dinspre altar, cu toate turlele.",
+   "autor": "autor necunoscut",
+   "an": "1906",
+   "licenta": "domeniu public",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/18/biserica-manastirii-vacaresti-din-bucuresti-in-timpul-demolarii-1287.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/manastirea-vacaresti/biserica-manastirii-vacaresti-din-bucuresti-in-timpul-demolarii-1285.html",
+   "descriere": "Latura lungă în timpul demolării.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "anii 1980",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Acoperișul turlelor din față",
+    "in_fotografie": "Turlele au deasupra cornișei câte o calotă, cu cruce susținută de tiranți.",
+    "in_randare": "Turlele se termină plat, fără calotă vizibilă.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Antoniu_-_l%27Eglise_Vacaresti.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Turla mare de pe naos",
+    "in_fotografie": "O turlă mult mai înaltă, în două registre, cu coronament dantelat; o turlă se vede și între cele două din față.",
+    "in_randare": "Din unghiul randării apar numai două turle egale. Turla mare poate fi ascunsă; trebuie verificat în model.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/2/25/Biserica_Manastirii_Vacaresti.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Soclul pridvorului",
+    "in_fotografie": "Pridvorul este aproape la nivelul curții.",
+    "in_randare": "Platformă înaltă, bine conturată.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Antoniu_-_l%27Eglise_Vacaresti.jpg"
+   }
+  ]
+ }
+}

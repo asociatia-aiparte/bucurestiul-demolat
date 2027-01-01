@@ -1,0 +1,108 @@
+{
+ "id": "gri-roma",
+ "nume": "Hotelul Roma și cinema Diana",
+ "rezumat": "Hotel de lângă Gara de Nord, la Calea Griviței 110, cu un mic cinematograf în aceeași clădire. Clădirea a dispărut, la o dată pe care nu am găsit-o.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Anul construcției și arhitectul nu se cunosc din sursa citită. Hotelul apare în anuarul Socec pe 1923-1924.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Hotelul era ținut de Stutzer Ghedale. Firma lui se întindea și pe clădirea vecină, de la numărul 108. Se adresa călătorilor din zona gării.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În clădire funcționa Cinema Roma, cu unele întreruperi. Din decembrie 1934 s-a numit Diana, până în iunie 1948. Avea cam 150 de locuri și vreo zece bănci. Închiderea e legată de naționalizare. În anii 1950 s-a discutat redeschiderea, fără rezultat. În anii 1960 sala era clubul muncitorilor unei întreprinderi de construcții-montaj.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Hotelul se recunoștea după trei cercuri decorative de pe fațadă.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Sursa spune că hotelul și cinematograful au dispărut, fără dată sau detalii.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit cine deținea clădirea, când a fost demolată și cum arăta întreaga fațadă.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "Stutzer Ghedale (exploatant al hotelului)",
+  "adresa": "Calea Griviței 110",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Fotografia folosită de sursă pare colorizată și redimensionată digital; textele mici nu sunt de încredere."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hotel Roma, cinema Diana and the ladies of the boulevard",
+   "autor": "Andreea Bisinicu",
+   "an": "2026",
+   "url": "https://www.bucharest.ro/articles/hotel-roma-cinema-diana-and-the-ladies-of-the-boulevard-what-calea-grivitei-looked-like-in-interwar-bucharest-1194",
+   "tip": "articol",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucharest.ro/tthumbs/13897/800x600.jpg",
+   "url_pagina": "https://www.bucharest.ro/articles/hotel-roma-cinema-diana-and-the-ladies-of-the-boulevard-what-calea-grivitei-looked-like-in-interwar-bucharest-1194",
+   "descriere": "Firmele Hotel Roma pe Calea Griviței, anii 1920",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Clădirea din model pare mult mai înaltă decât cea cu firmele hotelului",
+    "in_fotografie": "Casă joasă, parter și un etaj scund cu o ferestruică, cornișă imediat deasupra firmelor (dacă aceasta e clădirea hotelului)",
+    "in_randare": "Bloc cu parter și două etaje, patru axe de ferestre",
+    "imagine": "https://www.bucharest.ro/tthumbs/13897/800x600.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Firma verticală e un panou roșu gol",
+    "in_fotografie": "Firmă verticală albă cu litere roșii „HOTEL ROMA” și text despre camere și baie",
+    "in_randare": "Dreptunghi roșu fără litere",
+    "imagine": "https://www.bucharest.ro/tthumbs/13897/800x600.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește aglomerația de firme",
+    "in_fotografie": "Fațada e acoperită de firme suprapuse, plus marchize albe",
+    "in_randare": "Două firme mici și marchize în dungi",
+    "imagine": "https://www.bucharest.ro/tthumbs/13897/800x600.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "arhitectura",
+ "nume": "Institutul de Arhitectură „Ion Mincu”",
+ "rezumat": "Palat în stil neoromânesc de pe strada Academiei, ridicat în 1912-1927 după planurile lui Grigore Cerchez. E și azi sediul universității de arhitectură.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Palatul de la numerele 18-20 a fost construit între 1912 și 1927 de arhitectul Grigore Cerchez, în stil neoromânesc, cu influențe brâncovenești. Cerchez studiase la Paris și fusese inginer-șef al Bucureștiului.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Școala de arhitectură e mai veche decât clădirea. Un decret al lui Cuza din 1864 a deschis drumul, iar din 1904 a funcționat Școala Superioară de Arhitectură. Institutul a primit numele lui Ion Mincu după al Doilea Război Mondial.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Clădirea a fost a școlii de arhitectură, devenită academie în 1931 sau 1932. În 1938 academia a intrat în Politehnică, ca facultate.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Balul Arhitecturii, bal mascat de la sfârșitul anului universitar, reia o tradiție studențească.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Nu a fost demolată.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Este Universitatea de Arhitectură și Urbanism „Ion Mincu”, nume purtat din 2000.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1912-1927",
+  "arhitect": "Grigore Cerchez",
+  "ctitor_sau_comanditar": "școala de arhitectură / statul",
+  "proprietar_interbelic": "Academia de Arhitectură, apoi Politehnica",
+  "adresa": "Strada Academiei 18-20",
+  "an_demolare": "",
+  "azi_pe_loc": "Universitatea „Ion Mincu”"
+ },
+ "contradictii": [
+  "Academia de Arhitectură: din 1931 (Wikipedia) sau 1932 (Financiarul).",
+  "Numele Ion Mincu: perioada 1948-1953 (Financiarul) sau 1952 (Wikipedia)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Palatul Institutului de Arhitectură „Ion Mincu”",
+   "autor": "",
+   "an": "",
+   "url": "https://financiarul.ro/actualitate/la-pas-prin-bucuresti-palatul-institutului-de-arhitectura-ion-mincu/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Ion Mincu University of Architecture and Urban Planning",
+   "autor": "",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Ion_Mincu_University_of_Architecture_and_Urban_Planning",
+   "tip": "enciclopedie",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_10.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_10.jpg",
+   "descriere": "Corpul monumental cu portalul de intrare",
+   "autor": "Chainwit",
+   "an": "2023",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_07.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_07.jpg",
+   "descriere": "Turnul, aripa și corpul portalului",
+   "autor": "Chainwit",
+   "an": "2023",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_05.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_05.jpg",
+   "descriere": "Aripa cu cinci arcade",
+   "autor": "Chainwit",
+   "an": "2023",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Corpul de intrare monumental lipsește din randare (de verificat în model)",
+    "in_fotografie": "Corp înalt ieșit, cu portal uriaș în arhivolte, loggii suprapuse, inscripție și acoperiș cu streașină foarte lată.",
+    "in_randare": "Se văd doar aripa cu arcade și capete plate cu ferestre pereche; portalul nu apare.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_10.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Turnul de capăt",
+    "in_fotografie": "Turn îngust, mai înalt decât aripa, cu foișor și acoperiș piramidal.",
+    "in_randare": "În cadru apare doar un colț de foișor tăiat, fără silueta turnului.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_07.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Decorația și ferestrele",
+    "in_fotografie": "Piatră bogat sculptată, brâuri, medalioane; ferestre cu tâmplărie și menouri.",
+    "in_randare": "Pereți aproape netezi și goluri negre uniforme.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bucure%C8%99ti_-_Universitatea_de_Arhitectur%C4%83_%282023%29_-_img_05.jpg"
+   }
+  ]
+ }
+}

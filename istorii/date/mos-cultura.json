@@ -1,0 +1,120 @@
+{
+ "id": "mos-cultura",
+ "nume": "Casa de Cultură a sectorului 3",
+ "rezumat": "Clădire cu fațadă în trepte, folosită ca Casă de Cultură a sectorului 3. A fost demolată complet.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul, arhitectul sau destinația inițială. Autorul articolului o apropie ca stil de Primăria Albastră de pe Calea Rahovei.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Stătea pe latura de est, chiar înainte de strada Vaselor. La data fotografiei era Casa de Cultură a sectorului 3. Se văd un atic în trepte, un chenar de plăci pătrate în jurul intrării, o copertină și câteva trepte.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Clădirea a fost distrusă complet. După cutremurul din 1977, strada veche a primit ordin de lărgire. Dărâmările au început dinspre Bucur Obor și au înaintat spre bulevardul Republicii. S-au încheiat spre sfârșitul anului 1982.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În vara anului 1982, arhitectul Peter Derer a recuperat detalii de fațadă și de interior din case demolate pe Calea Moșilor și în Uranus. Fotograful Dan Vartanian a surprins strada înainte și după dărâmare. Sursa nu spune dacă vreun detaliu salvat provine din această clădire.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm ce a adăpostit în interbelic, cine era proprietar și data exactă a demolării.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Moșilor, latura de est, înainte de strada Vaselor",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hoinar pe vechea Cale a Moșilor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Moșilor, septembrie 1982",
+   "autor": "G. Graur",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/05/calea-mosilor-septembrie-1982/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "București desfigurat, episodul 3",
+   "autor": "Europa Liberă",
+   "an": "",
+   "url": "https://romania.rferl.org/a/bucuresti-desfigurat-episod-trei/33030505.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-06-e1297798844610.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Fațada Casei de Cultură",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Chenarul de plăci aproape nu se vede",
+    "in_fotografie": "Bandă lată de plăci pătrate mai închise, pe trei laturi ale intrării",
+    "in_randare": "Relief de aceeași culoare cu zidul, greu de observat",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-06-e1297798844610.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Copertina este altfel",
+    "in_fotografie": "Copertină subțire cu caroiaj",
+    "in_randare": "Placă groasă de beton",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-06-e1297798844610.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Lipsesc treptele, firma, panourile de afișe și gardul",
+    "in_fotografie": "Trepte la intrare, firma Casa Culturii, panouri în dreapta, gard în stânga",
+    "in_randare": "Niciunul dintre aceste elemente nu se vede",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-06-e1297798844610.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "id": "gri-marna",
+ "nume": "Hotelul Marna",
+ "rezumat": "Hotel art déco interbelic de pe strada Buzești, lipit de fostul cinematograf. A fost demolat în ianuarie 2011.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Hotelul a fost ridicat în interbelic și și-a păstrat numele până la sfârșit. Anul exact, arhitectul și primul proprietar nu apar în sursele citite.",
+   "surse": [
+    "r1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Comparația fotografiilor din 1976 și 2010 arată o fațadă aproape neschimbată. În ultimele decenii hotelul avea o reputație proastă, deși exteriorul arăta încă bine.",
+   "surse": [
+    "r1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Hotelul a fost scos din lista monumentelor în 2010, pentru lărgirea străzii. Un ONG a protestat, iar o instanță suspendase autorizația de demolare. Primăria a obținut avize noi. Ultimele ziduri au căzut într-o sâmbătă din ianuarie 2011.",
+   "surse": [
+    "r1",
+    "hn",
+    "pt"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe loc trece bulevardul dintre Buzești și Berzei, proiectat cu șase benzi și două linii de tramvai.",
+   "surse": [
+    "pt"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit povești documentate despre oaspeți sau proprietari.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "interbelic",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "str. Buzești, lângă colțul cu Calea Griviței",
+  "an_demolare": "2011",
+  "azi_pe_loc": "bulevardul Buzești-Berzei"
+ },
+ "contradictii": [
+  "Fotografia „Hotel Marna” de pe Commons e datată 2012, dar presa anunța demolarea în ianuarie 2011. Data din fișier e probabil greșită."
+ ],
+ "surse": [
+  {
+   "id": "r1",
+   "titlu": "Buzești-Berzei: Recviem (1)",
+   "autor": "",
+   "an": "2010",
+   "url": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "hn",
+   "titlu": "Demolările pentru bulevardul Buzești-Berzei-Uranus",
+   "autor": "HotNews",
+   "an": "",
+   "url": "https://hotnews.ro/?p=578468",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "pt",
+   "titlu": "Începe reconstrucția bulevardului Magheru. Hotelul Marna a fost demolat",
+   "autor": "Știrile ProTV",
+   "an": "2011",
+   "url": "https://stirileprotv.ro/stiri/social/incepe-reconstructia-bulevardului-magheru-hotelul-marna-a-fost-demolat.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Marna_Hotel,_Buzesti_Street,_Bucharest-_a_goner.jpg",
+   "descriere": "Fațada văzută de jos",
+   "autor": "Gabriel",
+   "an": "2010",
+   "licenta": "CC BY 2.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hotel_Marna.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Hotel_Marna.jpg",
+   "descriere": "Hotelul din lateral, cu firmele",
+   "autor": "Sorint",
+   "an": "2012 (dată din fișier)",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește etajul retras de deasupra colonadei",
+    "in_fotografie": "Peste loggia cu coloane mai e un nivel cu ferestre mici între două corpuri rotunjite",
+    "in_randare": "Fațada se oprește la loggie și cornișă",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Piesele de colț de sus arată ca niște vase bombate",
+    "in_fotografie": "Balconașe poligonale închise, cu parapet plin",
+    "in_randare": "Două volume ovoidale mari",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lipsesc firmele",
+    "in_fotografie": "Firmă verticală lungă „HOTEL MARNA” pe fațadă și firmă roșu-albastră sus pe calcan",
+    "in_randare": "O plăcuță mică orizontală la parter",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hotel_Marna.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Ferestrele nu au tăbliile în romburi de sus",
+    "in_fotografie": "Partea superioară a ferestrelor e împărțită în romburi",
+    "in_randare": "Ferestre cu cercevele drepte",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marna_Hotel%2C_Buzesti_Street%2C_Bucharest-_a_goner.jpg"
+   }
+  ]
+ }
+}

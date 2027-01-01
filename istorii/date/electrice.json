@@ -1,0 +1,116 @@
+{
+ "id": "electrice",
+ "nume": "Magazinul „Electrice”, nr. 28",
+ "rezumat": "Clădirea cu cupolă de pe colțul cu strada Asău, fostă Crucea de Piatră. A avut farmacie, apoi magazin de mobilă și, din anii 1970, de radio și televizoare.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Clădirea ocupa colțul dintre Calea Dudești și strada Asău, numită și Crucea de Piatră. Aici a fost farmacia lui Avram Solomon. În anii 1960, la parter erau magazinul de mobilă Solca și biblioteca raională Tudor Vladimirescu. La începutul anilor 1970, locul mobilei a fost luat de radio, televizoare și electrocasnice.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Farmacia a fost distrusă și jefuită de legionari. Proprietarul a declarat o pagubă de 600.000 de lei și se pare că nu și-a mai reluat activitatea. Lângă clădire, pe trotuar, era o cruce de piatră care amintea vechiul nume al cartierului.",
+   "surse": [
+    "m2",
+    "g"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Dan Vartanian a fotografiat clădirea în 1979. Ea a dispărut odată cu frontul vechi al străzii, în anii 1980. Data exactă pentru nr. 28 nu am găsit-o.",
+   "surse": [
+    "m2",
+    "g"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției, arhitectul și proprietarul imobilului.",
+   "surse": [
+    "m2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești nr. 28, colț cu strada Asău",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "m2",
+   "titlu": "Calea Dudești, farmaciile (II)",
+   "autor": "C. D. Mocanu",
+   "an": "2015",
+   "url": "https://www.simplybucharest.ro/?p=32044",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-03-e1297545819437.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Clădirea cu cupolă, firma „Electrice” și vecinul cu turnuleț",
+   "autor": "Dan Vartanian",
+   "an": "1979",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/52.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Aceeași fotografie",
+   "autor": "Dan Vartanian",
+   "an": "1979",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/33.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Plan cu nr. 28",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Vecinul din stânga e simplificat",
+    "in_fotografie": "Casă cu etaj bogat ornamentată, cu balcoane și turn cu giruetă",
+    "in_randare": "Turnuleț cu acoperiș conic pe o fațadă simplă",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-03-e1297545819437.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Frontonul curb de sub ocheiul central e simplificat",
+    "in_fotografie": "Fronton frânt cu ornamente în jurul ocheiului",
+    "in_randare": "Arc simplu, acoperit parțial de stâlp în imagine",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-03-e1297545819437.jpg"
+   }
+  ]
+ }
+}

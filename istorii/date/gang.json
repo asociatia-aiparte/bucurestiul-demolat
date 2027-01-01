@@ -1,0 +1,122 @@
+{
+ "id": "gang",
+ "nume": "Casa cu gang, nr. 15",
+ "rezumat": "Două corpuri legate printr-o galerie și o logie peste gang, cu balcoane de fier. La parter au fost farmacia Rex și magazinul de încălțăminte Pincu Penchas.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Casa era formată din două corpuri unite printr-o galerie și printr-o logie flancată de balcoane de fier forjat. Gangul ducea în curte. De o parte și de alta erau două prăvălii: farmacia Rex, a lui G. Goldstein și Frederic Lauer, și magazinul de încălțăminte Pincu Penchas.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Sursa numește firmele de la parter. Proprietarul casei nu este precizat. Printre locatari era moașa diplomată Rachel Senater.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Între 21 și 24 ianuarie 1941, legionarii au devastat și jefuit cele două prăvălii, ca pe celelalte proprietăți evreiești de pe stradă. Afacerile și-au revenit, apoi au fost doborâte de schimbările de după război.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Casa apare în fotografia lui Dan Vartanian din 1979. A dispărut în demolarea cartierului; data exactă pentru nr. 15 nu am găsit-o.",
+   "surse": [
+    "m2",
+    "g"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției și arhitectul.",
+   "surse": [
+    "m2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești nr. 15",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "m2",
+   "titlu": "Calea Dudești, farmaciile (II)",
+   "autor": "C. D. Mocanu",
+   "an": "2015",
+   "url": "https://www.simplybucharest.ro/?p=32044",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/43.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Casa cu gang, logie și balcoane, cu vecinii din stânga și calcanul din dreapta",
+   "autor": "Dan Vartanian",
+   "an": "1979",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-z-foto-02-e1297546347855.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Aceeași fotografie, în articolul despre cartier",
+   "autor": "Dan Vartanian",
+   "an": "1979",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/33.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Plan cu poziția nr. 15",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește frontul lipit din stânga casei",
+    "in_fotografie": "Casa e lipită de un șir continuu de clădiri cu două etaje, cu balcoane și firme",
+    "in_randare": "În stânga este curte goală cu gard",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/43.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Firma și prăvăliile diferă",
+    "in_fotografie": "Firmă lată peste prăvălia din stânga gangului; în dreapta ușă cu oblon",
+    "in_randare": "Firmă „Încălțăminte” și două vitrine mari cu rafturi",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/43.jpg"
+   }
+  ]
+ }
+}

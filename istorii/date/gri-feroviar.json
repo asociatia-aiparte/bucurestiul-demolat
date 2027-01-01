@@ -1,0 +1,182 @@
+{
+ "id": "gri-feroviar",
+ "nume": "Casa Rădulescu și cinema Feroviar",
+ "rezumat": "Clădire cu cupolă pe colțul Griviței cu Buzești, cu librărie la parter și cinematograf în spate. A fost demolată în iarna 2010-2011.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Un articol din 2010 datează clădirea în anii 1880. Istoricul Nicolae Vatamanu, citat într-o sursă, spune că măcelarul Matache își avea scaunul chiar în acest colț. Arhitectul nu apare în sursele citite.",
+   "surse": [
+    "hnm",
+    "bu"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Clădirea a fost club al liberalilor în interbelic. Sursele o numesc și Casa Rădulescu.",
+   "surse": [
+    "r1",
+    "hn"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În spate s-a adăugat în interbelic un corp pentru sala de cinema. Cinematograful e pomenit ca Marna, Feroviarul sau Grivița. La parter a fost librăria Ion Luca Caragiale, iar alături un atelier foto care vindea poze cu actori. În anii 1970 cupola apare simplificată. După 1989 un incendiu a prăbușit cupola și interiorul.",
+   "surse": [
+    "r1",
+    "zf",
+    "hn"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Cupola apare în aproape toate ilustratele cu strada Buzești. Un scurt moment din 1916 s-a petrecut în zonă: o delegație a orașului a întâlnit trupele germane la Matache Măcelaru.",
+   "surse": [
+    "r1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Monumentul a fost declasat în septembrie 2010, pentru noul bulevard. O instanță suspendase autorizația de demolare. Primăria a obținut avize noi și a dărâmat clădirea între decembrie 2010 și ianuarie 2011.",
+   "surse": [
+    "hn"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit arhitectul și numele complet al proprietarului Rădulescu.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "anii 1880",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "club liberal; numele Casa Rădulescu",
+  "adresa": "colț Calea Griviței cu str. Buzești",
+  "an_demolare": "2010-2011",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Numele cinematografului: Feroviar/Feroviarul, Marna (Platforma Matache) sau Grivița (HotNews)."
+ ],
+ "surse": [
+  {
+   "id": "r1",
+   "titlu": "Buzești-Berzei: Recviem (1)",
+   "autor": "",
+   "an": "2010",
+   "url": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "hn",
+   "titlu": "Demolările pentru bulevardul Buzești-Berzei-Uranus",
+   "autor": "HotNews",
+   "an": "",
+   "url": "https://hotnews.ro/?p=578468",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "zf",
+   "titlu": "Cinema Feroviar",
+   "autor": "Ziarul de Duminică",
+   "an": "",
+   "url": "https://www.zf.ro/ziarul-de-duminica/cinema-feroviar-galerie-foto-8934598",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "hnm",
+   "titlu": "Buldozerele lui Videanu omoară moștenirea lui Matache",
+   "autor": "HotNews",
+   "an": "",
+   "url": "https://hotnews.ro/buldozerele-lui-videanu-omoara-mostenirea-lui-matache-macelarul-886233",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "bu",
+   "titlu": "Piața și Hala Matache",
+   "autor": "Georges Eneas",
+   "an": "2022",
+   "url": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP2NLJCeDI/AAAAAAAAHEk/KUwRx1aDz3I/s1600/feroviar.jpg",
+   "url_pagina": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "descriere": "Colțul cu cupola și librăria, epoca tramvaielor",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP3nfEhKsI/AAAAAAAAHFU/WekupDCyuzk/s1600/10Calea_%2BGrivitei_colt_cu_Str_Buzesti.jpg",
+   "url_pagina": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "descriere": "Cupola în anii 1930",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TPP3xazndxI/AAAAAAAAHFc/I-TsudAe3Ic/s1600/buzesti-grivitei-1900-anii30-prezent.jpg",
+   "url_pagina": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "descriere": "Trei epoci ale colțului",
+   "autor": "",
+   "an": "2009",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP20wlTSKI/AAAAAAAAHE0/sZ_jDdUEIi8/s1600/IMG_2026.jpg",
+   "url_pagina": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "descriere": "Ruina cu fațada lungă, înainte de demolare",
+   "autor": "rezistenta.net",
+   "an": "2010",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 4,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Cupola are altă formă și alt material",
+    "in_fotografie": "Cupolă de învelitoare cu nervuri, cu lucarnă arcuită, lanternă și vârf mare în formă de bulb",
+    "in_randare": "Glob din sticlă închisă cu caroiaj alb, pe un tambur neted",
+    "imagine": "http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP2NLJCeDI/AAAAAAAAHEk/KUwRx1aDz3I/s1600/feroviar.jpg"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Corpul dinspre Griviței și Buzești e mult prea scurt și cu prea puține ferestre",
+    "in_fotografie": "Două aripi lungi cu șiruri dese de ferestre înalte cu frontoane, în jur de zece pe aripă",
+    "in_randare": "Cinci ferestre arcuite rare pe latura din prim-plan",
+    "imagine": "http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP20wlTSKI/AAAAAAAAHE0/sZ_jDdUEIi8/s1600/IMG_2026.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Colțul rotunjit nu are compoziția reală",
+    "in_fotografie": "Trei ferestre mari arcuite pe colț, balcon și un fronton decorativ sub cupolă",
+    "in_randare": "Ferestre înguste, fără balcon și fronton",
+    "imagine": "http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP2NLJCeDI/AAAAAAAAHEk/KUwRx1aDz3I/s1600/feroviar.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Cercurile de piatră de pe atic nu apar în fotografiile acestei clădiri",
+    "in_fotografie": "Atic cu ornamente și mici frontoane",
+    "in_randare": "Două inele mari deasupra balustradei",
+    "imagine": "http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP2NLJCeDI/AAAAAAAAHEk/KUwRx1aDz3I/s1600/feroviar.jpg"
+   }
+  ]
+ }
+}

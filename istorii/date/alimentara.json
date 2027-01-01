@@ -1,0 +1,86 @@
+{
+ "id": "alimentara",
+ "nume": "Alimentara, nr. 46",
+ "rezumat": "Casă îngustă și înaltă, cu două bovindouri, care adăpostea cel mai mare magazin alimentar de pe Dudești.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "La nr. 46, aproape de intersecția cu străzile Traian și Nerva Traian, era marele magazin alimentar general al străzii. În fotografia din 1979 se vede o clădire cu parter și două etaje, cu două ieșituri pe fațadă.",
+   "surse": [
+    "m2",
+    "g"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Clădirile din această zonă, între ele și Alimentara, au fost demolate în septembrie și octombrie 1987.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției, arhitectul și proprietarul interbelic. Fotografia găsită arată clădirea de departe și parțial ascunsă de un copac.",
+   "surse": [
+    "g"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești nr. 46",
+  "an_demolare": "1987",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Descrierea actuală din site spune casă „cu etaj”; sursa foto vorbește de o clădire cu două etaje."
+ ],
+ "surse": [
+  {
+   "id": "m2",
+   "titlu": "Calea Dudești, farmaciile (II)",
+   "autor": "C. D. Mocanu",
+   "an": "2015",
+   "url": "https://www.simplybucharest.ro/?p=32044",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-04-e1297545854239.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Intersecția cu semafor; în stânga, clădirea cu două etaje",
+   "autor": "Dan Vartanian",
+   "an": "1979",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/8.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Plan cu poziția nr. 46",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": []
+ }
+}

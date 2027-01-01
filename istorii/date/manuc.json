@@ -1,0 +1,151 @@
+{
+ "id": "manuc",
+ "nume": "Hanul lui Manuc",
+ "rezumat": "Han cu curte și cerdacuri ridicat la începutul secolului XIX de Manuc Bei. Funcționează și azi ca hotel și restaurant.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Negustorul și diplomatul armean Emanuel Mârzaian, cunoscut ca Manuc Bei, a ridicat hanul pe malul Dâmboviței, în 1806 sau 1808. Nu am găsit numele unui arhitect.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În 1812 aici s-au purtat negocierile preliminare ale păcii de la București, care a încheiat războiul ruso-turc. În 1842 a găzduit scurt timp primăria. Sala Dacia a primit în 1914-1916 întruniri pentru România Mare, cu Nicolae Filipescu, Take Ionescu, Delavrancea și Octavian Goga.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Manuc a murit în 1818. Cutremurul din 1838 a slăbit clădirea. Dimitrie Iconomidis a devenit hangiu și coproprietar după 1842. În 1874 Lambru Vasilescu l-a cumpărat, l-a renovat și i-a spus Grand Hotel Dacia. Din cauza datoriilor, hanul a ajuns în 1881 la ginerele lui, Alexandru Băicoianu.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Familia Băicoianu a avut hanul la începutul secolului XX. Prin Elena, fiica Cleopatrei Băicoianu, a trecut în familia Cantacuzino. Sursa nu dă anul exact al trecerii.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Nu a fost demolat. A fost naționalizat în 1949 sau 1950. Pagina restaurantului spune că la începutul anilor 1980 Ceaușescu voia să-l dărâme pentru Piața Unirii și că insistența arhitectului-șef l-a salvat. Consolidarea a adus planșee de beton în locul celor de lemn.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "În 2007 clădirea a fost retrocedată lui Șerban-Constantin Cantacuzino, personaj public prin proces. A fost apoi refăcută. Găzduiește restaurant, baruri și magazine.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1806-1808",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Manuc Bei",
+  "proprietar_interbelic": "familia Băicoianu, apoi Cantacuzino",
+  "adresa": "Strada Franceză 62-64",
+  "an_demolare": "",
+  "azi_pe_loc": "Hanul lui Manuc"
+ },
+ "contradictii": [
+  "Anul construcției: 1806 (pagina restaurantului) sau 1808 (Wikipedia).",
+  "Naționalizarea: 19 februarie 1949 (Wikipedia) sau 1950 (pagina restaurantului)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Manuc's Inn",
+   "autor": "",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Manuc%27s_Inn",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "The Inn's story",
+   "autor": "",
+   "an": "",
+   "url": "https://hanumanucrestaurant.ro/en/the_inn_story/",
+   "tip": "oficial",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Hanul_lui_Manuc_(intemeietor_Manuc_Bei).JPG",
+   "descriere": "Intrarea cu gang și galerie, văzută din grădină",
+   "autor": "Britchi Mirela",
+   "an": "2012",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/7/74/RO_B_Manuc_Inn.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:RO_B_Manuc_Inn.jpg",
+   "descriere": "Colțul exterior cu prăvălii la parter",
+   "autor": "Andrei Stroe",
+   "an": "2014",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/RO_B_Manuc_Inn_outside_1.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:RO_B_Manuc_Inn_outside_1.jpg",
+   "descriere": "Colțul exterior",
+   "autor": "Andrei Stroe",
+   "an": "2011",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hanul_Manuc_afara.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Hanul_Manuc_afara.jpg",
+   "descriere": "Latura lungă spre stradă",
+   "autor": "",
+   "an": "",
+   "licenta": "CC BY-SA 3.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 4,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Decorația etajului lipsește",
+    "in_fotografie": "Pilaștri între ferestre și ghirlande de stuc deasupra fiecărei ferestre.",
+    "in_randare": "Perete neted, cu ferestre simple.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Inscripția de la intrare",
+    "in_fotografie": "Literele „HANUL MANUC” urmează arcul gangului.",
+    "in_randare": "Plăcuță dreaptă pusă sub galerie.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Culorile pereților",
+    "in_fotografie": "Parter alb și etaj crem, despărțite de o cornișă clară.",
+    "in_randare": "O singură nuanță gri-deschis.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hanul_lui_Manuc_%28intemeietor_Manuc_Bei%29.JPG"
+   }
+  ]
+ }
+}

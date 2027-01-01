@@ -1,0 +1,124 @@
+{
+ "id": "sinod",
+ "nume": "Palatul Sfântului Sinod",
+ "rezumat": "Palat neoromânesc din 1910-1912, lângă intrarea la Antim. A fost mutat în 1985 din calea sistematizării și adăpostește biblioteca Sfântului Sinod.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Palatul s-a ridicat între 1910 și 1912 și a fost sfințit în 1912. Banii au venit de la Casa Bisericii, pe vremea ministrului Spiru Haret. Piatra de temelie a fost sfințită de mitropolitul primat Atanasie Mironescu, iar lucrarea s-a făcut sub mitropolitul Conon. Sinodul avea nevoie urgentă de un sediu mai mare.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Clădirea aparținea Bisericii Ortodoxe, ca sediu al Sinodului.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Azi în palat funcționează biblioteca Sfântului Sinod, care și-a sărbătorit centenarul în 2012.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Inginerul Eugeniu Iordăchescu spunea că mutarea acestui palat, de vreo 9.000 de tone cu tot cu subsol, era reușita de care era cel mai mândru.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Palatul nu a fost demolat. A fost translatat în 1985.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit arhitectul și nici distanța pe care a fost mutată clădirea.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1910-1912",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Sfântul Sinod, cu fonduri de la Casa Bisericii",
+  "proprietar_interbelic": "Biserica Ortodoxă Română",
+  "adresa": "lângă Mănăstirea Antim",
+  "an_demolare": "",
+  "azi_pe_loc": "palatul, mutat; biblioteca Sfântului Sinod"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Consecration of the Library of the Holy Synod at Antim Monastery",
+   "autor": "Basilica",
+   "an": "",
+   "url": "https://basilica.ro/en/?p=63483",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "How churches were lifted to safety in communist Bucharest",
+   "autor": "AFP / Basilica",
+   "an": "",
+   "url": "https://basilica.ro/en/?p=181549",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucharest_Palace_of_the_Holy_Synod_Library_(2023)_-_img_01.jpg",
+   "descriere": "Fațada cu intrarea",
+   "autor": "Chainwit.",
+   "an": "2023",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:RO_B_Antim_monastery_belfry.jpg",
+   "descriere": "Colțul palatului lângă turnul de intrare",
+   "autor": "Andrei Stroe",
+   "an": "2011",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Acoperișurile sunt prea închise și prea simple",
+    "in_fotografie": "Țiglă roșu-portocalie, cu mai multe pavilioane în patru ape suprapuse, unele mici, deasupra intrării",
+    "in_randare": "Învelitoare maro închis, cu un singur turnuleț",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Portalul nu se citește",
+    "in_fotografie": "Arc adânc cu copertină curbă proeminentă și ușă de lemn, la care urcă trepte late",
+    "in_randare": "Intrarea e acoperită de copaci; se văd doar treptele și coloane",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Lipsesc arcadele mari în acoladă și ocnițele din registrul superior",
+    "in_fotografie": "Brâu bogat de acolade continue și mici nișe între ele",
+    "in_randare": "Doar chenare separate peste ferestre și o friză de discuri",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bucharest_Palace_of_the_Holy_Synod_Library_%282023%29_-_img_01.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "id": "intercontinental",
+ "nume": "Hotelul Intercontinental",
+ "rezumat": "Hotel-turn de lângă Universitate, construit din 1967 și deschis în 1971. Din 2022 se numește Grand Hotel Bucharest.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Lucrările au început în 1967. Hotelul a fost proiectat de Dinu Hariton, Gheorghe Nădrag, Ion Moscu și Romeo Belea, împreună cu noul Teatru Național alăturat. A costat șase milioane de dolari. Primul oaspete a fost înregistrat în februarie 1971, iar deschiderea a fost în mai 1971. Are circa 86-87 m și era atunci cea mai înaltă clădire din oraș.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Hotelul nu exista. Pe teren au fost case, prăvălii și berării, demolate înainte de construcție. În secolul XIX locul ținuse de familia Hagi-Moscu.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Numerotarea etajelor sare peste 13. Apartamentul Imperial de la etajul 19 apare în filmul „Nea Mărin miliardar”. La Revoluția din 1989, presa străină a filmat evenimentele de la ferestre și balcoane.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Cutremurul din 1977 i-a făcut doar stricăciuni mici.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Nu a fost demolat.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "La 1 ianuarie 2022 grupul IHG a încetat administrarea, iar numele a devenit Grand Hotel Bucharest. A fost anunțată o renovare de 21 de milioane de euro.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1967-1970 (deschis 1971)",
+  "arhitect": "Dinu Hariton, Gheorghe Nădrag, Ion Moscu, Romeo Belea",
+  "ctitor_sau_comanditar": "statul român, cu compania Inter-Continental",
+  "proprietar_interbelic": "",
+  "adresa": "lângă Piața Universității, bd. Bălcescu",
+  "an_demolare": "",
+  "azi_pe_loc": "Grand Hotel Bucharest"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Grand Hotel Bucharest",
+   "autor": "",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Grand_Hotel_Bucharest",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Intercontinental, hotelul devenit simbolul Bucureștiului",
+   "autor": "",
+   "an": "",
+   "url": "https://www.gandul.ro/actualitate/intercontinental-hotelul-devenit-simbolul-bucurestiului-documentar-19805187",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556b.jpeg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556b.jpeg",
+   "descriere": "Turnul văzut frontal",
+   "autor": "Willy Pragher",
+   "an": "1971",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/9/99/Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556a.jpeg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556a.jpeg",
+   "descriere": "Turnul și teatrul în construcție",
+   "autor": "Willy Pragher",
+   "an": "1971",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu,_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg",
+   "descriere": "Colțul cu rotondă al Universității și hotelul Intercontinental",
+   "autor": "Willy Pragher",
+   "an": "1971",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Firma de sus este tăiată și incompletă",
+    "in_fotografie": "Firmă pe două rânduri, „HOTEL INTERCONTINENTAL” și „BUCUREȘTI”.",
+    "in_randare": "Se citește doar „TERCONTINEN”, fără „BUCUREȘTI”.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Balcoanele",
+    "in_fotografie": "Benzi albe orizontale continue, cu capete în dinți de fierăstrău, care dau dungi puternice.",
+    "in_randare": "Goluri separate, ca o grilă de ferestre.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Etajele de sus",
+    "in_fotografie": "Un etaj vitrat luminos, cu tambur curb ieșit în consolă.",
+    "in_randare": "Un rând de goluri pătrate închise.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556b.jpeg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Emblemele",
+    "in_fotografie": "Câte o stemă în vârful celor două ziduri pline.",
+    "in_randare": "Lipsesc.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bukarest-_Hotel_Intercontinental_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094556b.jpeg"
+   }
+  ]
+ }
+}

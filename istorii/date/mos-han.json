@@ -1,0 +1,131 @@
+{
+ "id": "mos-han",
+ "nume": "Fostul han de lângă strada Vaselor",
+ "rezumat": "Casă cu etaj care ar fi putut fi han și care a fost împărțită apoi în prăvălii.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Anul și arhitectul nu sunt cunoscute din sursele citite. Faptul că a fost han este dat de sursă ca posibilitate, fără dovadă.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Fotografia făcută dinspre strada Vaselor arată o clădire cu etaj, mansardă, un fronton central, balcoane de fier și gang. Parterul fusese împărțit în mai multe prăvălii.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Calea Moșilor era un drum al negustorilor, cu hanuri și prăvălii. La începutul secolului XX casele au început să ia locul multora dintre ele.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "După cutremurul din 1977, strada veche a primit ordin de lărgire. Dărâmările au început dinspre Bucur Obor și au înaintat spre bulevardul Republicii. S-au încheiat spre sfârșitul anului 1982.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm numele hanului, proprietarii din interbelic și data demolării.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Moșilor, lângă strada Vaselor",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hoinar pe vechea Cale a Moșilor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Moșilor, septembrie 1982",
+   "autor": "G. Graur",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/05/calea-mosilor-septembrie-1982/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Podul Târgului de Afară, Calea Moșilor de astăzi",
+   "autor": "Playtech",
+   "an": "2025",
+   "url": "https://playtech.ro/2025/podul-targului-de-afara-calea-mosilor-de-astazi-de-la-targul-mosilor-de-vara-deschis-de-rusalii-la-ultimul-drum-pe-care-l-strabateau-condamnatii-la-moarte-din-bucuresti/",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-07-e1297798887709.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Fațada cu mansardă, balcoane și gang",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsește frontonul central cu lucarna mare",
+    "in_fotografie": "Deasupra gangului, fronton bogat cu lucarnă mare și acoperiș mai înalt",
+    "in_randare": "Cinci lucarne egale, fără accent central",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-07-e1297798887709.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lucarne și balcoane diferite",
+    "in_fotografie": "Lucarne mici ovale și două balcoane curbe de fier forjat",
+    "in_randare": "Lucarne mari arcuite și trei balcoane drepte",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-07-e1297798887709.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Gangul nu se distinge",
+    "in_fotografie": "Gang deschis, înalt, încadrat de ornamente",
+    "in_randare": "Gol închis la culoare, asemănător cu obloanele",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-07-e1297798887709.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Decorul sculptat lipsește",
+    "in_fotografie": "Frontoane, medalioane și ghirlande la etaj",
+    "in_randare": "Fațadă aproape netedă",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-07-e1297798887709.jpg",
+    "stare": "rezolvat"
+   }
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "id": "mos-olari",
+ "nume": "Biserica Olari",
+ "rezumat": "Biserică din 1758, cu hramul Adormirea Maicii Domnului. În 1982 a fost mutată 58 de metri, ca să facă loc blocurilor.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Pisania de la intrare este din 1758. Ctitorii numiți sunt Iancu Căpitanul și vornicul Dimitrie Racoviță, alături de alți credincioși. Numele vine de la mahalaua în care olarii scoteau lut, atestată într-un document din 1752. Biserica are plan treflat, două turle octogonale pe baze pătrate și un pridvor cu trei arcade.",
+   "surse": [
+    "s1",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La început avea ziduri și chilii în jur. Anton Pann a fost cântăreț aici în 1812. În 1836 pridvorul vechi a fost închis și s-a pictat din nou. Turlele au fost refăcute în 1863. În 1869 pictura a fost refăcută de E. Stoenescu, elev al lui Tattarescu. Restaurarea din 1939-1943 a înlocuit tabla cu țiglă și a redeschis pridvorul.",
+   "surse": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Gheorghe Tattarescu a pictat în 1856 o icoană mare a Sfântului Mina. Biserica este cunoscută pentru o icoană a Maicii Domnului socotită făcătoare de minuni. Tradiția leagă de ea vindecarea regelui Ferdinand de tifos.",
+   "surse": [
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Biserica nu a fost demolată. A fost mutată cu 58 de metri, din 22 septembrie până în 6 octombrie 1982, și rotită, astfel că orientarea altarului s-a schimbat cu 30 de grade. În septembrie 1982 stătea singură în mijlocul viitorului bulevard.",
+   "surse": [
+    "s1",
+    "s2",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Se află în spatele blocurilor, pe strada Olari 6. A fost redeschisă în 1984 și este monument istoric.",
+   "surse": [
+    "s6"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1758",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Iancu Căpitanul, vornicul Dimitrie Racoviță și alți credincioși",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Olari 6",
+  "an_demolare": "",
+  "azi_pe_loc": "bulevard și blocuri; biserica există, mutată"
+ },
+ "contradictii": [
+  "TVR Info spune că mutarea a durat din 22 septembrie până în 6 octombrie 1982. Wikipedia scrie 1982-1983."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hoinar pe vechea Cale a Moșilor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Moșilor, septembrie 1982",
+   "autor": "G. Graur",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/05/calea-mosilor-septembrie-1982/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Povestea Bisericii Olari, mutată de o echipă de ingineri",
+   "autor": "TVR Info",
+   "an": "2017",
+   "url": "https://tvrinfo.ro/povestea-bisericii-olari-din-bucure-ti-mutata-de-o-echipa-de-ingineri-pentru-a-scapa-de-buldozerele-comuniste-imagini-de-arhiva_821200/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s6",
+   "titlu": "Olari Church",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Olari_Church",
+   "tip": "enciclopedie",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Biserica_%E2%80%9ESf._Nicolae%2C_Adormirea_Maicii_Domnului%E2%80%9D_-_Olari.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Biserica_%E2%80%9ESf._Nicolae,_Adormirea_Maicii_Domnului%E2%80%9D_-_Olari.jpg",
+   "descriere": "Fațada de intrare cu pridvor, absida laterală și turlele",
+   "autor": "Adrian Neata",
+   "an": "2019",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/4/43/Olari_Church_51.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Olari_Church_51.jpg",
+   "descriere": "Turlele și acoperișul",
+   "autor": "Biruitorul",
+   "an": "2021",
+   "licenta": "CC0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-17-e1297799267660.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Biserica în timpul lucrărilor de mutare, văzută de sus",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsește pridvorul",
+    "in_fotografie": "Pridvor cu trei arcade pe coloane și trei medalioane pictate deasupra",
+    "in_randare": "Nu există pridvor cu arcade",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Biserica_%E2%80%9ESf._Nicolae%2C_Adormirea_Maicii_Domnului%E2%80%9D_-_Olari.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Lipsesc absidele laterale; corpul este o cutie",
+    "in_fotografie": "Plan treflat, cu abside care ies lateral și au acoperiș propriu",
+    "in_randare": "Corp dreptunghiular cu un singur acoperiș",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Biserica_%E2%80%9ESf._Nicolae%2C_Adormirea_Maicii_Domnului%E2%80%9D_-_Olari.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Acoperișul și bazele turlelor sunt simplificate",
+    "in_fotografie": "Acoperiș în trepte, cu streșini suprapuse și baze pătrate sub turle",
+    "in_randare": "Un singur acoperiș simplu din care ies direct turlele",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Biserica_%E2%80%9ESf._Nicolae%2C_Adormirea_Maicii_Domnului%E2%80%9D_-_Olari.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Decorul fațadei diferă",
+    "in_fotografie": "Arcaturi mici în acoladă sub streașină",
+    "in_randare": "Arcade înalte rotunjite cu cercuri pe toată jumătatea de sus",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Biserica_%E2%80%9ESf._Nicolae%2C_Adormirea_Maicii_Domnului%E2%80%9D_-_Olari.jpg",
+    "stare": "rezolvat"
+   }
+  ]
+ }
+}

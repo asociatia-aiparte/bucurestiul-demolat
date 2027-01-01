@@ -1,0 +1,139 @@
+{
+ "id": "gri-petrescu",
+ "nume": "Casa Dimitrie Petrescu",
+ "rezumat": "Casă cu două cupole pe Calea Griviței, ridicată în 1895 de un negustor. A scăpat de demolări și a fost cumpărată de Sectorul 1 în 2025.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Negustorul Dimitrie Petrescu (1853-1929), fost ucenic la Casa Capșa, a ridicat casa în 1895. Arhitectura ar imita-o pe cea a Casei Capșa. Arhitectul nu e numit în sursele citite.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La parter, Petrescu a deschis în 1895 băcănia „La Vapor”. În timpul Primului Război Mondial aici era magazinul „Mercur”.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "În 1937 parterul a primit o filială a magazinului Popp & Bunescu. Sursele arată că moștenitorii proprietarilor inițiali au redobândit clădirea, fără să îi numească.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "După naționalizare, la parter a fost o „Alimentara”. La începutul anilor 1990 a funcționat aici și o circă financiară.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Casa a fost retrocedată prin Legea 10/2001 și scoasă la vânzare într-o stare proastă. Consiliul Local Sector 1 a aprobat cumpărarea ei la 30 septembrie 2025, cu 1,7 milioane de euro. Planul este să fie consolidată și transformată într-un centru educațional și cultural.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Clădirea nu a fost demolată. În 2010 era socotită un reper care rămâne în picioare.",
+   "surse": [
+    "s3"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1895",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Dimitrie Petrescu, negustor",
+  "proprietar_interbelic": "probabil familia Petrescu (nesigur); chiriaș în 1937: Popp & Bunescu",
+  "adresa": "Calea Griviței 115-117",
+  "an_demolare": "",
+  "azi_pe_loc": "casa există; cumpărată de Sectorul 1"
+ },
+ "contradictii": [
+  "Numărul: 115 (Newsweek), 115-117 (G4Media), 113 în descrierea noastră actuală.",
+  "G4Media pomenește și o firmă proprietară, fără să explice legătura cu moștenitorii."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Cum arată o clădire istorică din București cumpărată cu 1.700.000 EUR",
+   "autor": "Newsweek România",
+   "an": "2025",
+   "url": "https://newsweek.ro/actualitate/cum-arata-o-cladire-istorica-din-bucuresti-cumparata-cu-1700000-eur-ce-se-va-intampla-cu-ea",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Casa Petrescu, cumpărată de Primăria Sectorului 1",
+   "autor": "Alina Mihai",
+   "an": "2025",
+   "url": "https://www.g4media.ro/casa-petrescu-cladire-antebelica-de-pe-calea-grivitei-in-prezent-degradata-cumparata-de-primaria-sectorului-1-din-bugetul-local-ce-functiune-va-avea-dupa-renovare.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Buzești-Berzei: Recviem (2)",
+   "autor": "",
+   "an": "2010",
+   "url": "https://platformamatache.ro/buzesti-berzei-recviem-2/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg",
+   "url_pagina": "https://www.g4media.ro/casa-petrescu-cladire-antebelica-de-pe-calea-grivitei-in-prezent-degradata-cumparata-de-primaria-sectorului-1-din-bugetul-local-ce-functiune-va-avea-dupa-renovare.html",
+   "descriere": "Casa văzută de peste stradă, cu cele două cupole",
+   "autor": "Google Maps / Nigel Cosford",
+   "an": "2022",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Colțul are altă compoziție la etaj",
+    "in_fotografie": "O singură fereastră arcuită mare pe axul colțului, cu balcon mic și ornament sculptat deasupra",
+    "in_randare": "Două ferestre arcuite înguste, fără ornament",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Al doilea turn nu iese din fațadă ca un bovindou",
+    "in_fotografie": "La capăt e un corp ieșit, cu ferestre proprii și cupolă mai mică deasupra",
+    "in_randare": "A doua cupolă stă pe un acoperiș aproape plan al fațadei",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Frontoanele sculptate lipsesc",
+    "in_fotografie": "Ferestre cu frontoane rupte și ornamente bogate",
+    "in_randare": "Chenare și cornișe simple",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Cupola principală e prea netedă și deschisă la culoare",
+    "in_fotografie": "Învelitoare închisă, cu nervuri și lucarne, vârf lucrat",
+    "in_randare": "Cupolă gri deschis, netedă, cu câteva butoane albe",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/12/IMG_20221008_160208738_HDR-e1672243904306.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "puisor",
+ "nume": "Piața Puișor",
+ "rezumat": "Răscruce cu tramvai între Calea 13 Septembrie și strada Puișor. A dispărut sub actuala Piață a Arsenalului.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Piața era intersecția Căii 13 Septembrie cu strada Puișor. O fotografie veche arată linii de tramvai care se ramifică și, pe colț, o alimentară cu autoservire, unitatea nr. 10. Lângă tramvai era Poșta Puișor. În stânga era stația spre Stadionul Republicii, lângă fostul sediu al Muzeului Militar Central.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Fotografii din mai 1982 arată lucrările din fosta piață. Un tronson al străzii Puișor a fost demolat și înghițit de Calea 13 Septembrie, lărgită și realiniată spre Casa Republicii. Aici a fost dărâmată și clădirea mare a Tipografiei Armatei.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Locul se numește Piața Arsenalului, nume dat după 1989, în fața hotelului Marriott. Poșta Puișor este singura supraviețuitoare. O mică parte din strada Puișor există lângă biserica Spirea Nouă.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea 13 Septembrie cu strada Puișor",
+  "an_demolare": "1982 și anii următori",
+  "azi_pe_loc": "Piața Arsenalului"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Calea 13 Septembrie la Piața Puișor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2018",
+   "url": "https://bucurestiivechisinoi.ro/2018/05/calea-13-septembrie-la-piata-puisor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Întoarcere pe Maidanul Academiei",
+   "autor": "Raiden, Bucureștii Vechi și Noi",
+   "an": "2011",
+   "url": "https://bucurestiivechisinoi.ro/2011/08/intoarcere-pe-maidanul-academiei/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2018/05/calea-13-septembrie-la-piata-puisor/",
+   "descriere": "Colțul cu alimentara, tramvaiul și liniile din piață.",
+   "autor": "credit în articol: Ilias Duțescu",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://3.bp.blogspot.com/-9Izs3K7L_bA/ThIKaWUVOuI/AAAAAAAAIQc/hQjIL5CGFIo/s1600/13sept%2Bx%2Bpuisor%2Bspre%2Buranus.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2011/08/intoarcere-pe-maidanul-academiei/",
+   "descriere": "Comparație 1982 și 2009 din zona pieței.",
+   "autor": "Dan Vartanian / rezistenta.net",
+   "an": "1982 și 2009",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Alimentara din colț",
+    "in_fotografie": "Casă veche numai cu parter, acoperiș în patru ape, colț teșit cu intrare, litere mari ALIMENTARA și vitrine late.",
+    "in_randare": "În imaginea puisor nu se vede alimentara. Randarea separată bl/out/alimentara.jpg o arată ca bloc modern cu trei niveluri, fără colț teșit și fără acoperiș în pantă.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Liniile de tramvai",
+    "in_fotografie": "Linii care se curbează și se ramifică în intersecție.",
+    "in_randare": "Linii aproape drepte și paralele.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Pavajul și firele",
+    "in_fotografie": "Piatră cubică și multe fire aeriene de tramvai.",
+    "in_randare": "Asfalt neted, fără fire.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2018/04/31302001_1844943145527373_286948824601779335_n.jpg"
+   }
+  ]
+ }
+}

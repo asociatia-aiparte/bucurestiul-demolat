@@ -1,0 +1,140 @@
+{
+ "id": "baratia",
+ "nume": "Bărăția: turnul și biserica",
+ "rezumat": "Biserică romano-catolică a franciscanilor, refăcută după focul din 1847, cu turnul aflat în frontul bulevardului.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Tradiția pune o primă biserică de lemn a franciscanilor în 1314. Între 1629 și 1633 franciscani din provincia Bulgaria au ridicat o biserică de piatră.",
+   "surse": [
+    "wk"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În 1716 Ștefan Cantacuzino a promis reparații. Lucrările s-au încheiat în 1741, cu bani de la împăratul Leopold I și de la Nicolae Mavrocordat. Biserica a ars în 1847. A fost refăcută până în 1848 cu ajutorul Casei imperiale de la Viena. Clopotul mare a fost turnat în 1855. În 1954 a avut loc o renovare mare.",
+   "surse": [
+    "wk"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În perioada comunistă multe clădiri ale parohiei au fost demolate sau confiscate de stat.",
+   "surse": [
+    "wk"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Este biserică parohială activă pe Bulevardul I. C. Brătianu, cu slujbe și în maghiară și germană. Turnul, casa cu arcade și biserica retrasă în curte se văd limpede dinspre bulevard.",
+   "surse": [
+    "wk",
+    "cm"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit o sursă despre data și arhitectul turnului actual.",
+   "surse": [
+    "wk"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "biserica refăcută 1847-1848",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "franciscanii; refacere cu sprijinul Casei imperiale de la Viena",
+  "proprietar_interbelic": "",
+  "adresa": "Bulevardul I. C. Brătianu, lângă Piața Unirii",
+  "an_demolare": "",
+  "azi_pe_loc": "biserică și turn în funcțiune"
+ },
+ "contradictii": [
+  "Wikipedia engleză dă refacerea încheiată în 1848, dar caseta ei indică și 1850; Comper scrie 1828-1848."
+ ],
+ "surse": [
+  {
+   "id": "wk",
+   "titlu": "Bucharest Bărăția",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Bucharest_B%C4%83r%C4%83%C8%9Bia",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "cm",
+   "titlu": "File:BaratiaBuildings.jpg",
+   "autor": "Whitepixels",
+   "an": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:BaratiaBuildings.jpg",
+   "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "mc",
+   "titlu": "Bisericile demolate și mutate ale Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "2026",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "o",
+   "titlu": "La Vulturul de Mare cu Peștele în Ghiare",
+   "autor": "Once Upon a Time in Bucharest",
+   "an": "2017",
+   "url": "https://ouatib.blogspot.com/2017/06/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:BaratiaBuildings.jpg",
+   "descriere": "Biserica, turnul și casa cu arcade, dinspre bulevard",
+   "autor": "Whitepixels",
+   "an": "2016",
+   "licenta": "CC0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidIY8iypsgqes_WaZ8O49_8c56j0No7Ttpj031N4AcxLRsoi64theltH9hY_7CJ0I0NyB9wWgVR-DUhBPKjXR42LCF4VVUYofCrEAprbFw6VI7T_SPrOHLYUBjilYupN8HBIIcjjVXcFJC/s1600/1974+Vulturul+de+mare++preger.jpg",
+   "url_pagina": "https://ouatib.blogspot.com/2017/06/",
+   "descriere": "Turnul Bărăției și strada spre Casa Langhaus",
+   "autor": "Preger",
+   "an": "1974",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Intrarea din turn are alt arc",
+    "in_fotografie": "Arc înalt, frânt, deschis ca un gang",
+    "in_randare": "Arc rotund cu ușă de lemn",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Fereastra de jos a turnului și lanterna diferă",
+    "in_fotografie": "Fereastră în arc frânt; lanternă închisă la culoare",
+    "in_randare": "Fereastră în arc rotund; lanternă albă",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Arborele de lângă turn e altul",
+    "in_fotografie": "Plop înalt, desfrunzit, ceva mai la stânga",
+    "in_randare": "Chiparos des lipit de turn",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BaratiaBuildings.jpg"
+   }
+  ]
+ }
+}

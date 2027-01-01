@@ -1,0 +1,126 @@
+{
+ "id": "cal-stefan",
+ "nume": "Biserica Sf. Ștefan",
+ "rezumat": "Biserică mică de pe Calea Călărașilor 83, terminată în 1768 de clucerul Stoica. Este monument istoric.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Pisania spune că biserica a fost ridicată de clucerul Stoica și terminată în 1768. Are plan în cruce, pridvor deschis cu trei arce pe coloane de cărămidă și o turlă-clopotniță în opt laturi. Stilul este post-brâncovenesc. Măsoară 19,7 m în lungime și 13,5 m până la turlă.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "A fost avariată de cutremurul din 1838 și reparată în anul următor. A ars în marele incendiu din 1847 și a fost refăcută. Pictura în ulei din 1886 a acoperit-o pe cea veche. Urme din frescele inițiale se păstrează în pridvor. A fost restaurată în 1915-1916, în 1942, după cutremurul din 1977 și în 2003.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Medalioanele de pe fațadă îi arată, alături de sfinți, pe Platon, Aristotel și două sibile. Au fost repictate în 1907. Picturile din interior fac aluzie la Războiul de Independență și la autocefalia Bisericii Române.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Biserica există. Casa parohială este din 1936, iar clopotnița de lemn din 2002.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit ce avere avea parohia în interbelic.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1768 (terminare)",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "clucerul Stoica",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Călărașilor 83",
+  "an_demolare": "",
+  "azi_pe_loc": "biserica există"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "St. Stephen–Călărași Church",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/St._Stephen%E2%80%93C%C4%83l%C4%83ra%C8%99i_Church",
+   "tip": "enciclopedie",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Biserica_Sf%C3%A2ntul_%C8%98tefan_-_Calea_C%C4%83l%C4%83ra%C8%99i%2C_Bucure%C8%99ti_%281%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Biserica_Sf%C3%A2ntul_%C8%98tefan_-_Calea_C%C4%83l%C4%83ra%C8%99i,_Bucure%C8%99ti_(1).jpg",
+   "descriere": "Pridvorul și turla",
+   "autor": "Razvan Socol",
+   "an": "2011",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Biserica_Calarasi_01.jpg",
+   "descriere": "Latura dinspre stradă cu gardul",
+   "autor": "Nicubunu",
+   "an": "2013",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Biserica_Calarasi_02.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Biserica_Calarasi_02.jpg",
+   "descriere": "Vedere din față cu pridvorul",
+   "autor": "Nicubunu",
+   "an": "2013",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsesc medalioanele de pe zidurile lungi",
+    "in_fotografie": "Șir de medalioane rotunde sub streașină de jur împrejur",
+    "in_randare": "Medalioane doar pe pridvor; pe zidul lung sunt arcade goale",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Turla nu are baza în trepte",
+    "in_fotografie": "Turlă înaltă pe o bază pătrată cu acoperiș propriu și două ferestre rotunde",
+    "in_randare": "Turlă scundă care iese direct din acoperiș",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Biserica_Sf%C3%A2ntul_%C8%98tefan_-_Calea_C%C4%83l%C4%83ra%C8%99i%2C_Bucure%C8%99ti_%281%29.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Poziția turlei",
+    "in_fotografie": "Deasupra pronaosului, aproape de pridvor",
+    "in_randare": "Spre mijlocul și partea din spate a acoperișului",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Gardul",
+    "in_fotografie": "Stâlpi deschiși la culoare și plasă verde deschis",
+    "in_randare": "Bare negre de fier",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/41/Biserica_Calarasi_01.jpg"
+   }
+  ]
+ }
+}

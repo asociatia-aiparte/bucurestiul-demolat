@@ -1,0 +1,120 @@
+{
+ "id": "mos-librarie",
+ "nume": "Casa cu librărie",
+ "rezumat": "Casă cu etaj pe colțul cu strada Mihai Eminescu, cu librărie la parter. A fost demolată, deși era pe latura care putea fi păstrată.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul construcției sau arhitectul.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Clădirea avea un etaj și stătea pe latura de vest, la colțul cu strada Mihai Eminescu. La parter era o librărie. Fotografia arată și firma unui magazin de radio, o tapițerie alături, ferestre gemene sub arc și un balcon de fier pe colț.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Casa a fost dărâmată, deși era un reper stabil al străzii. Autorul articolului bănuiește un abuz, fiindcă situația tehnică ar fi permis păstrarea ei. După cutremurul din 1977, strada veche a primit ordin de lărgire. Dărâmările au început dinspre Bucur Obor și au înaintat spre bulevardul Republicii. S-au încheiat spre sfârșitul anului 1982.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În vara anului 1982, arhitectul Peter Derer a recuperat detalii de fațadă și de interior din case demolate pe Calea Moșilor și în Uranus. Fotograful Dan Vartanian a surprins strada înainte și după dărâmare. Sursa nu spune dacă vreun detaliu salvat provine din această clădire.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm cine era proprietar în interbelic și ce prăvălii funcționau atunci la parter.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Moșilor, colț cu strada Mihai Eminescu, latura de vest",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hoinar pe vechea Cale a Moșilor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Moșilor, septembrie 1982",
+   "autor": "G. Graur",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/05/calea-mosilor-septembrie-1982/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "București desfigurat, episodul 3",
+   "autor": "Europa Liberă",
+   "an": "",
+   "url": "https://romania.rferl.org/a/bucuresti-desfigurat-episod-trei/33030505.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Colțul cu librăria și magazinul de radio",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Balconul de pe colț",
+    "in_fotografie": "Balcon lat de fier forjat, pe colțul tăiat, deasupra firmei RADIO",
+    "in_randare": "Balcon mic, mutat spre latura din dreapta",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Elementul de pe acoperiș",
+    "in_fotografie": "Fronton decorativ mic, multe lucarne și coșuri",
+    "in_randare": "Turnuleț poligonal cu coif conic și acoperiș aproape gol",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Firma magazinului de radio",
+    "in_fotografie": "RADIO, pe colțul tăiat",
+    "in_randare": "RADIO · TELEVIZOR, pe latura din dreapta",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-z-foto-09-e1297799383561.jpg"
+   }
+  ]
+ }
+}

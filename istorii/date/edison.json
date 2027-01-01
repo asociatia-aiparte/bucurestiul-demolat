@@ -1,0 +1,109 @@
+{
+ "id": "edison",
+ "nume": "Calea Dudești 1",
+ "rezumat": "Casă lungă cu parter și prăvălii, la capătul dinspre centru al Căii Dudești. Într-una dintre prăvălii a funcționat farmacia Edison a lui Vasile Popa.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Imobilul stătea chiar la începutul Căii Dudești, la întâlnirea cu străzile Mircea Vodă și Avram Goldfaden. Aceasta din urmă s-a numit și Colonel Orero. La parter erau mai multe prăvălii. Una a adăpostit farmacia Edison. Un alt autor îl descrie ca fostă tipografie.",
+   "surse": [
+    "m2",
+    "g"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Dan Vartanian a fotografiat imobilul în 1979, când demolarea cartierului încă nu era cunoscută. În imagine se vede un rând de uși și ferestre de prăvălii spre linia de tramvai.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Partea veche a străzii a dispărut în demolările din anii 1980, iar pe locul ei s-au ridicat blocuri. Nu am găsit o dată de demolare pentru acest număr.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției, arhitectul, proprietarul imobilului și anii în care a funcționat farmacia.",
+   "surse": [
+    "g",
+    "m2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești nr. 1",
+  "an_demolare": "",
+  "azi_pe_loc": "zonă reconstruită cu blocuri; poziția exactă neverificată"
+ },
+ "contradictii": [
+  "G. Graur numește imobilul fostă tipografie; C. D. Mocanu spune că într-una dintre prăvălii a fost farmacia Edison. Cele două pot fi compatibile."
+ ],
+ "surse": [
+  {
+   "id": "m2",
+   "titlu": "Calea Dudești, farmaciile (II)",
+   "autor": "C. D. Mocanu",
+   "an": "2015",
+   "url": "https://www.simplybucharest.ro/?p=32044",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-01-e1297545735684.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Imobilul de la nr. 1, văzut de peste stradă",
+   "autor": "Dan Vartanian",
+   "an": "1979",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/13.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Aceeași fotografie lângă un plan cu poziția imobilului",
+   "autor": "Dan Vartanian",
+   "an": "1979",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Coșurile de cărămidă sunt mai vizibile decât în fotografie",
+    "in_fotografie": "Acoperișul abia se vede, fără coșuri înalte de cărămidă în față",
+    "in_randare": "Patru coșuri roșii înalte deasupra cornișei",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-01-e1297545735684.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Fațada e mai curată și mai regulată",
+    "in_fotografie": "Tencuială căzută, firme și deschideri inegale",
+    "in_randare": "Panouri și goluri repetate uniform",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-01-e1297545735684.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "id": "vac-t",
+ "nume": "Turnul-clopotniță de la Văcărești",
+ "rezumat": "Turnul de deasupra porții incintei mari, pe latura de vest. A dispărut în demolarea mănăstirii.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Prima incintă a fost terminată în 1722, sub Nicolae Mavrocordat. Turnul-clopotniță era pe latura de vest și a fost înălțat la mijlocul secolului XIX.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Din 1865 incinta a funcționat ca închisoare a Bucureștiului, iar arcadele au fost zidite. Închisoarea s-a închis în 1973.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "La închisoarea Văcărești au fost închiși, între alții, revoluționari de la 1848, Alexandru Macedonski și Tudor Arghezi.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Ansamblul a fost demolat în etape între 1984 și 1987. La 2 decembrie 1984, soții Ceaușescu au vizitat locul cu patriarhul Iustin. Wikipedia spune că patriarhul a refuzat să se mute acolo înaintea renovării complete, iar apoi s-a ordonat demolarea.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit fotografia din 1940 folosită de proiect și nici înălțimea turnului.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "secolul XVIII; înălțat la mijlocul sec. XIX",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Nicolae Mavrocordat",
+  "proprietar_interbelic": "statul (închisoare)",
+  "adresa": "latura de vest a incintei Mănăstirii Văcărești",
+  "an_demolare": "1984-1987",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Vacaresti Monastery, a wasted treasure",
+   "autor": "Alexandru Panaitescu, Revista Arhitectura",
+   "an": "2018",
+   "url": "https://arhitectura-1906.ro/en/2018/06/vacaresti-monastery-a-wasted-treasure/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Văcărești Monastery",
+   "autor": "Wikipedia (en)",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/V%C4%83c%C4%83re%C8%99ti_Monastery",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Văcărești Prison",
+   "autor": "Wikipedia (en)",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/V%C4%83c%C4%83re%C8%99ti_Prison",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Mănăstirea Văcărești, ianuarie 1987",
+   "autor": "Wikimedia Commons",
+   "an": "1987",
+   "url": "https://commons.wikimedia.org/wiki/File:M%C4%83n%C4%83stirea_V%C4%83c%C4%83re%C8%99ti_ianuarie_1987.jpg",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/0/04/M%C4%83n%C4%83stirea_V%C4%83c%C4%83re%C8%99ti_ianuarie_1987.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:M%C4%83n%C4%83stirea_V%C4%83c%C4%83re%C8%99ti_ianuarie_1987.jpg",
+   "descriere": "Ruine și turnul în ianuarie 1987, imagine neclară.",
+   "autor": "autor necunoscut",
+   "an": "1987-01",
+   "licenta": "domeniu public",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Acoperișul turnului",
+    "in_fotografie": "Acoperiș scund piramidal, în patru ape.",
+    "in_randare": "Acoperiș cu muchii bombate, aproape plat.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/04/M%C4%83n%C4%83stirea_V%C4%83c%C4%83re%C8%99ti_ianuarie_1987.jpg"
+   }
+  ]
+ }
+}

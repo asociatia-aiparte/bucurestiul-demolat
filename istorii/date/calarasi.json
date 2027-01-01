@@ -1,0 +1,94 @@
+{
+ "id": "calarasi",
+ "nume": "Calea Călărașilor, spre Popa Nan",
+ "rezumat": "Porțiune cu case și prăvălii care a dispărut. Nu am găsit fotografii sigure ale caselor demolate de aici.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "În 2018, presa scria că pe Calea Călărașilor se păstrează clădiri protejate pe care regimul comunist nu le-a demolat. O asociație număra peste 200 de imobile protejate.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Fotograful Dan Vartanian spune că are imagini de pe Calea Călărașilor dinainte și de după dărâmări. Nu am găsit aceste fotografii publicate pentru tronsonul de aici. Un arhitect-șef de sector arăta în 2018 că lărgirea străzii era deja prevăzută în planul de sistematizare din 1984.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În 2018, Primăria voia să reia lărgirea abandonată, între Popa Nan și piața Corneliu Coposu, cu două benzi pe sens. Organizații de patrimoniu s-au opus, fiindcă lucrarea ar fi distrus monumente.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm ce case anume au dispărut, cine le deținea în interbelic și în ce an au fost dărâmate. Casele din model sunt tipice și nu redau clădiri identificate.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Călărașilor, spre strada Popa Nan",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Digi24 pomenește în text circa 60 de clădiri istorice, iar în titlu peste 200 de imobile protejate."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Primăria vrea să lărgească Calea Călărașilor",
+   "autor": "Digi24",
+   "an": "2018",
+   "url": "https://www.digi24.ro/stiri/actualitate/primaria-vrea-sa-largeasca-calea-calarasilor-pe-care-se-afla-200-de-imobile-protejate-de-lege-879277",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "București desfigurat, episodul 3",
+   "autor": "Europa Liberă",
+   "an": "",
+   "url": "https://romania.rferl.org/a/bucuresti-desfigurat-episod-trei/33030505.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/21/Calarasi_82.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Calarasi_82.jpg",
+   "descriere": "Casă veche păstrată, nr. 82 (tip de arhitectură, nu tronsonul demolat)",
+   "autor": "Nicubunu",
+   "an": "2013",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/c/cd/59_Calea_C%C4%83l%C4%83ra%C8%99ilor%2C_Bucharest_%2802%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:59_Calea_C%C4%83l%C4%83ra%C8%99ilor,_Bucharest_(02).jpg",
+   "descriere": "Casă veche păstrată, nr. 59, și linia de tramvai",
+   "autor": "Neoclassicism Enthusiast",
+   "an": "2022",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "nu s-a putut verifica",
+  "diferente": []
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "turla",
+ "nume": "Casa cu turlă, Meteorilor 43",
+ "rezumat": "Casă cu un turn înalt și acoperiș în patru ape, reper vizibil pe strada Meteorilor. Demolată în anii 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Articolul o identifică la numărul 43. Fotografiile arată un turn albăstrui cu acoperiș piramidal de țiglă și o deschidere întunecată sub streașină. Turnul se vedea de departe, în capătul străzii.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Casa a dispărut odată cu strada, în demolările din Uranus.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției, proprietarul, arhitectul sau rostul turnului.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "strada Meteorilor nr. 43",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Uranus, tur de orizont",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2013",
+   "url": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Casele Bucureștilor (XXXVII): dispărute la demolări",
+   "autor": "dr. Alexandru Popescu",
+   "an": "",
+   "url": "https://www.zf.ro/ziarul-de-duminica/casele-bucurestilor-xxxvii-disparute-v-la-demolari-uranus-izvor-si-altele-de-dr-alexandru-popescu-15268404",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-11.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "descriere": "Turnul văzut de jos, în capătul străzii.",
+   "autor": "fotografie de familie publicată în articol",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-z-foto-09.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "descriere": "Strada de sus, cu acoperișuri ascuțite în dreapta.",
+   "autor": "fotografie de familie publicată în articol",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Partea de sus a turnului",
+    "in_fotografie": "Sub streașină e o zonă deschisă, întunecată, ca un foișor.",
+    "in_randare": "Ultimul nivel are ferestre obișnuite, ca etajele de jos.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-11.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Culoarea turnului",
+    "in_fotografie": "Albastru-gri.",
+    "in_randare": "Bej cald.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-11.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "atelier",
+ "nume": "Atelierul foto, nr. 79",
+ "rezumat": "Casă de colț cu parter, peste drum de strada Maximilian Popper față de biserica Sfânta Treime. A fost galanterie, farmacie și apoi atelier fotografic.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Pe colțul cu strada Maximilian Popper, fostă Trinității, a fost magazinul de galanterie al lui Avram Weinfeld, înlocuit de farmacia Handman. După naționalizarea farmaciilor, în aprilie 1949, localul a devenit atelierul fotografic Peleș al lui Ilie Rădulescu. Atelierul apare în iulie 1949 într-o listă publicată în „Scânteia”. Succesorul a fost M. Rădulescu.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Autorul articolului își amintește că și-a făcut aici, în februarie 1968, pozele pentru primul buletin. La nr. 77, alături, se reparau ciorapi de damă.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Cele două ateliere au dispărut în octombrie 1987.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției, arhitectul și proprietarul casei.",
+   "surse": [
+    "m2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești nr. 79",
+  "an_demolare": "1987",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "m2",
+   "titlu": "Calea Dudești, farmaciile (II)",
+   "autor": "C. D. Mocanu",
+   "an": "2015",
+   "url": "https://www.simplybucharest.ro/?p=32044",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "b",
+   "titlu": "Calea Dudești (fotografie din 1979 cu text)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2016",
+   "url": "https://bucurestiivechisinoi.ro/2016/06/calea-dudesti/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/9.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Casa de colț cu firma atelierului fotografic",
+   "autor": "Dan Vartanian",
+   "an": "1979",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2016/06/13237792_518618608339732_3449856708586254053_n.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2016/06/calea-dudesti/",
+   "descriere": "Aceeași fotografie",
+   "autor": "Dan Vartanian",
+   "an": "1979",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/10.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Fragment din „Scânteia” cu Foto Peleș, Dudești 79",
+   "autor": "",
+   "an": "1949",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește latura lungă de pe strada laterală, cu multe ferestre ornamentate",
+    "in_fotografie": "Lungă fațadă cu un șir de ferestre cu ornamente și un zid înalt în spate",
+    "in_randare": "Latura laterală nu se vede; casa pare scurtă",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/9.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Firma atelierului nu se vede",
+    "in_fotografie": "Firmă „Atelier fotografie” deasupra ușii de pe colțul teșit",
+    "in_randare": "Nicio firmă vizibilă din acest unghi",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/9.jpg"
+   }
+  ]
+ }
+}

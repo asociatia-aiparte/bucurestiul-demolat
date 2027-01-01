@@ -1,0 +1,152 @@
+{
+ "id": "sfioan",
+ "nume": "Biserica Sf. Ioan Nou (Sf. Ioan Piață)",
+ "rezumat": "Biserică a breslelor boiangiilor și cojocarilor, din secolul XVIII, mutată cu 23 de metri în 1986 și ascunsă după un bloc.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "În 1756 Ioniță Croitorul, starostele boiangiilor, a zidit-o din temelie împreună cu breslele boiangiilor și cojocarilor. Înainte fusese pe loc o biserică modestă, fără turlă.",
+   "surse": [
+    "cr",
+    "tu"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Ștefan Pârscoveanu a reparat-o în 1790, iar în 1818 a fost refăcută. După focul din 1847, starostele Iordache a reparat-o; atunci ar fi primit cele două turle. Între 1933 și 1940 a fost restaurată după planurile arhitectului Statie Becu, cu frescă de Iosif Keber. A fost reparată în 1948, după bombardamentele din 1944. În 1971 s-au făcut mozaicurile din pridvor.",
+   "surse": [
+    "cr",
+    "tu"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Cutremurul din 4 martie 1977 i-a avariat grav turlele și stâlpii. Preotul Paul Munteanu a consolidat-o și apoi a cerut mutarea, fiindcă biserica stătea pe traseul coloanelor oficiale.",
+   "surse": [
+    "cr"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Biserica a scăpat de demolare. Pe 30 mai 1986 a fost translatată 23 de metri, sub conducerea inginerului Eugeniu Iordăchescu. Pe locul vechi s-a ridicat un bloc cu zece niveluri.",
+   "surse": [
+    "cr",
+    "zl"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Stă între blocuri, aproape de Piața Unirii. Înainte se afla pe colțul Bulevardului 1848 cu Bulevardul Coșbuc. A fost restaurată între 2007 și 2010.",
+   "surse": [
+    "pu",
+    "tu"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1756",
+  "arhitect": "Statie Becu (restaurare 1933-1940)",
+  "ctitor_sau_comanditar": "Ioniță Croitorul cu breslele boiangiilor și cojocarilor",
+  "proprietar_interbelic": "",
+  "adresa": "fost Bulevardul 1848 nr. 41",
+  "an_demolare": "",
+  "azi_pe_loc": "biserica există, mutată; pe vechiul loc un bloc"
+ },
+ "contradictii": [
+  "Prima zidire apare ca 1756 și ca „cel mai probabil 1766”; 1766 este și anul când ctitorul a închinat schitul Mitropoliei."
+ ],
+ "surse": [
+  {
+   "id": "cr",
+   "titlu": "Biserica Sfântul Ioan-Nou",
+   "autor": "CrestinOrtodox",
+   "an": "",
+   "url": "https://www.crestinortodox.ro/biserici-manastiri/biserica-sfantul-ioan-nou-67946.html",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "tu",
+   "titlu": "Biserica Sf. Ioan Piață, povestea translatării din 1986",
+   "autor": "Adrian Mitu",
+   "an": "2022",
+   "url": "https://umblu-teleleu.ro/biserica-sfioan/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "zl",
+   "titlu": "Biserici mutate din calea dictatorilor",
+   "autor": "Ziarul Lumina",
+   "an": "",
+   "url": "https://ziarullumina.ro/actualitate-religioasa/documentar/biserici-mutate-din-calea-dictatorilor-60124.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "pu",
+   "titlu": "Piața Unirii",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2014",
+   "url": "https://bucurestiivechisinoi.ro/2014/02/piata-unirii/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan1_768x1024.jpg",
+   "url_pagina": "https://umblu-teleleu.ro/biserica-sfioan/",
+   "descriere": "Fațada de vest cu pridvor și turlă, azi",
+   "autor": "",
+   "an": "2022",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan2_1200x700.jpg",
+   "url_pagina": "https://umblu-teleleu.ro/biserica-sfioan/",
+   "descriere": "Pridvorul cu trei arcade",
+   "autor": "",
+   "an": "2022",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan9_1024x768.jpg",
+   "url_pagina": "https://umblu-teleleu.ro/biserica-sfioan/",
+   "descriere": "Pridvorul, cornișa și baza turlei",
+   "autor": "",
+   "an": "2022",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsește pridvorul de vest",
+    "in_fotografie": "Pridvor deschis cu trei arcade pe coloane albe cu capiteluri, cornișă cu creneluri mici, cruce și trepte",
+    "in_randare": "Perete plat cu o singură ușă arcuită",
+    "imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan1_768x1024.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește mozaicul din timpanul arcuit",
+    "in_fotografie": "Lunetă mare cu mozaic deasupra pridvorului",
+    "in_randare": "Fereastră semicirculară goală",
+    "imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan2_1200x700.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Turla de peste intrare are alt acoperiș",
+    "in_fotografie": "Foișor octogonal cu goluri arcuite și acoperiș scund în fațete",
+    "in_randare": "Tambur cu ferestre și calotă semisferică",
+    "imagine": "https://umblu-teleleu.ro/wp-content/uploads/2022/07/ioan1_768x1024.jpg"
+   }
+  ]
+ }
+}

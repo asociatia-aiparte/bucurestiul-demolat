@@ -1,0 +1,211 @@
+{
+ "id": "iml",
+ "nume": "Institutul Medico-Legal",
+ "rezumat": "Institutul asociat cu Mina Minovici, inaugurat în 1892, pe malul Dâmboviței, lângă Căuzași. Clădirea a fost demolată în 1985.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Institutul a fost inaugurat la 20 decembrie 1892, când Mina Minovici i-a devenit director. Primăria Bucureștiului a plătit 87.000 de lei, iar statul a adăugat 50.000. Wikipedia îl indică drept arhitect pe Cristofi Cerchez. Pagina despre Cerchez din aceeași enciclopedie nu trece institutul în lista lucrărilor sale.",
+   "surse": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La început i s-a spus Morga. Numele de Institut Medico-Legal a venit în 1898. În 1925 clădirea a fost extinsă cu un amfiteatru, laboratoare și o sală de bibliotecă. Pe planul din 1911 apare tot sub numele popular de Morgă. În curte exista un paraclis, o capelă cu cupolă și lanternă, fotografiată în 1985.",
+   "surse": [
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Un fost locuitor din zonă își amintește, într-un comentariu, că treceau pe lângă morgă și priveau pe ferestrele de la subsol, dinspre Dâmbovița. Institutul avea și un muzeu și o bibliotecă cu rafturi din lemn sculptat.",
+   "surse": [
+    "s5",
+    "s4",
+    "s7"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Clădirea a fost dărâmată în 1985, în august după o sursă. Cărțile au stat în lăzi circa trei ani, în subsolurile unui sediu provizoriu de lângă Piața Obor. Rafturile sculptate și scara în spirală s-au pierdut. Colecția muzeului a fost împărțită între mai multe morgi și o parte din piese a dispărut.",
+   "surse": [
+    "s2",
+    "s4",
+    "s7"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Noul sediu, pe Șoseaua Vitan-Bârzești, a fost gata în 1989. Proiectul este al unui colectiv de la Proiect București, condus de arhitectul Valentin Vișan. Muzeul s-a redeschis în 1992 și a refolosit scări de marmură și balustrade din clădirea veche. Cititorii unui articol despre zonă spun că pe locul vechi se află Biblioteca Națională.",
+   "surse": [
+    "s2",
+    "s7",
+    "s5"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1892",
+  "arhitect": "Cristofi Cerchez (după Wikipedia)",
+  "ctitor_sau_comanditar": "Primăria Bucureștiului și statul român",
+  "proprietar_interbelic": "",
+  "adresa": "Splaiul Dâmboviței, zona Căuzași",
+  "an_demolare": "1985",
+  "azi_pe_loc": "Biblioteca Națională (după mărturii din comentarii)"
+ },
+ "contradictii": [
+  "Un comentariu din Simply Bucharest pune pe locul Bibliotecii Naționale biserica Sf. Nicolae-Sârbi, altul spune că acolo era institutul. Localizarea exactă nu este verificată pe un plan suprapus."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Mina Minovici",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Mina_Minovici",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Institutul Medico-Legal",
+   "autor": "Jurnalul",
+   "an": "",
+   "url": "https://jurnalul.ro/vechiul-site/old-site/suplimente/editie-de-colectie/institutul-medico-legal-4904.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Cristofi Cerchez",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Cristofi_Cerchez",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Articol despre biblioteca institutului (Journal of Medicine and Biology)",
+   "autor": "",
+   "an": "",
+   "url": "https://webbut.unitbv.ro/index.php/jmb/article/download/9818/6382/18260",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare",
+   "autor": "Cristian Malide",
+   "an": "2012",
+   "url": "https://www.simplybucharest.ro/?p=10816",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s6",
+   "titlu": "Paraclisul Institutului medico-legal din București",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/paraclisul-institutului-medico-legal/paraclisul-institutului-medico-legal-din-bucuresti-1317.html",
+   "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "s7",
+   "titlu": "Exponatele din muzeu se deteriorează",
+   "autor": "Adevărul",
+   "an": "",
+   "url": "https://adevarul.ro/stil-de-viata/cultura/exponatele-din-muzeu-se-deterioreaza-iar-de-1298250.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml-panoramic1.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=10816",
+   "descriere": "Intrarea rotunjită și aripa laterală, din intersecție",
+   "autor": "Cristian Malide",
+   "an": "1985 sau 1987",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/cauzasi1985-029.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=10816",
+   "descriere": "Corpul cu etaj și paraclisul, din stradă",
+   "autor": "Cristian Malide",
+   "an": "1985 sau 1987",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=10816",
+   "descriere": "Paraclisul de aproape, cu gardul și poarta",
+   "autor": "Cristian Malide",
+   "an": "1985 sau 1987",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/cauzasi1985-044.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=10816",
+   "descriere": "Vedere de pe bloc: calcanul cu iederă și liceul",
+   "autor": "Cristian Malide",
+   "an": "1985 sau 1987",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 4,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsește corpul mare al institutului, legat de intrarea rotunjită",
+    "in_fotografie": "Două aripi lungi, cu parter cu ferestre arcuite, etaj cu ferestre dreptunghiulare, cornișă, atic plat și frontoane triunghiulare",
+    "in_randare": "Intrarea apare aproape ca un pavilion rotund izolat, în spatele lui se vede doar o mică porțiune de clădire",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/cauzasi1985-029.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Forma intrării este greșită",
+    "in_fotografie": "Front rotunjit, lipit de clădire, cu perete, pilaștri și puține coloane libere (două flanchează ușa), trepte late",
+    "in_randare": "Rotondă deschisă cu un șir des de coloane libere, mult ieșită în față",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml-panoramic1.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Acoperișul intrării",
+    "in_fotografie": "Calotă joasă în trepte, cu un tambur poligonal cu acoperiș teșit deasupra, fără vas decorativ",
+    "in_randare": "Calotă netedă cu un vas ornamental mare în vârf",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml-panoramic1.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Gardul",
+    "in_fotografie": "Treptele intrării dau direct în stradă; lateral este zid plin tencuit, cu stâlpi",
+    "in_randare": "Grilaj de fier continuu cu stâlpi cu vase, chiar în fața intrării",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml-panoramic1.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Paraclisul nu se vede în această randare",
+    "in_fotografie": "Capelă cu cupolă închisă la culoare și lanternă, lângă corpul institutului",
+    "in_randare": "Nu apare în cadru; prezența lui în model trebuie verificată din alt unghi",
+    "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/iml.jpg"
+   }
+  ]
+ }
+}

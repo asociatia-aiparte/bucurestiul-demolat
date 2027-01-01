@@ -1,0 +1,113 @@
+{
+ "id": "farmacia44",
+ "nume": "Farmacia nr. 44",
+ "rezumat": "Farmacie de cartier la parterul unei clădiri de colț, la Theodor Speranția nr. 1. Înainte de naționalizare se numea Georgian.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul construcției, arhitectul sau cel care a comandat clădirea.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Clădirea avea trei niveluri și stătea la colțul cu strada Vulturilor, aproape de Poșta Vitan. Farmacia ocupa parterul. O fotografie de Cristian Popescu arată un colț cu bovindouri și frontoane curbe la mansardă.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Farmacia purta numele Georgian. Sursa nu spune cine era farmacistul și nici cine deținea imobilul.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "După naționalizarea din 1949, pe Calea Dudești au rămas trei farmacii de stat în lista sursei. Una dintre ele era nr. 44, fosta Georgian.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Data exactă a demolării acestei clădiri nu apare în paginile citite. Clădirile vecine din Piața Vitan, cum ar fi cinematograful, au fost dărâmate în septembrie 1987, pentru noul Centru Civic.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm ce s-a salvat din farmacie și cine locuia la etaje.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Theodor Speranția nr. 1, colț cu strada Vulturilor",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Theodor Speranția, o stradă din zona crepusculară (I)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2015",
+   "url": "https://bucurestiivechisinoi.ro/2015/11/theodor-sperantia-o-strada-din-zona-crepusculara-i/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Dudești, farmaciile (I)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2015",
+   "url": "https://bucurestiivechisinoi.ro/2015/11/calea-dudesti-farmaciile-i/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Calea Dudești așa cum arăta în ianuarie 1980",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2021",
+   "url": "https://bucurestiivechisinoi.ro/2021/04/calea-dudesti-asa-cum-arata-in-ianuarie-1980/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-foto-01.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2015/11/theodor-sperantia-o-strada-din-zona-crepusculara-i/",
+   "descriere": "Colțul cu strada Vulturilor și Farmacia nr. 44",
+   "autor": "Cristian Popescu",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Detalii de acoperiș",
+    "in_fotografie": "Coș vizibil lângă frontonul central, medalion și friză în fronton; casă vecină lipită în dreapta",
+    "in_randare": "Fronton neted, fără coș",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-foto-01.jpg"
+   }
+  ]
+ }
+}

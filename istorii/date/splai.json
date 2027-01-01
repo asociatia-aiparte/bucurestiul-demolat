@@ -1,0 +1,133 @@
+{
+ "id": "splai",
+ "nume": "Malul drept al Splaiului",
+ "rezumat": "Frontul dinspre dealul Mihai Vodă, cu străzi mici care porneau din Splai. A dispărut în mare parte în anii 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Cheiul de azi vine din regularizarea Dâmboviței, făcută în jurul anilor 1880 după planurile lui Grigore Cerchez. Nu am găsit o istorie a caselor de pe fiecare stradă.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Circul Sidoli, înființat în 1874 de italianul Theodor Sidoli, a avut întâi o clădire pe locul hotelului Cișmigiu de azi, arsă în 1887. În 1888 s-a ridicat una nouă la intersecția străzilor Poliției și Sapienței. Circul a dispărut din oraș în vara lui 1933.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Nu am găsit date despre proprietarii caselor. Circul ținea de numele Sidoli până la dispariția lui.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Cartierul Uranus-Izvor a fost șters pentru Casa Republicii. În zonă au dispărut în 1984 bisericile Albă-Postăvari, Spirea Veche și Izvorul Tămăduirii. Schitul Maicilor a fost mutat în 1982, iar biserica Mihai Vodă în 1985.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit nimic sigur despre strada Brutus. Pentru strada Sapienței avem doar fotografii legendate.",
+   "surse": [
+    "s4"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Splaiul Independenței, între Podul Mihai Vodă și Piața Operetei",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": "zona Parcului Izvor și a Centrului Civic"
+ },
+ "contradictii": [
+  "Data mutării bisericii Mihai Vodă diferă între surse (1984 sau 1985)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Podurile Dâmboviței, un scurt istoric, partea I",
+   "autor": "Once Upon A Time in Bucharest",
+   "an": "2020",
+   "url": "https://ouatib.blogspot.com/2020/01/podurile-dambovitei-un-scurt-istoric_21.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "ATUNCI ȘI ACUM: Cheiul Dâmboviței în zona străzii Mihai Vodă",
+   "autor": "Agerpres",
+   "an": "2019",
+   "url": "https://bucurestiivechisinoi.ro/2019/01/atunci-si-acum-cheiul-dambovitei-in-zona-strazii-mihai-voda/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Circul Sidoli, istoria uitată a primului circ profesionist din România",
+   "autor": "",
+   "an": "",
+   "url": "https://www.cotidianul.ro/circul-sidoli-istoria-uitata-a-primului-circ-profesionist-din-romania/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "La poalele dealului Mihai Vodă",
+   "autor": "",
+   "an": "2009",
+   "url": "http://bucharestunknown.blogspot.com/2009/11/la-poalele-dealului-mihai-voda-se-afla.html",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2019/01/atunci-si-acum-cheiul-dambovitei-in-zona-strazii-mihai-voda/",
+   "descriere": "Podul Mihai Vodă în 1961 și cheiul azi (colaj)",
+   "autor": "Radu Cristescu / AGERPRES (1961)",
+   "an": "1961",
+   "licenta": "© AGERPRES",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzOBr_PFf1YWBNbLin_o5vt3uVU5Ur-Axj92-zQ15btvOU_-gGDGDAbGkt8Jp5x_SzSEqslSjOaGR56RglBpPWV37c5rljWEeKAtcu4M6jO8CC5mi3gwSHCiCJlgxoddfOrwQPDphGGWG1/s1600-h/strada+sf.apostoli+catre+mihai+voda,+str+sapientei+unde+este+masina+parcata.jpg",
+   "url_pagina": "http://bucharestunknown.blogspot.com/2009/11/la-poalele-dealului-mihai-voda-se-afla.html",
+   "descriere": "Strada Sf. Apostoli spre Mihai Vodă, cu strada Sapienței",
+   "autor": "Dan Vartanian",
+   "an": "",
+   "licenta": "",
+   "vazuta": false
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Blocul de colț cu balcoane rotunjite (amplasare de verificat)",
+    "in_fotografie": "Bloc interbelic înalt, cu colț și balcoane rotunjite și firma „ISVOR”, lângă pod și chei.",
+    "in_randare": "Blocul mare din stânga e o cutie plată cu cinci niveluri; nu e sigur că e același loc.",
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Șinele de tramvai",
+    "in_fotografie": "Tramvaiul trece pe pod și pe chei.",
+    "in_randare": "Pavaj fără șine pe malul modelat.",
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg"
+   }
+  ]
+ }
+}

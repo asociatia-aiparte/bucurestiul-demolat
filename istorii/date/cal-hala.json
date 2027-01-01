@@ -1,0 +1,136 @@
+{
+ "id": "cal-hala",
+ "nume": "Hala Traian",
+ "rezumat": "Hală comercială de metal și cărămidă, inaugurată în 1896 și proiectată de arhitectul italian Giulio Magni. Există și azi.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Hala a fost inaugurată în 1896, după un proiect de Giulio Magni. Modelul au fost halele din Paris. Este construită din metal și cărămidă și a apărut în cartierul evreiesc al orașului.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La început avea parter și subsol. La parter erau magazine de carne, legume și coloniale. Scări coborau la subsol, unde erau bazine pentru pește viu, depozite, ventilatoare și instalații frigorifice.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Este monument istoric. Fotografii din 2024 arată fațada în dungi, marele arc vitrat, numele sculptat sub fronton și magazine moderne la parter.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit cine administra hala în interbelic, ce s-a întâmplat cu ea la naționalizare și când a fost restaurată.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1896 (inaugurare)",
+  "arhitect": "Giulio Magni",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Călărașilor 133",
+  "an_demolare": "",
+  "azi_pe_loc": "hala există, cu magazine la parter"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hala Traian din București",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://ro.wikipedia.org/wiki/Hala_Traian_din_Bucure%C8%99ti",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Bucharest - Hala Traian 01 (fotografie)",
+   "autor": "Joe Mabel",
+   "an": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Bucharest_-_Hala_Traian_01.jpg",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bucharest_-_Hala_Traian_01.jpg",
+   "descriere": "Fațada principală și latura lungă",
+   "autor": "Joe Mabel",
+   "an": "2024",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Hala_Traian%2C_Calea_C%C4%83l%C4%83ra%C8%99ilor_133_-_1.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Hala_Traian,_Calea_C%C4%83l%C4%83ra%C8%99ilor_133_-_1.jpg",
+   "descriere": "Latura lungă cu rândul de ferestre de la etaj",
+   "autor": "Nicubunu",
+   "an": "2013",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Hala_Traian_%281%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Hala_Traian_(1).jpg",
+   "descriere": "Vedere de colț",
+   "autor": "Razvan Socol",
+   "an": "2011",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsește rândul de ferestre de la etaj pe latura lungă",
+    "in_fotografie": "Deasupra parterului, șir continuu de ferestre înalte pe toată latura",
+    "in_randare": "Perete orb, doar cu dungi de cărămidă",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Aripile fațadei principale nu au ferestre la etaj",
+    "in_fotografie": "De fiecare parte a arcului, ferestre la etaj care urmează panta frontonului",
+    "in_randare": "Aripile laterale au zid gol la etaj, cu ferestre doar lângă arc",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Frontonul are altă formă",
+    "in_fotografie": "Fronton triunghiular cu cartuș sculptat și numele HALA TRAIAN gravat",
+    "in_randare": "Coronament rotunjit cu un cerc; numele pe o firmă deasupra ușii",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Luminatorul de pe acoperiș aproape lipsește",
+    "in_fotografie": "Bandă lungă de ferestre de-a lungul coamei",
+    "in_randare": "Doar un mic volum cu geam lângă fațadă, din acest unghi",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Arcul mare",
+    "in_fotografie": "Arc larg cu ancadrament alb și fronton mic în interiorul vitrajului",
+    "in_randare": "Arc mai îngust, cu bolțari alternanți roșu și alb, fără frontonul mic",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bucharest_-_Hala_Traian_01.jpg"
+   }
+  ]
+ }
+}

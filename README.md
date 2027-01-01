@@ -1,5 +1,7 @@
 # Bucureștiul demolat
 
+**Vrei să ajuți?** Citește [cum contribui](CONTRIBUTING.md) și alege o clădire din [lista de sarcini](docs/SARCINI.md). Poți ajuta și fără cunoștințe tehnice, cu o fotografie sau o amintire.
+
 Reconstituirea 3D a centrului Bucureștiului dinaintea demolărilor din anii 1980: Piața Unirii, Uranus, Mihai Vodă, Dealul Mitropoliei, Calea Rahovei, Căuzași, Văcărești, Dudești și Mănăstirea Văcărești. Un strat separat arată Piața Unirii pe la 1900.
 
 - **Pagina publică:** https://claude.ai/artifact/4THqszHuobaP3wWREK9i7Q
@@ -27,6 +29,7 @@ npm start                           # http://127.0.0.1:8124/pub/index.html
 | `nou/` | pagina: `index.html`, `app.js` (interfața), `viewer.js` (3D-ul), `config.js` |
 | `bl/` | imaginile fotorealiste, cu Blender Cycles |
 | `date/`, `hm/` | date de intrare: altitudini, contururi din planuri |
+| `istorii/` | istoria fiecărui loc, cu surse și imagini: fișe JSON, tabele CSV și baza de date SQLite; documentul de citit este [docs/ISTORII.md](docs/ISTORII.md) |
 | `docs/` | inventarul surselor, măsurătorile, deciziile, ghidul pentru developeri |
 | `pachet_extra/` | ce intră în plus în pachetul de instalat pe server |
 | `casa-alimanisteanu/` | prima reconstituire, din care a pornit proiectul |
@@ -44,3 +47,7 @@ npm start                           # http://127.0.0.1:8124/pub/index.html
 ## Regula proiectului
 
 Fiecare clădire are o sursă sau spune deschis că este presupusă. O modificare fără sursă în `site/surse.js` nu trece de `npm test`.
+
+## Licențe
+
+Codul este sub licența MIT ([LICENSE](LICENSE)). Modelul 3D, imaginile randate, textele și tabelele sunt sub CC BY-SA 4.0 ([LICENSE-CONTINUT.md](LICENSE-CONTINUT.md)). Fotografiile și datele altora au regimul lor, scris în [docs/LICENTE.md](docs/LICENTE.md).

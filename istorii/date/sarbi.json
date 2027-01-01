@@ -1,0 +1,29 @@
+{
+ "id": "sarbi",
+ "nume": "Biserica Sf. Nicolae-Sârbi",
+ "rezumat": "Biserică din secolul al XVII-lea de lângă Calea Văcărești, cu intrarea prin strada Pitagora. A fost demolată în 1985.",
+ "sectiuni": [
+  {"titlu": "Construcția", "text": "Biserica data din secolul al XVII-lea. Sursele citite nu dau ctitorul și nu explică numele „Sârbi”.", "surse": ["s1"]},
+  {"titlu": "Evoluția", "text": "Fotografiile arată o biserică deschisă la culoare, în formă de navă, cu clopotniță pătrată și turlă mare cu mai multe laturi. Turla se încheia cu o lanternă. Fațada de vest avea fronton și trei ferestre în formă de stea deasupra intrării arcuite.", "surse": ["s2", "s3", "s4"]},
+  {"titlu": "Povești", "text": "Stătea cu spatele la Calea Văcărești, pe unde treceau tramvaiele, iar intrarea era prin strada Pitagora. Semăna atât de mult cu Sf. Nicolae-Jitnița, aflată în apropiere și cu același hram principal, încât cele două sunt adesea confundate.", "surse": ["s2"]},
+  {"titlu": "Demolarea", "text": "Lista lui Marius Comper consemnează demolarea în septembrie 1985.", "surse": ["s1"]},
+  {"titlu": "Azi", "text": "Locul ei este lângă Biblioteca Națională, pe bulevardul Unirii.", "surse": ["s1", "s2"]}
+ ],
+ "fapte": {"an_constructie": "secolul al XVII-lea", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Calea Văcărești, cu intrarea prin strada Pitagora, după strada Bradului", "an_demolare": "1985", "azi_pe_loc": "zona Bibliotecii Naționale"},
+ "contradictii": ["Proiectul dă anul 1692. Sursele citite spun doar secolul al XVII-lea."],
+ "surse": [
+  {"id": "s1", "titlu": "Bisericile Bucureștilor", "autor": "Marius Comper", "an": "", "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/", "tip": "articol", "citita": true},
+  {"id": "s2", "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare (articol și comentarii)", "autor": "Cristian Malide", "an": "2012", "url": "https://www.simplybucharest.ro/?p=10816", "tip": "blog", "citita": true},
+  {"id": "s3", "titlu": "Biserica Sf. Nicolae Sârbi din București (fațada)", "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina", "an": "1938", "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-sfantul-nicolae-sarbi/biserica-sf-nicolae-sarbi-din-bucuresti-1310.html", "tip": "arhivă", "citita": true},
+  {"id": "s4", "titlu": "Biserica Sfântul Nicolae-Sârbi, demolată în perioada comunistă", "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina", "an": "1978", "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-sfantul-nicolae-sarbi/biserica-sfantul-nicolae-sarbi-din-bucuresti-demolata-in-perioada-comunista-1312.html", "tip": "arhivă", "citita": true}
+ ],
+ "imagini": [
+  {"url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-sf-nicolae-sarbi-din-bucuresti-1312.jpg", "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-sfantul-nicolae-sarbi/biserica-sfantul-nicolae-sarbi-din-bucuresti-demolata-in-perioada-comunista-1312.html", "descriere": "Dinspre altar, cu turla și lanterna", "autor": "Ziarul Lumina", "an": "1978", "licenta": "", "vazuta": true},
+  {"url_imagine": "", "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-sfantul-nicolae-sarbi/biserica-sf-nicolae-sarbi-din-bucuresti-1310.html", "descriere": "Fațada cu ferestre în stea", "autor": "Ziarul Lumina", "an": "1938", "licenta": "", "vazuta": true}
+ ],
+ "verificare": {"imagini_comparate": 2, "concluzie": "corespunde în mare", "diferente": [
+  {"gravitate": "mare", "ce": "Lipsește lanterna de pe turla mare", "in_fotografie": "Deasupra cupolei este o lanternă înaltă și subțire, cu cupoletă și cruce", "in_randare": "Cupola are doar un buton mic și crucea", "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-sf-nicolae-sarbi-din-bucuresti-1312.jpg"},
+  {"gravitate": "medie", "ce": "Gardul și strada din spatele altarului", "in_fotografie": "Gard cu soclu și grilaj, trotuar și linii de tramvai", "in_randare": "Iarbă până la ziduri, fără gard și fără linii în acest cadru", "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-sf-nicolae-sarbi-din-bucuresti-1312.jpg"},
+  {"gravitate": "mica", "ce": "Fațada cu ferestre în stea nu apare în randare", "in_fotografie": "Fronton, trei ferestre în stea și intrare arcuită", "in_randare": "Cadrul arată doar absidele; fațada trebuie verificată din alt unghi", "imagine": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-sfantul-nicolae-sarbi/biserica-sf-nicolae-sarbi-din-bucuresti-1310.html"}
+ ]}
+}

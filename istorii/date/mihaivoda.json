@@ -1,0 +1,159 @@
+{
+ "id": "mihaivoda",
+ "nume": "Biserica Mihai Vodă",
+ "rezumat": "Ctitoria lui Mihai Viteazul de la sfârșitul secolului XVI. În 1984-1985 a fost mutată cu 289 de metri, iar mănăstirea din jur a fost demolată.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Mihai Viteazul a ctitorit mănăstirea pe un deal de lângă Dâmbovița. Sursele dau ani între 1589 și 1591. Lista monumentelor spune că a fost cel mai vechi ansamblu mănăstiresc păstrat din centrul Bucureștiului.",
+   "surse": [
+    "s1",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Legenda spune că Mihai, osândit la moarte de Alexandru cel Rău, s-a rugat la icoana Sfântului Nicolae din biserica Albă-Postăvari. A fost cruțat și a făgăduit o mănăstire în cinstea sfântului. Tudor Vladimirescu s-a adăpostit aici în 1821.",
+   "surse": [
+    "s2",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Biserica a primit un pridvor de lemn pe la 1834. În 1935 arhitectul Emil Costescu a condus o restaurare, care a refăcut turlele, iar Costin Petrescu a pictat interiorul. Alte reparații au urmat cutremurului din 1940, ultima în 1954-1956.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Ansamblul găzduia Arhivele Statului. Comisiunea Monumentelor Istorice a restaurat biserica.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Istoricul Dinu C. Giurescu a scris în decembrie 1984 o petiție împotriva demolărilor, alături de alți istorici, apoi memorii către Patriarhie și conducerea de partid. Nu au fost ascultate. Biserica și clopotnița au fost mutate, restul a fost demolat. Lucrarea de mutare a condus-o inginerul Eugen Iordăchescu. Biserica, de circa 3.100 de tone, a mers 289 de metri spre est și a coborât cu aproape 6 metri.",
+   "surse": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Biserica este pe strada Sapienței, ascunsă după blocuri. A stat părăsită până în 1994, când a început restaurarea sub preotul Adrian Beldeanu.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1589-1594",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Mihai Viteazul",
+  "proprietar_interbelic": "statul; ansamblul era sediul Arhivelor Statului",
+  "adresa": "azi Strada Sapienței 4",
+  "an_demolare": "mutată în 1984-1985",
+  "azi_pe_loc": "Parcul Izvor și zona Centrului Civic pe locul inițial"
+ },
+ "contradictii": [
+  "Anul ctitoriei: 1589 (Unknown Bucharest), 1589-1591 (Jurnalul), 1591 (lista monumentelor), 1594 în proiectul nostru.",
+  "Data mutării: 1984 (lista monumentelor), toamna 1984 - primăvara 1985 (Ziarul Lumina), 1985 (Jurnalul).",
+  "Cota coborârii: 6,20 m (lista monumentelor) sau 5,9 m, calculat din cotele Ziarului Lumina."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Ansamblul Bisericii Mihai Vodă (LMI B-II-a-A-19644)",
+   "autor": "",
+   "an": "",
+   "url": "http://www.monumenteromania.ro/index.php/monumente/detalii/ro/Ansamblul%20Bisericii%20Mihai%20Voda/1958",
+   "tip": "oficial",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Biserici mutate din calea dictatorilor",
+   "autor": "Ziarul Lumina",
+   "an": "",
+   "url": "https://ziarullumina.ro/actualitate-religioasa/documentar/biserici-mutate-din-calea-dictatorilor-60124.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Mănăstirea Mihai Vodă",
+   "autor": "Jurnalul Național",
+   "an": "",
+   "url": "https://jurnalul.ro/vechiul-site/old-site/suplimente/editie-de-colectie/manastirea-mihai-voda-4902.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Povestea mănăstirii Mihai Vodă",
+   "autor": "",
+   "an": "2009",
+   "url": "http://bucharestunknown.blogspot.com/2009/11/povestea-manastirii-mihai-voda.html",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mihai_Vod%C4%83_Monastery%2C_Bucharest_%28MAR_2023%29_-_img_03.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Mihai_Vod%C4%83_Monastery,_Bucharest_(MAR_2023)_-_img_03.jpg",
+   "descriere": "Latura altarului, după mutare",
+   "autor": "Chainwit",
+   "an": "2023",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Manastirea_Mihai_Voda_prezent.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Manastirea_Mihai_Voda_prezent.jpg",
+   "descriere": "Turlele bisericii și clopotnița",
+   "autor": "Pixi",
+   "an": "2007",
+   "licenta": "CC BY 2.5",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Manastirea_Mihai_Voda_prezent_fata.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Manastirea_Mihai_Voda_prezent_fata.jpg",
+   "descriere": "Latura cu intrarea",
+   "autor": "Pixi",
+   "an": "2007",
+   "licenta": "CC BY 2.5",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mihai_Vod%C4%83_Monastery%2C_Bucharest%2C_Romania%2C_during_its_demolition_in_1986.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Mihai_Vod%C4%83_Monastery,_Bucharest,_Romania,_during_its_demolition_in_1986.jpg",
+   "descriere": "Ansamblul în timpul demolării",
+   "autor": "Cristian Zaharia",
+   "an": "1986",
+   "licenta": "Public domain",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 4,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Culoarea acoperișurilor",
+    "in_fotografie": "Tablă verde-măsliniu închis, cupole mai bombate și nervurate.",
+    "in_randare": "Gri-verzui deschis, cupole mai turtite.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Manastirea_Mihai_Voda_prezent.jpg"
+   }
+  ]
+ }
+}

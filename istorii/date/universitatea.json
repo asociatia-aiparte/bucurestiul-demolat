@@ -1,0 +1,137 @@
+{
+ "id": "universitatea",
+ "nume": "Universitatea",
+ "rezumat": "Palatul Universității, început în 1857 și extins până în 1926. A fost lovit de bombe în 1944 și funcționează și azi.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Lucrările au început în octombrie 1857, pe locul mănăstirii Sfântul Sava, și s-au încheiat în decembrie 1869. Alexandru Orăscu a proiectat palatul. Theodor Aman a gândit frontonul „Minerva ocrotind artele și științele”, sculptat de Karl Storck și colaboratorii lui. Deasupra stăteau un vultur încoronat și doi grifoni.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Corpurile laterale s-au ridicat între 1912 și 1926, după planurile lui Nicolae Ghica-Budești.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Clădirea era a Universității. La început a adăpostit și Senatul, Academia, biblioteca centrală și Școala de Arte Frumoase. Cu timpul, spațiul a revenit facultăților.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "La lucrările recente au ieșit la iveală ruine din secolul XVII ale Academiei de la Sfântul Sava.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Nu a fost demolată. Bombardamentele din 1944 au distrus aproape tot ansamblul sculptural. Refacerea de după război a simplificat fațada centrală, iar sculpturile au dispărut.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Este în consolidare și restaurare. Universitatea anunța pentru august 2026 remontarea vulturului și a grifonilor, în bronz, de Alexandru, Teodor și Ștefan Siminic.",
+   "surse": [
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1857-1869; aripi 1912-1926",
+  "arhitect": "Alexandru Orăscu; Nicolae Ghica-Budești (aripile)",
+  "ctitor_sau_comanditar": "statul",
+  "proprietar_interbelic": "Universitatea din București",
+  "adresa": "Piața Universității",
+  "an_demolare": "",
+  "azi_pe_loc": "Palatul Universității"
+ },
+ "contradictii": [
+  "Nu am verificat dacă remontarea anunțată pentru august 2026 a avut loc."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Bucharest Centennial: The Bucharest University Palace",
+   "autor": "",
+   "an": "2018",
+   "url": "https://www.romania-insider.com/news/bucharest-centennial-university-palace-2018",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "History Restored. The Eagle and Two Griffins",
+   "autor": "Universitatea din București",
+   "an": "2026",
+   "url": "https://unibuc.ro/istoria-restaurata-vulturul-si-cei-doi-grifoni-vor-fi-reamplasati-pe-frontonul-palatului-universitatii-din-bucuresti/?lang=en",
+   "tip": "oficial",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg",
+   "descriere": "Fațada spre piață cu statuia lui Mihai Viteazul",
+   "autor": "Willy Pragher",
+   "an": "1971",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu,_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg",
+   "descriere": "Colțul cu rotondă al Universității și hotelul Intercontinental",
+   "autor": "Willy Pragher",
+   "an": "1971",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Etajul nobil al corpului central",
+    "in_fotografie": "Deasupra parterului e un rând de ferestre înalte, arcuite, apoi un rând de ferestre dreptunghiulare mai mici.",
+    "in_randare": "Deasupra parterului sunt două rânduri de ferestre dreptunghiulare; arcadele apar numai la parter.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Mansarda și pavilioanele",
+    "in_fotografie": "Mansardă înaltă cu lucarne mari cu fronton, pe două registre; pavilion cu acoperiș înalt, fronton curb și statui pe coloane.",
+    "in_randare": "Mansardă mai joasă cu lucarne mici și un fronton triunghiular; statuile lipsesc.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Statuia ecvestră din față",
+    "in_fotografie": "În 1971 statuia lui Mihai Viteazul stă pe soclu în fața fațadei.",
+    "in_randare": "Nu apare în piață.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bukarest-_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095284b.jpeg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Lucarnele cupolei de colț",
+    "in_fotografie": "Trei lucarne mari, bogat ornamentate, și un lanternou înalt.",
+    "in_randare": "Lucarne mici și simple. Restul rotondei corespunde bine.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bukarest-_Hotel_Intrcontinental_vom_Boulevard_Nicolai_Balcescu%2C_Vordergrund_Ecke_der_Universit%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._095274a.jpeg"
+   }
+  ]
+ }
+}

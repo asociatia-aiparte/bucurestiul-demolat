@@ -1,0 +1,74 @@
+{
+ "id": "obo-sud",
+ "nume": "Casele dinspre Tunari",
+ "rezumat": "Front de case joase cu prăvălii pe Șoseaua Ștefan cel Mare. Nu am găsit surse care să descrie aceste case.",
+ "sectiuni": [
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit când au fost ridicate casele, cine le-a deținut în interbelic, cum arătau sau când au dispărut. Modelul arată case tipice.",
+   "surse": []
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Șoseaua a fost lărgită și modernizată între 1978 și 1982. Sursa spune că zona dintre străzile Tunari și Aurel Vlaicu a fost exceptată de la refacerea frontului.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "La capătul dinspre Aurel Vlaicu, un bloc a fost mutat 14,4 metri în 1983, ca să facă loc șoselei.",
+   "surse": [
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Șoseaua Ștefan cel Mare, zona Tunari",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Arhitectura exceptează zona Tunari - Aurel Vlaicu de la lucrări, ceea ce pune sub semnul întrebării data demolării caselor dinspre Tunari."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Problematic analogies: time jump",
+   "autor": "Adrian Bălteanu",
+   "an": "2011",
+   "url": "https://arhitectura-1906.ro/en/2011/05/problematic-analogies-time-jump/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Un bloc de 3.100 de tone a fost mutat în șase ore",
+   "autor": "Evenimentul Zilei",
+   "an": "",
+   "url": "https://evz.ro/un-bloc-de-3100-de-tone-a-fost-mutat-in-sase-ore-cu-tot-cu-oamenii-din-el.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Bukarest-_Neue_Wohnh%C3%A4user%2C_Boulevard_Cel_Mare_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094551.jpeg",
+   "descriere": "Blocurile noi de pe Ștefan cel Mare, 19 mai 1971",
+   "autor": "Willy Pragher",
+   "an": "1971",
+   "licenta": "CC BY 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "nu s-a putut verifica",
+  "diferente": []
+ }
+}

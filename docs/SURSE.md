@@ -24,4 +24,4 @@ Când două planuri se contrazic, are întâietate cel mai apropiat de momentul 
 
 ## Fotografii văzute, dar neincluse aici
 
-Repository-ul nu conține fotografii protejate, nici fotografiile trimise de Andreea în conversații. Între ele sunt fotografia color a Școlii Romanescu, din 1979, de Adrian Mureșan, și o fotografie interbelică a Arhivelor Statului, cu autor necunoscut nouă. După ele au fost refăcute cele două clădiri.
+Repository-ul nu conține fotografii protejate, nici fotografiile trimise echipei în particular. Între ele sunt fotografia color a Școlii Romanescu, din 1979, de Adrian Mureșan, și o fotografie interbelică a Arhivelor Statului, cu autor necunoscut nouă. După ele au fost refăcute cele două clădiri.

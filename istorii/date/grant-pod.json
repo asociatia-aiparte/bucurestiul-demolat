@@ -1,0 +1,27 @@
+{
+ "id": "grant-pod",
+ "nume": "Podul Grant vechi",
+ "rezumat": "Pod rutier și pietonal din metal, peste liniile de cale ferată dinspre Gara de Nord, între Calea Griviței și Calea Giulești. La începutul anilor 1980 a fost înlocuit cu un pod nou.",
+ "sectiuni": [
+  {"titlu": "Construcția", "text": "Podul a fost dat în folosință în 1909 sau 1910. Avea patru tabliere metalice de câte 42 de metri, cu grinzi cu zăbrele și calea jos, de tip Schwedler. Ele au fost recuperate de la podul peste Putna Seacă, pe linia Buzău-Mărășești. Numele îl amintește pe englezul Eduard Grant, soțul Zoei Golescu, întemeietorul unei turnătorii la Belvedere. Inginerul Robert Grant a participat la construirea podului.", "surse": ["s1", "s2"]},
+  {"titlu": "Evoluția", "text": "Mai târziu s-au adăugat spre Calea Griviței două deschideri de 10 metri, peste liniile Depoului București Călători. În 1929 podul a fost consolidat. În 1933 carosabilul a fost lărgit de la 5 la 6 metri, iar trotuarul a fost scos în consolă. Al doilea trotuar a apărut în 1939.", "surse": ["s1", "s2"]},
+  {"titlu": "Povești", "text": "Multă vreme a fost singura construcție de acest fel din România. A apărut în filme, într-un cântec al lui Gică Petrescu și în titlul unei cărți. O fotografie de arhivă din 1954, prezentată uneori drept Podul Grant, arată de fapt alt pod.", "surse": ["s1", "s2"]},
+  {"titlu": "Demolarea", "text": "La începutul anilor 1980 s-a construit podul nou, folosit și azi. Pile din podul vechi au rămas în picioare.", "surse": ["s2"]},
+  {"titlu": "Azi", "text": "Printre linii se vede o pilă de piatră cu două goluri arcuite, lângă podul nou.", "surse": ["s3"]}
+ ],
+ "fapte": {"an_constructie": "1909 sau 1910", "arhitect": "", "ctitor_sau_comanditar": "Căile Ferate (consolidări prin Atelierele Centrale de Poduri)", "proprietar_interbelic": "Căile Ferate Române (neconfirmat explicit)", "adresa": "între Calea Griviței și Calea Giulești", "an_demolare": "începutul anilor 1980", "azi_pe_loc": "podul nou și pile ale celui vechi"},
+ "contradictii": ["Anul dării în folosință: 1909 (Iordănescu și Georgescu, citați de Simply Bucharest) sau 1910 (Leonăchescu, citat de Bucureștii Vechi și Noi)."],
+ "surse": [
+  {"id": "s1", "titlu": "Nu e podul Grant! (I)", "autor": "C. D. Mocanu, Simply Bucharest", "an": "", "url": "https://www.simplybucharest.ro/?p=39472", "tip": "blog", "citita": true},
+  {"id": "s2", "titlu": "Podul Grant, o poveste ce dezvăluie pasiunea de început pentru o infrastructură modernă", "autor": "Bucureștii Vechi și Noi", "an": "2021", "url": "https://bucurestiivechisinoi.ro/2021/03/podul-grant-o-poveste-ce-dezvaluie-pasiunea-de-inceput-pentru-o-infrastructura-moderna/", "tip": "blog", "citita": true},
+  {"id": "s3", "titlu": "OldGrantBridge.JPG", "autor": "CristianChirita", "an": "", "url": "https://commons.wikimedia.org/wiki/File:OldGrantBridge.JPG", "tip": "arhivă", "citita": true}
+ ],
+ "imagini": [
+  {"url_imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/OldGrantBridge.JPG", "url_pagina": "https://commons.wikimedia.org/wiki/File:OldGrantBridge.JPG", "descriere": "Pila rămasă, cu două goluri arcuite", "autor": "CristianChirita", "an": "", "licenta": "domeniu public", "vazuta": true},
+  {"url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2021/03/Podul-Grant.png", "url_pagina": "https://bucurestiivechisinoi.ro/2021/03/podul-grant-o-poveste-ce-dezvaluie-pasiunea-de-inceput-pentru-o-infrastructura-moderna/", "descriere": "Cadru de film: trotuarul, balustrada și grinda cu zăbrele", "autor": "captură TVR", "an": "", "licenta": "", "vazuta": true},
+  {"url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2021/03/Podul-grant-poza-2.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2021/03/podul-grant-o-poveste-ce-dezvaluie-pasiunea-de-inceput-pentru-o-infrastructura-moderna/", "descriere": "Podul nou cu rampe, nu cel vechi", "autor": "", "an": "", "licenta": "", "vazuta": true}
+ ],
+ "verificare": {"imagini_comparate": 2, "concluzie": "corespunde în mare", "diferente": [
+  {"gravitate": "medie", "ce": "Pilele din piatră", "in_fotografie": "Zid lat de piatră cu două goluri arcuite, bosaje la arce și coronament ieșit", "in_randare": "Stâlpi simpli, îngusți; golurile arcuite nu se văd din acest unghi și trebuie verificate în model", "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/OldGrantBridge.JPG"}
+ ]}
+}

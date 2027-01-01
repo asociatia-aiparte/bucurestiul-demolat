@@ -1,0 +1,30 @@
+{
+ "id": "cra-biserica",
+ "nume": "Biserica Sf. Nicolae din Crângași",
+ "rezumat": "Biserica mahalalei Crângași, legată prin tradiție de anul 1564. A fost dărâmată la 21 mai 1986 pentru Lacul Morii.",
+ "sectiuni": [
+  {"titlu": "Construcția", "text": "O inscripție din biserică spunea că lăcașul s-a zidit, după tradiție, în 1564, și numea mai mulți ctitori, între care Dumitru și Maria și preotul Lupan Sincaru. O altă tradiție îl dă drept ctitor pe domnitorul Mircea Ciobanul.", "surse": ["s1"]},
+  {"titlu": "Evoluția", "text": "Între 1899 și 1937, în vremea preotului Constantin Bălteanu, pronaosul a fost prelungit și s-au adăugat un pridvor cu două camere laterale, un cafas și o turlă mare. Pictorul Potlovschi a repictat-o în 1914-1919, apoi a pictat-o din nou pictorul Priscariu. Cutremurul din 1940 a distrus turla mare și catapeteasma. Au fost refăcute în 1963, iar Veniamin Precup a pictat din nou între 1964 și 1968.", "surse": ["s1"]},
+  {"titlu": "Povești", "text": "Legenda spune că biserica era ascunsă între zăvoaie și bălți, ca loc de refugiu, cu un singur drum, peste un pod care se putea ridica.", "surse": ["s1"]},
+  {"titlu": "Demolarea", "text": "A fost prima clădire din cartier dărâmată, la 21 mai 1986, de Sfinții Constantin și Elena. După relatarea unui preot, demolarea nu fusese anunțată, iar muncitorii erau deja pe acoperiș când ultimul paroh, Vasile Boerescu, a venit să slujească. Obiectele de cult au ajuns la alte biserici. Din cimitir au fost mutate circa 11.000 de trupuri la Giulești-Sârbi. Unele au rămas pe loc, sub beton sau sub apă.", "surse": ["s1", "s2", "s3"]},
+  {"titlu": "Azi", "text": "Locul este acoperit de Lacul Morii.", "surse": ["s1", "s2"]}
+ ],
+ "fapte": {"an_constructie": "1564 (după tradiție)", "arhitect": "", "ctitor_sau_comanditar": "ctitori locali numiți în inscripție; tradiția îl amintește și pe Mircea Ciobanul", "proprietar_interbelic": "parohia", "adresa": "Strada Căpitan Grozeanu nr. 9", "an_demolare": "1986", "azi_pe_loc": "Lacul Morii"},
+ "contradictii": ["Ctitorul: inscripția numește familii locale, legenda îl numește pe Mircea Ciobanul.", "Piesele bisericii: o sursă spune că au mers la biserica Belvedere și la Sf. Ilie-Grant, alta la o biserică de pe strada Flămânda și la cimitirul Sârbi."],
+ "surse": [
+  {"id": "s1", "titlu": "Biserica Crângași și Lacul Morii", "autor": "Baciu dixit", "an": "2011", "url": "https://bacisme.wordpress.com/2011/08/12/biserica-crangasi-si-lacul-morii/", "tip": "blog", "citita": true},
+  {"id": "s2", "titlu": "Sistematizare și modernizare socialistă: cartierul Crângași", "autor": "", "an": "2023", "url": "https://asz.ro/wp-content/uploads/2023/03/Sistematizare-si-modenizare-socialista-cartierul-Crangasi.pdf", "tip": "articol", "citita": true},
+  {"id": "s3", "titlu": "Tristele povești din adâncul Lacului Morii", "autor": "Evenimentul Zilei", "an": "", "url": "https://evz.ro/tristele-povesti-din-adancul-lacului-morii-2944.html", "tip": "presă", "citita": true}
+ ],
+ "imagini": [
+  {"url_imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/biserica2.jpg", "url_pagina": "https://bacisme.wordpress.com/2011/08/12/biserica-crangasi-si-lacul-morii/", "descriere": "Pronaosul și turla, cu oameni în ușă", "autor": "arhiva Alex Baciu", "an": "", "licenta": "", "vazuta": true},
+  {"url_imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/biserica1.jpg", "url_pagina": "https://bacisme.wordpress.com/2011/08/12/biserica-crangasi-si-lacul-morii/", "descriere": "Biserica iarna, dinspre cimitir", "autor": "arhiva Alex Baciu", "an": "", "licenta": "", "vazuta": true},
+  {"url_imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/crangasi_1962.jpg", "url_pagina": "https://bacisme.wordpress.com/2011/08/12/biserica-crangasi-si-lacul-morii/", "descriere": "Planul din 1962", "autor": "", "an": "1962", "licenta": "", "vazuta": false},
+  {"url_imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/demolare.jpg", "url_pagina": "https://bacisme.wordpress.com/2011/08/12/biserica-crangasi-si-lacul-morii/", "descriere": "Demolarea bisericii", "autor": "via andreiciurcanu.wordpress.com", "an": "1986", "licenta": "", "vazuta": false}
+ ],
+ "verificare": {"imagini_comparate": 2, "concluzie": "corespunde în mare", "diferente": [
+  {"gravitate": "medie", "ce": "Copacii din curte", "in_fotografie": "Brad și copaci mari lipiți de biserică", "in_randare": "Nu există niciun copac", "imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/biserica2.jpg"},
+  {"gravitate": "mica", "ce": "Friza de sub streașină", "in_fotografie": "Firide oarbe înalte, arcuite, într-o bandă lată", "in_randare": "Arcade mici, semicirculare, într-un șir îngust", "imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/biserica2.jpg"},
+  {"gravitate": "mica", "ce": "Crucea sau vârful de pe acoperișul pronaosului", "in_fotografie": "Un vârf metalic înalt pe coama acoperișului pronaosului", "in_randare": "Lipsește", "imagine": "https://bacisme.wordpress.com/wp-content/uploads/2011/08/biserica2.jpg"}
+ ]}
+}

@@ -1,0 +1,122 @@
+{
+ "id": "gri-brasov",
+ "nume": "Hotelul Brașov",
+ "rezumat": "Casă cu etaj și ferestre în acoladă de la Piața Matache, cunoscută ca Noul Hotel Brașov. A dispărut odată cu demolările pentru bulevardul Buzești-Berzei.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Anul și arhitectul nu apar în sursele citite. Zona pieței s-a umplut de case cu prăvălie la parter și locuințe sau camere la etaj, odată cu dezvoltarea din jurul Gării de Nord.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "O fotografie din 1941 de Karl Rauscher arată clădirea cu firma Noul Hotel Brașov, cu hala Matache în stânga. În anii 2000 fațada fusese refăcută, în culoare somon, cu ornamente în jurul ferestrelor. La parter erau magazine, între care o farmacie.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "La 12 decembrie 2011 clădirea era fotografiată în curs de demolare, golită la parter. O altă fotografie arată demolarea la 13 iulie 2013. Demolările din zonă făceau parte din proiectul bulevardului Buzești-Berzei-Uranus, început la sfârșitul lui 2010 și contestat de organizații civice.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit cine a construit hotelul, cine îl deținea în interbelic și ce povești se leagă de el.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "str. Berzei, lângă Piața Matache",
+  "an_demolare": "2011-2013",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Legendele fotografiilor arată demolare în curs atât în decembrie 2011, cât și în iulie 2013."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Piața și Hala Matache",
+   "autor": "Georges Eneas",
+   "an": "2022",
+   "url": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Matache, a troubling affair",
+   "autor": "Pro Patrimonio",
+   "an": "",
+   "url": "https://www.propatrimonio.org/matache-a-troubling-affair-2010-today/?lang=en",
+   "tip": "articol",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEibQWtVCsyGFKJJ0UIpTnSAhyL3cysKMaWQISyFfgY7HS2T14Fcvw8CgmK3pCI0MyzA9EMT00zW8jc7EJyiLnVoc3h0lFIqk_gfyQVZQDF9eD7YBlFS9wQd-YkgXpUz_tMjSU5Oz7ctdK6cux43AdcAQXjf9Uzpw7f-O3QLINcq18_oDqVoFPq_34Cmfw=s960",
+   "url_pagina": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "descriere": "Noul Hotel Brașov văzut din piață",
+   "autor": "Karl Rauscher",
+   "an": "1941",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEhxWYyLASaBbYWVbOtgjX0LdcPS7d7Tmj_WdYySxrFZHV9Kkleb8Y7N-Sel0QdMj0WdAuE0VJhgKEl4XRseaO0EKifLMm77y1E__t9vE0yKbav3Cm4bJIc7RxwN0T0i_JfoElX3jWQIO0YspBMs1jAoVS3kjnASdnIUdglzHujfsV3975Cn2p2aNZkWRg=s2048",
+   "url_pagina": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "descriere": "Detaliu al ferestrelor de la etaj",
+   "autor": "",
+   "an": "anii 2000",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEiaW-mSl1jwTZ49oxupVSLKWVHhGQs9tMxvJtH1WZtZZX_CipL7hAI8gTlGwhXWE87oIbtHdGZX31JRrVzol6uDq04jeN0O6klDXx-jiQVE9lsfcL-hF22yO9iXccfAB4LOOyW_OFKJtiFbP4x9PGRL9fTOmBRXkAtIAxya1j8YcR_rs7Jpu8IRKOWh1Q=s1918",
+   "url_pagina": "https://bucurestiuluitat.blogspot.com/2022/03/piata-si-hala-matache.html",
+   "descriere": "Toată fațada, în curs de demolare",
+   "autor": "",
+   "an": "2011",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește firma hotelului de sub cornișă",
+    "in_fotografie": "Firmă lată „NOUL HOTEL BRAȘOV” în mijloc, sus, în 1941",
+    "in_randare": "Doar firma „Măcelărie” la parter",
+    "imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEibQWtVCsyGFKJJ0UIpTnSAhyL3cysKMaWQISyFfgY7HS2T14Fcvw8CgmK3pCI0MyzA9EMT00zW8jc7EJyiLnVoc3h0lFIqk_gfyQVZQDF9eD7YBlFS9wQd-YkgXpUz_tMjSU5Oz7ctdK6cux43AdcAQXjf9Uzpw7f-O3QLINcq18_oDqVoFPq_34Cmfw=s960"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Balustradele de sub ferestre și reliefurile de deasupra acoladelor sunt mult simplificate",
+    "in_fotografie": "Balustri între postamente și ornament floral dens în jurul ferestrelor",
+    "in_randare": "Console scurte și chenare dințate simple",
+    "imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEhxWYyLASaBbYWVbOtgjX0LdcPS7d7Tmj_WdYySxrFZHV9Kkleb8Y7N-Sel0QdMj0WdAuE0VJhgKEl4XRseaO0EKifLMm77y1E__t9vE0yKbav3Cm4bJIc7RxwN0T0i_JfoElX3jWQIO0YspBMs1jAoVS3kjnASdnIUdglzHujfsV3975Cn2p2aNZkWRg=s2048"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Fațada e mai brună decât în fotografiile din anii 2000",
+    "in_fotografie": "Somon deschis cu ornamente albe",
+    "in_randare": "Brun rozaliu închis",
+    "imagine": "https://blogger.googleusercontent.com/img/a/AVvXsEiaW-mSl1jwTZ49oxupVSLKWVHhGQs9tMxvJtH1WZtZZX_CipL7hAI8gTlGwhXWE87oIbtHdGZX31JRrVzol6uDq04jeN0O6klDXx-jiQVE9lsfcL-hF22yO9iXccfAB4LOOyW_OFKJtiFbP4x9PGRL9fTOmBRXkAtIAxya1j8YcR_rs7Jpu8IRKOWh1Q=s1918"
+   }
+  ]
+ }
+}

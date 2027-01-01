@@ -1,0 +1,128 @@
+{
+ "id": "resedinta",
+ "nume": "Reședința patriarhală",
+ "rezumat": "Reședința mitropoliților și apoi a patriarhilor, pe Dealul Mitropoliei, cu origini în secolul XVII și refaceri în anii 1930.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Patriarhia datează reședința în 1656-1658, odată cu catedrala, din porunca lui Constantin Șerban. Partea cea mai veche este paraclisul.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În 1723 paraclisul a fost refăcut și împodobit sub Nicolae Mavrocordat și mitropolitul Daniil. Mitropolitul Grigorie Dascălul a făcut lucrări în 1832-1834. Patriarhul Miron Cristea a intervenit serios în 1930-1932. O sursă spune că arhitectul Gheorghe Simotta a adăugat în 1932-1935 un corp nou, azi principal, la palatul de pe deal.",
+   "surse": [
+    "s1",
+    "dm"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Aici locuia patriarhul; Miron Cristea a condus lucrările din 1930-1932.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Turla paraclisului, căzută la un cutremur la sfârșitul secolului XIX, a fost refăcută în 1960-1961. În 1997 paraclisul a primit o parte din moaștele Sfântului Ioan Gură de Aur.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Reședința nu a fost demolată.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Este reședința Patriarhului. Bolțile au fost restaurate în 1987-1989.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit o sursă sigură despre turnul din latura de apus și nici fotografia din anii 1930 folosită la model.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1656-1658, extinsă și refăcută în anii 1930",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Constantin Șerban",
+  "proprietar_interbelic": "Patriarhia; patriarh Miron Cristea",
+  "adresa": "Dealul Mitropoliei",
+  "an_demolare": "",
+  "azi_pe_loc": "reședința"
+ },
+ "contradictii": [
+  "Patriarhia datează reședința în 1656-1658; descrierea noastră spune 1932-1936.",
+  "Lucrările din anii 1930: 1930-1932 (Patriarhia), 1932-1935 la palat, cu Simotta (Wikipedia)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Patriarchal Residence",
+   "autor": "Patriarhia Română",
+   "an": "",
+   "url": "https://patriarhia.ro/en/the-patriarch/the-patriarchal-ensemble/patriarchal-residence/",
+   "tip": "oficial",
+   "citita": true
+  },
+  {
+   "id": "dm",
+   "titlu": "Dealul Mitropoliei",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Dealul_Mitropoliei",
+   "tip": "enciclopedie",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://patriarhia.ro/wp-content/uploads/2025/06/Resedinta-Patriarhala-Exterior-scaled.jpg",
+   "url_pagina": "https://patriarhia.ro/en/the-patriarch/the-patriarchal-ensemble/patriarchal-residence/",
+   "descriere": "Paraclisul cu turlă și gangul, iarna",
+   "autor": "Patriarhia",
+   "an": "2025",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/a/ad/RO_B_-_Re%C8%99edin%C8%9Ba_Patriarhal%C4%83_%28Patriarhia_Bisericii_Ortodoxe_Rom%C3%A2ne%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:RO_B_-_Re%C8%99edin%C8%9Ba_Patriarhal%C4%83_(Patriarhia_Bisericii_Ortodoxe_Rom%C3%A2ne).jpg",
+   "descriere": "Intrarea cu pridvor și scară",
+   "autor": "Alexandru Ene",
+   "an": "",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "nu s-a putut verifica",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Paraclisul cu turla lui înaltă nu apare în ansamblul reședinței",
+    "in_fotografie": "Paraclis cu abside și turlă înaltă cu cupolă, lângă un gang boltit cu foișor",
+    "in_randare": "În vederea aeriană mitropolia.jpg reședința e un corp jos, cu hornuri, fără turlă",
+    "imagine": "https://patriarhia.ro/wp-content/uploads/2025/06/Resedinta-Patriarhala-Exterior-scaled.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Nu se vede pridvorul de intrare dinspre curte",
+    "in_fotografie": "Pridvor ieșit cu trei arcade, scară și acoperiș propriu",
+    "in_randare": "Fațada de curte vizibilă nu are pridvor",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/a/ad/RO_B_-_Re%C8%99edin%C8%9Ba_Patriarhal%C4%83_%28Patriarhia_Bisericii_Ortodoxe_Rom%C3%A2ne%29.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "id": "spirea",
+ "nume": "Biserica Spirea Veche",
+ "rezumat": "Biserică de pe Dealul Spirii, ridicată în secolul XVIII și înlocuită cu una mai mare la începutul secolului XX. A fost dinamitată în aprilie 1984.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Medicul grec Spiridon Kristofi, numit și Spirea, a ctitorit biserica în secolul XVIII, înainte de 1765. L-a ajutat ruda sa Christofi, iar terenul era al Mitropoliei. Numele ctitorului a trecut asupra dealului și a cartierului.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La început, aici depuneau jurământul militarii. Prima biserică a fost înlocuită cu una mai mare, proiectată de arhitectul Ion D. Traianescu. Planul era de cruce greacă înscrisă, cu abside laterale dreptunghiulare și stâlpi groși de beton armat. Era printre primele biserici cu structură de beton armat.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Biserica a fost demolată în aprilie 1984, pentru Casa Poporului. O sursă dă noaptea de 27 aprilie. Din cauza betonului armat a fost nevoie de mai multe dinamitări.",
+   "surse": [
+    "s3",
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Au fost salvate vitraliile, stranele și icoana de hram a Sfântului Spiridon. Ele au ajuns la biserica Lucaci, Sfântul Stelian.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Locul ei este în partea de sud-vest a terenului Palatului Parlamentului. În 2026 a fost sfințită acolo o cruce memorială.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "înainte de 1765; refăcută în 1915 sau 1921",
+  "arhitect": "Ion D. Traianescu (biserica nouă)",
+  "ctitor_sau_comanditar": "medicul Spiridon Kristofi",
+  "proprietar_interbelic": "",
+  "adresa": "",
+  "an_demolare": "1984",
+  "azi_pe_loc": "terenul Palatului Parlamentului, cu o cruce memorială"
+ },
+ "contradictii": [
+  "Marius Comper dă refacerea în 1915, iar Basilica.ro scrie că biserica nouă a înlocuit-o pe cea veche în 1921.",
+  "Marius Comper datează prima biserică circa 1740-1750. Basilica.ro spune doar înainte de 1765."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Memorial cross blessed on site of church demolished under communism",
+   "autor": "Basilica.ro",
+   "an": "2026",
+   "url": "https://www.basilica.ro/en/spirea-veche-church-memorial-cross-bucharest/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "La poalele dealului Mihai Vodă (Uranus)",
+   "autor": "blog Unknown Bucharest",
+   "an": "2009",
+   "url": "http://bucharestunknown.blogspot.com/2009/11/la-poalele-dealului-mihai-voda-se-afla.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Bisericile Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Biserica Spirea Veche înaintea demolării",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-spirea-veche/biserica-spirea-veche-din-bucuresti-inaintea-demolarii-1313.html",
+   "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Prima biserică Spirea Veche",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-spirea-veche/prima-biserica-spirea-veche-din-bucuresti-1314.html",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-spirea-veche-din-bucuresti-inaintea-demolarii-1315.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-spirea-veche/biserica-spirea-veche-din-bucuresti-inaintea-demolarii-1313.html",
+   "descriere": "Biserica nouă: clopotnița, turnulețul scării și turla în două trepte.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/prima-biserica-spirea-veche-din-bucuresti-1316.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-spirea-veche/prima-biserica-spirea-veche-din-bucuresti-1314.html",
+   "descriere": "Prima biserică, mică, cu o turlă.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Turnulețul scării nu se vede din unghiul randării",
+    "in_fotografie": "Turnuleț poligonal cu acoperiș conic propriu, lipit de clopotniță; este element important al siluetei.",
+    "in_randare": "Vederea e dinspre latura opusă și turnulețul rămâne ascuns în spatele clopotniței.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-spirea-veche-din-bucuresti-inaintea-demolarii-1315.jpg"
+   }
+  ]
+ }
+}

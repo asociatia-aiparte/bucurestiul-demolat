@@ -1,0 +1,103 @@
+{
+ "id": "gri-cehoslovaca",
+ "nume": "Magazinul Cehoslovaca",
+ "rezumat": "Fost magazin de haine din anii 1930, pe strada Berzei. În 2010 încă păstra reclame interbelice și urma să scape de demolare.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Sursa citită datează magazinul în anii 1930. Arhitectul și proprietarul nu sunt numiți.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În 2010 clădirea era numită „fostul” magazin de haine. Pe ea se mai vedeau reclame vechi, din perioada interbelică.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "În 2010 autorul aprecia că va supraviețui lărgirii străzii Berzei. Clădirile vecine mai mici erau și ele în afara demolărilor.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit cine a deținut magazinul, de unde vine numele și ce funcțiune are clădirea azi.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "anii 1930",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "str. Berzei",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Identificarea blocului înalt din fotografie cu magazinul e dedusă din textul și poziția imaginii; sursa nu pune legendă."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Buzești-Berzei: Recviem (2)",
+   "autor": "",
+   "an": "2010",
+   "url": "https://platformamatache.ro/buzesti-berzei-recviem-2/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg",
+   "url_pagina": "https://platformamatache.ro/buzesti-berzei-recviem-2/",
+   "descriere": "Blocul înalt cu calcan și reclamă pictată",
+   "autor": "rezistenta.net",
+   "an": "2010",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "http://4.bp.blogspot.com/_yBuaXM1mcZE/TQkCDWczh9I/AAAAAAAAHKI/XHzWX953F9E/s1600/Str_Berzei_1976-2010.jpg",
+   "url_pagina": "https://platformamatache.ro/buzesti-berzei-recviem-2/",
+   "descriere": "Strada Berzei în 1976 și 2010",
+   "autor": "Serban Lacrițeanu / rezistenta.net",
+   "an": "1976, 2010",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește reclama pictată de pe calcan",
+    "in_fotografie": "Siluetă mare, pictată pe verticală lângă colțul calcanului",
+    "in_randare": "Doar o placă orizontală cu numele magazinului",
+    "imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Ferestrele de la stradă nu formează benzi",
+    "in_fotografie": "Ferestre late, aproape continue, cu multe ochiuri pe fiecare etaj",
+    "in_randare": "Ferestre mici separate, într-un caroiaj",
+    "imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Calcanul nu are caroiajul de grinzi și forma de sus",
+    "in_fotografie": "Rețea de benzi mai închise și coamă în pantă",
+    "in_randare": "Perete uniform, cu colț ridicat",
+    "imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TQkCYI9G-0I/AAAAAAAAHKY/gE2G-m4mH4o/s1600/IMG_9795.jpg"
+   }
+  ]
+ }
+}

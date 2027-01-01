@@ -1,0 +1,29 @@
+{
+ "id": "olteni",
+ "nume": "Biserica Olteni",
+ "rezumat": "Biserică neogotică de lângă Piața Căuzași, legată de negustorii olteni. A fost demolată la 12 iunie 1987, deși se propusese mutarea ei.",
+ "sectiuni": [
+  {"titlu": "Construcția", "text": "Biserica ar fi fost întemeiată în secolul al XVII-lea de negustori olteni veniți în capitală, întâi din lemn. Pe la 1722 a fost ridicată din zid, prin grija protopopului Bucureștilor. Forma cunoscută din fotografii vine din refacerea din anii 1863-1865, în stil neogotic.", "surse": ["s1", "s2"]},
+  {"titlu": "Evoluția", "text": "A avut de suferit în timpul asediului turcesc din 1821 și a fost restaurată în vremea lui Cuza. Pictura interioară este atribuită lui Gheorghe Tătărescu. Fațada avea turnulețe la colțuri, portic cu scări și o turlă înaltă. În fața ei se deschidea o mică piață.", "surse": ["s1", "s3"]},
+  {"titlu": "Povești", "text": "Se spune că aici au fost masacrați de turci revoluționari eteriști în 1821. Un fost locuitor al cartierului, stabilit în Israel, își amintea că juca fotbal în fața bisericii cu o minge de cârpă.", "surse": ["s3"]},
+  {"titlu": "Demolarea", "text": "Biserica nu stătea propriu-zis în calea bulevardului. Se propusese translarea ei, ceea ce a amânat dărâmarea. A fost totuși demolată la 12 iunie 1987, cu o săptămână înaintea bisericii Sf. Vineri. O fotografie din mai 1985 o arată în picioare, în spatele unui teren deja golit.", "surse": ["s1", "s2", "s3", "s4"]},
+  {"titlu": "Azi", "text": "Pe loc este blocul E2 de pe bulevardul Mircea Vodă, colț cu Unirii. Un cititor spune că locul e marcat printr-o troiță.", "surse": ["s1", "s3"]}
+ ],
+ "fapte": {"an_constructie": "circa 1722 din zid, refăcută în 1863-1865", "arhitect": "", "ctitor_sau_comanditar": "negustorii olteni; protopopul Bucureștilor", "proprietar_interbelic": "", "adresa": "Piața de lângă străzile Olteni, Labirint și Mircea Vodă", "an_demolare": "1987", "azi_pe_loc": "blocul E2, bulevardul Mircea Vodă"},
+ "contradictii": ["Vechimea: Simply Bucharest dă 1696, Marius Comper și Bucureștii Vechi și Noi dau 1722.", "Lista Giurescu, citată de Comper, indică doar iunie 1987."],
+ "surse": [
+  {"id": "s1", "titlu": "Fostele clădiri de pe traseul bulevardului Unirii (II)", "autor": "Bucureștii Vechi și Noi", "an": "2010", "url": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/", "tip": "blog", "citita": true},
+  {"id": "s2", "titlu": "Bisericile Bucureștilor", "autor": "Marius Comper", "an": "", "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/", "tip": "articol", "citita": true},
+  {"id": "s3", "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare (articol și comentarii)", "autor": "Cristian Malide", "an": "2012", "url": "https://www.simplybucharest.ro/?p=10816", "tip": "blog", "citita": true},
+  {"id": "s4", "titlu": "Biserica Olteni (fotografie din mai 1985)", "autor": "Cristian Malide", "an": "1985", "url": "https://bucurestiulmeudrag.ro/fotografii/57400ae6-7034-47f0-bdf0-7039592b13d5", "tip": "arhivă", "citita": true}
+ ],
+ "imagini": [
+  {"url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis11.jpg", "url_pagina": "https://www.simplybucharest.ro/?p=10816", "descriere": "Ilustrată veche, fațada în trei sferturi", "autor": "", "an": "", "licenta": "", "vazuta": true},
+  {"url_imagine": "", "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-olteni/biserica-olteni-din-bucuresti-inaintea-demolarii-1307.html", "descriere": "Înaintea demolării, turla înaltă lipsă", "autor": "Ziarul Lumina", "an": "1985", "licenta": "", "vazuta": true},
+  {"url_imagine": "", "url_pagina": "https://bucurestiulmeudrag.ro/fotografii/57400ae6-7034-47f0-bdf0-7039592b13d5", "descriere": "Vedere peste acoperișul sinagogii Malbim", "autor": "Cristian Malide", "an": "mai 1985", "licenta": "", "vazuta": true}
+ ],
+ "verificare": {"imagini_comparate": 3, "concluzie": "corespunde", "diferente": [
+  {"gravitate": "mica", "ce": "Turnulețele de colț", "in_fotografie": "Mai subțiri, cu vârf ascuțit și cruce", "in_randare": "Puțin mai groase, cu cupolete mai mari", "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis11.jpg"},
+  {"gravitate": "mica", "ce": "Gardul din fața intrării", "in_fotografie": "În ilustrată treptele dau direct în trotuar", "in_randare": "Grilaj cu stâlpi în fața fațadei (modelul urmează pozele din 1985)", "imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis11.jpg"}
+ ]}
+}

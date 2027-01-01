@@ -1,0 +1,106 @@
+{
+ "id": "cinemavitan",
+ "nume": "Cinematograful Vitan, Dudești 97",
+ "rezumat": "Sală de cartier din Piața Vitan, ajunsă în ultimii ani depozit de materiale de construcții. A fost demolată în septembrie 1987.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul, arhitectul sau primul proprietar.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Sala era cunoscută drept cinematograful Vitan. În ultimii ani a fost folosită ca depozit de materiale de construcții. Alături, la nr. 95, era o casă veche cu o brutărie. Fotografia din ianuarie 1980 arată sala cu ferestre mici și o casă acoperită de iederă lipită de ea.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Sala, brutăria și clădirile din jur au fost dărâmate în septembrie 1987, în cadrul sistematizării pentru noul Centru Civic.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Calea Dudești de atunci a fost rasă în această zonă, iar pe locul ei se află un complex de blocuri.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Fișa proiectului dă numele anterioare Lucifer și Tudor Vladimirescu și numărul 97. Paginile citite nu le confirmă. Nu știm nici proprietarul din interbelic.",
+   "surse": [
+    "s3",
+    "s4"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești, Piața Vitan (nr. 97 neconfirmat)",
+  "an_demolare": "1987",
+  "azi_pe_loc": "complex de blocuri"
+ },
+ "contradictii": [
+  "Numărul 97 și numele Lucifer și Tudor Vladimirescu apar în fișa proiectului, dar nu în paginile citite. Sursa din 2021 dă doar nr. 95 pentru casa vecină."
+ ],
+ "surse": [
+  {
+   "id": "s3",
+   "titlu": "Calea Dudești așa cum arăta în ianuarie 1980",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2021",
+   "url": "https://bucurestiivechisinoi.ro/2021/04/calea-dudesti-asa-cum-arata-in-ianuarie-1980/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/12/129912080_3937430279622528_6352380551716096754_o.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2021/04/calea-dudesti-asa-cum-arata-in-ianuarie-1980/",
+   "descriere": "Calea Dudești dinspre Calea Vitan, cu cinematograful în dreapta",
+   "autor": "Andrei Bîrsan",
+   "an": "1980",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Casa de intrare este prea îngustă și are alt acoperiș",
+    "in_fotografie": "Casă lată, cu streașină de acoperiș obișnuit, fereastră triplă și iederă bogată",
+    "in_randare": "Corp îngust, cu streașină din grinzi ca o pergolă și fereastră mică",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/12/129912080_3937430279622528_6352380551716096754_o.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Număr de ferestre sus",
+    "in_fotografie": "Patru ferestre mici și un gol rotund",
+    "in_randare": "Trei ferestre mici și un gol rotund",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/12/129912080_3937430279622528_6352380551716096754_o.jpg"
+   }
+  ]
+ }
+}

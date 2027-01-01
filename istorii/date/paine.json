@@ -1,0 +1,82 @@
+{
+ "id": "paine",
+ "nume": "Magazinul de pâine, Theodor Speranția 49",
+ "rezumat": "Casă scundă de colț unde se vindea pâine. O cunoaștem dintr-o amintire și un desen.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul sau constructorul.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Brutăria stătea la numărul 49, pe colțul cu strada Popa Nan. La intrare erau două trepte, iar tâmplăria era vopsită în vernil. Desenul autorului, făcut din memorie, este singura imagine.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Autorul articolului își amintește că vedea des magazinul din troleibuzul care cotea în acel loc.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm cine deținea casa în interbelic, cine ținea magazinul și când a fost demolată.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Theodor Speranția nr. 49, colț cu strada Popa Nan",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Textul sursei pomenește două trepte. Desenul pare să arate trei."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Theodor Speranția, o stradă din zona crepusculară (I)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2015",
+   "url": "https://bucurestiivechisinoi.ro/2015/11/theodor-sperantia-o-strada-din-zona-crepusculara-i/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-foto-02-1024x724.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2015/11/theodor-sperantia-o-strada-din-zona-crepusculara-i/",
+   "descriere": "Desen din memorie al magazinului de pâine",
+   "autor": "Aventurierul (desen)",
+   "an": "2015",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Lucarne și trepte",
+    "in_fotografie": "Două lucarne cu geam; două trepte în text",
+    "in_randare": "O singură lucarnă vizibilă, cu jaluzea; trei trepte",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2015/11/73-foto-02-1024x724.jpg"
+   }
+  ]
+ }
+}

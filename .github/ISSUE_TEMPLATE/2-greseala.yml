@@ -1,0 +1,17 @@
+name: Am găsit o greșeală
+description: Ceva nu seamănă cu fotografiile sau cu realitatea
+title: "[greșeală] "
+labels: [greșeală]
+body:
+  - type: input
+    id: loc
+    attributes: {label: Unde, placeholder: "numele clădirii sau al străzii"}
+    validations: {required: true}
+  - type: textarea
+    id: ce
+    attributes: {label: Ce e greșit, description: "Ce arată modelul și cum ar trebui să fie. Ajută o captură de ecran"}
+    validations: {required: true}
+  - type: textarea
+    id: sursa
+    attributes: {label: De unde știi, description: "Legătura către o fotografie, un plan, un articol sau „am locuit acolo”"}
+    validations: {required: true}

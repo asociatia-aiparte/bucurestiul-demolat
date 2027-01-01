@@ -1,0 +1,25 @@
+{
+ "id": "farmacia",
+ "nume": "Colțul Căuzași cu Văcărești",
+ "rezumat": "Casă de colț cu Farmacia nr. 38, vizavi, în diagonală, de sinagoga Malbim. Locul este astăzi în zona Tribunalului București.",
+ "sectiuni": [
+  {"titlu": "Evoluția", "text": "La parterul casei de colț funcționa Farmacia nr. 38, cu program permanent. O fotografie din 23 iunie 1977 arată firma pe ambele laturi, balcoane cu grilaj, ferestre cu frontoane și un tramvai care trece pe lângă casă.", "surse": ["s1"]},
+  {"titlu": "Povești", "text": "Peste drum de colț, pe strada Labirint, care continua strada Căuzași, era o clădire CEC. Dincolo de ea începea Piața Căuzași. Pe aici se ramificau liniile de tramvai.", "surse": ["s1", "s2"]},
+  {"titlu": "Demolarea", "text": "Cartierul a fost demolat în anii 1980. Nu am găsit data exactă pentru această casă.", "surse": ["s2"]},
+  {"titlu": "Azi", "text": "Pe loc se află Tribunalul București, în clădirea fostului magazin Junior.", "surse": ["s1"]},
+  {"titlu": "Ce nu se știe", "text": "Sursele citite nu spun când a fost ridicată casa, cine a proiectat-o sau cine o deținea în perioada interbelică.", "surse": ["s1", "s2"]}
+ ],
+ "fapte": {"an_constructie": "", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Colțul străzii Căuzași cu Calea Văcărești", "an_demolare": "", "azi_pe_loc": "Tribunalul București (fostul magazin Junior)"},
+ "contradictii": ["Un comentariu de pe Simply Bucharest spune că pe locul de la Tribunal și magazinul Junior era biserica Sf. Nicolae-Jitnița. Ambele puteau ocupa colțuri apropiate, dar nu am verificat pe plan."],
+ "surse": [
+  {"id": "s1", "titlu": "Fostele clădiri de pe traseul bulevardului Unirii (II)", "autor": "Bucureștii Vechi și Noi", "an": "2010", "url": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/", "tip": "blog", "citita": true},
+  {"id": "s2", "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare", "autor": "Cristian Malide", "an": "2012", "url": "https://www.simplybucharest.ro/?p=10816", "tip": "blog", "citita": true}
+ ],
+ "imagini": [
+  {"url_imagine": "http://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/09/17-foto-08-e1297631947549.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/", "descriere": "Farmacia nr. 38 și tramvaiul, 23 iunie 1977", "autor": "Șerban Lăcrițeanu", "an": "1977", "licenta": "toate drepturile autorului (marcaj ©)", "vazuta": true}
+ ],
+ "verificare": {"imagini_comparate": 1, "concluzie": "corespunde în mare", "diferente": [
+  {"gravitate": "medie", "ce": "Fereastra de colț de la etaj", "in_fotografie": "Ușă-fereastră înaltă cu fronton triunghiular și balcon cu grilaj, deasupra firmei", "in_randare": "Fereastră simplă, fără fronton și fără balcon pe fața de colț", "imagine": "http://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/09/17-foto-08-e1297631947549.jpg"},
+  {"gravitate": "medie", "ce": "Ornamentația și lungimea fațadei laterale", "in_fotografie": "Șir lung de ferestre cu frontoane, friză bogată sub cornișă și atic decorat, continuat de clădiri asemănătoare", "in_randare": "Fațadă mai scurtă, cu ornamente puține și fără frontoane triunghiulare vizibile", "imagine": "http://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/09/17-foto-08-e1297631947549.jpg"}
+ ]}
+}

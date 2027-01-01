@@ -1,0 +1,119 @@
+{
+ "id": "pod-mihai",
+ "nume": "Podul Mihai Vodă",
+ "rezumat": "Pod pe drumul dintre Calea Victoriei și dealul Mihai Vodă. Refăcut în piatră în anii 1880, a fost demolat la începutul anilor 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Un act din 1623 pomenește deja podul „răposatului Mihail-voevod”, făcut ca să lege orașul de mănăstire. El apare pe planurile din 1791 și 1844-1846. La regularizarea Dâmboviței din anii 1880 a devenit unul dintre cele șapte poduri de piatră, din douăsprezece existente în 1889.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "După al Doilea Război Mondial pe el treceau tramvaie.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Strada Mihai Vodă pornea din Calea Victoriei, între Palatul CEC și hotelul LaFayette. Trecea podul, apoi pe lângă dealul cu Arhivele, și se termina la Izvor. Lângă pod era farmacia Stoenescu, într-o clădire cu turn pe colț.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Cutremurul din 1977 l-a afectat. A fost demolat la începutul anilor 1980, când albia a fost adâncită și betonată. Nu a mai fost refăcut.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe loc nu mai este acest pod; cheiul a fost refăcut.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "menționat în 1623; pod de piatră din anii 1880",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Mihai Viteazul (podul vechi)",
+  "proprietar_interbelic": "",
+  "adresa": "strada Mihai Vodă, peste Dâmbovița",
+  "an_demolare": "începutul anilor 1980",
+  "azi_pe_loc": "Dâmbovița amenajată, fără pod"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "ATUNCI ȘI ACUM: Cheiul Dâmboviței în zona străzii Mihai Vodă",
+   "autor": "Agerpres",
+   "an": "2019",
+   "url": "https://bucurestiivechisinoi.ro/2019/01/atunci-si-acum-cheiul-dambovitei-in-zona-strazii-mihai-voda/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Podul Mihai Vodă în perioada interbelică",
+   "autor": "",
+   "an": "2020",
+   "url": "https://bucurestiivechisinoi.ro/2020/06/podul-mihai-voda-in-perioada-interbelica/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/04/91804810_3058493744172301_1473631149300383744_o.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2020/06/podul-mihai-voda-in-perioada-interbelica/",
+   "descriere": "Podul văzut de pe carosabil, cu farmacia cu turn",
+   "autor": "A. Gh. Ebner",
+   "an": "interbelic",
+   "licenta": "Arhiva Muzeului Municipiului București",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2019/01/atunci-si-acum-cheiul-dambovitei-in-zona-strazii-mihai-voda/",
+   "descriere": "Podul Mihai Vodă în 1961 și cheiul azi (colaj)",
+   "autor": "Radu Cristescu / AGERPRES (1961)",
+   "an": "1961",
+   "licenta": "© AGERPRES",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Clădirea cu turn de la capătul podului",
+    "in_fotografie": "Imediat lângă pod, o casă de colț cu turn ascuțit, balcon și firme (farmacie, frizerie).",
+    "in_randare": "Din unghiul randării nu apare; în fundal sunt blocuri simple. Trebuie verificat dacă e modelată.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/04/91804810_3058493744172301_1473631149300383744_o.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Decorul parapetului",
+    "in_fotografie": "Panouri dreptunghiulare simple între stâlpi.",
+    "in_randare": "Panouri cu mici motive în diagonală.",
+    "imagine": "https://www.agerpres.ro/data/_editor/files/ONLINE/ianuarie%202018/colaj%202.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Felinarele și tramvaiul",
+    "in_fotografie": "Felinare pe trotuar, în fața parapetului; în 1961 trece tramvaiul.",
+    "in_randare": "Felinare la capete, fără șine.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2020/04/91804810_3058493744172301_1473631149300383744_o.jpg"
+   }
+  ]
+ }
+}

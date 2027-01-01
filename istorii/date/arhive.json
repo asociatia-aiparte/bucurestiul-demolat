@@ -1,0 +1,163 @@
+{
+ "id": "arhive",
+ "nume": "Arhivele Statului de la Mihai Vodă",
+ "rezumat": "Aripile mănăstirii, refăcute în stil românesc la începutul secolului XX pentru Arhivele Statului. Au fost demolate în 1985.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Arhivele Statului au primit ansamblul Mihai Vodă după secularizare, în 1866. Între 1900 și 1916 clădirile au fost modernizate. Fotografia din albumul Arhivelor atribuie latura de nord arhitectului N. Gabrielescu, în 1906-1910. Lista monumentelor îi mai numește, pentru lucrările din 1910 și 1920, pe Al. Băicoianu, Cristofi Cerchez și Petre Antonescu.",
+   "surse": [
+    "s1",
+    "s3",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În 1925 s-a deschis pe latura de sud muzeul arhivelor, între primele clădiri civile din beton armat.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Clădirile erau ale statului și adăposteau Arhivele.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În curte a fost găsită o vatră sacră geto-dacică, cercetată în 1954-1956. A fost distrusă în 1984.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Dealul a intrat în planul Casei Republicii. Aripile au fost demolate în 1985. Dinu C. Giurescu a încercat prin petiții să oprească demolările, fără succes. Dealul a fost apoi nivelat.",
+   "surse": [
+    "s1",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "În zonă este Parcul Izvor.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1900-1925",
+  "arhitect": "N. Gabrielescu, Al. Băicoianu, Cristofi Cerchez, Petre Antonescu",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "statul român (Arhivele Statului)",
+  "adresa": "dealul Mihai Vodă",
+  "an_demolare": "1985",
+  "azi_pe_loc": "Parcul Izvor și zona Centrului Civic"
+ },
+ "contradictii": [
+  "Demolarea: 1985 (Jurnalul); lista monumentelor pomenește 1984 pentru mutare și distrugerea vetrei.",
+  "Arhitecții: Jurnalul îi numește doar pe Antonescu și Cerchez."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Ansamblul Bisericii Mihai Vodă (LMI B-II-a-A-19644)",
+   "autor": "",
+   "an": "",
+   "url": "http://www.monumenteromania.ro/index.php/monumente/detalii/ro/Ansamblul%20Bisericii%20Mihai%20Voda/1958",
+   "tip": "oficial",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Povestea mănăstirii Mihai Vodă",
+   "autor": "",
+   "an": "2009",
+   "url": "http://bucharestunknown.blogspot.com/2009/11/povestea-manastirii-mihai-voda.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Mănăstirea Mihai Vodă",
+   "autor": "Jurnalul Național",
+   "an": "",
+   "url": "https://jurnalul.ro/vechiul-site/old-site/suplimente/editie-de-colectie/manastirea-mihai-voda-4902.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Mănăstirea Mihai Vodă, latura de nord în 1984",
+   "autor": "",
+   "an": "2025",
+   "url": "https://bucurestiivechisinoi.ro/2025/04/manastirea-mihai-voda-2/",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00151-1920x1454.jpg",
+   "url_pagina": "https://photopastfuture.ro/en/images/buc_inst_pub_00151-en",
+   "descriere": "Arhivele văzute de pe podul Izvor, cu foișorul rotund",
+   "autor": "necunoscut",
+   "an": "1939",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00152-1920x1450.jpg",
+   "url_pagina": "https://photopastfuture.ro/en/images/buc_inst_pub_00152-en",
+   "descriere": "Ansamblul peste podul Uranus, iarna",
+   "autor": "necunoscut",
+   "an": "c. 1925-1935",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2025/02/474517169_1190310026432473_9172454192535593436_n.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2025/04/manastirea-mihai-voda-2/",
+   "descriere": "Latura de nord în 1984, cu clopotnița, biserica și foișorul",
+   "autor": "Arhivele Naționale, Fototecă",
+   "an": "1984",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mihai_Vod%C4%83_Monastery%2C_Bucharest%2C_Romania%2C_during_its_demolition_in_1986.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Mihai_Vod%C4%83_Monastery,_Bucharest,_Romania,_during_its_demolition_in_1986.jpg",
+   "descriere": "Ansamblul în timpul demolării",
+   "autor": "Cristian Zaharia",
+   "an": "1986",
+   "licenta": "Public domain",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 4,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Gardul de la poalele dealului",
+    "in_fotografie": "Gard jos, rar, abia vizibil; lângă foișor sunt arbuști deși și o alee șerpuită.",
+    "in_randare": "Gard de lemn cu uluci, înalt și foarte vizibil.",
+    "imagine": "https://photopastfuture.ro/wp-content/uploads/BUCURESTI%20-%20BUC/BUC_INST_PUB/BUC_INST_PUB_00151-1920x1454.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Corpul înalt neoromânesc (de verificat pe alte unghiuri)",
+    "in_fotografie": "Pe o latură e un corp cu trei niveluri, acoperișuri foarte abrupte, turn-pavilion ieșit și grupuri de ferestre arcuite.",
+    "in_randare": "În randarea spre râu nu apare; vederea arată doar aripa joasă. Nu am putut confirma dacă există în model.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mihai_Vod%C4%83_Monastery%2C_Bucharest%2C_Romania%2C_during_its_demolition_in_1986.jpg"
+   }
+  ]
+ }
+}

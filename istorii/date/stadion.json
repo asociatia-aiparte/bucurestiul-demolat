@@ -1,0 +1,188 @@
+{
+ "id": "stadion",
+ "nume": "Stadionul Republicii",
+ "rezumat": "Marele stadion interbelic din coasta Dealului Spirii, cu tribună proiectată de Horia Creangă. A fost demolat în mare parte în anii 1980 și acoperit.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Stadionul ONEF, al Oficiului Național pentru Educație Fizică, a fost inaugurat la 9 mai 1926. Primul meci a fost unul de rugby între România și echipa armatei franceze, câștigat de francezi cu 35-3.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "După 1930, Horia Creangă, împreună cu inginerul Mihai Gheorghiu, a refăcut tribuna principală din beton armat. Copertina ieșea în consolă peste 14 metri. Stadionul a fost cunoscut ca ONEF, ANEF sau Principele Carol. A fost avariat în război, iar după 1950 s-a numit Stadionul Republicii.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Aici se jucau meciuri de fotbal, inclusiv ale Rapidului, și se țineau concursuri de atletism și finale de box. Sub tribuna mare se făcea iarna antrenament de canotaj. Tot aici a avut loc în 1944 un miting al Frontului Național Democrat. Potrivit lui Radu Patrulius, citat de B365, tribuna ar fi inspirat un stadion din Varșovia.",
+   "surse": [
+    "s1",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Planurile centrului civic prevedeau la început păstrarea stadionului. Pe măsură ce proiectul a crescut, tribuna principală și cele mai multe trepte au fost demolate în anii 1980. Restul a devenit adăpost pentru muncitori, iar lucrările s-au oprit în decembrie 1989. Anii indicați diferă: 1984 sau 1985.",
+   "surse": [
+    "s1",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Cea mai mare parte stă sub dealul din jurul Palatului Parlamentului. O placă de beton acoperă terenul, iar dedesubt sunt garaje pentru deputați.",
+   "surse": [
+    "s1",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu dau capacitatea și nu numesc arhitectul primei amenajări din 1926.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1926; tribuna refăcută după 1930",
+  "arhitect": "Horia Creangă (refacerea tribunei, cu ing. Mihai Gheorghiu)",
+  "ctitor_sau_comanditar": "ONEF",
+  "proprietar_interbelic": "ONEF / ANEF",
+  "adresa": "Dealul Spirii, zona Izvor",
+  "an_demolare": "anii 1980 (1984 sau 1985)",
+  "azi_pe_loc": "teren umplut și garaj subteran al Parlamentului"
+ },
+ "contradictii": [
+  "B365 dă 1984 ca an al demolării majore. Ziarul de Duminică spune că stadionul a fost dezafectat în 1985.",
+  "B365 plasează refacerea în 1930-1933. Baciu dixit spune 1933-1939."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Rănile Bucureștiului: Stadionul Republicii",
+   "autor": "Antoaneta Dohotariu, B365",
+   "an": "2025",
+   "url": "https://b365.ro/ranile-bucurestiului-cum-a-devenit-cel-mai-modern-stadion-din-tara-opera-unui-mare-arhitect-garaj-subteran-pentru-alesii-neamului-din-casa-poporului-573773/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Stadionul ANEF văzut din avion, circa 1940",
+   "autor": "Alex Gâlmeanu, Muzeul de Fotografie",
+   "an": "2026",
+   "url": "https://www.muzeuldefotografie.ro/2026/07/stadionul-anef-vazut-din-avion-bucuresti-circa-1940/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Stadioanele uitate ale Bucureștilor: ANEF, Republicii",
+   "autor": "Baciu dixit",
+   "an": "2011",
+   "url": "https://bacisme.wordpress.com/2011/04/02/stadioanele-uitate-ale-bucurestilor-%e2%80%93-anef-republicii/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "8 Oct 1944 FND meeting Bucharest (ANEF)",
+   "autor": "Arhivele Naționale, prin Wikimedia Commons",
+   "an": "1944",
+   "url": "https://commons.wikimedia.org/wiki/File:8_Oct_1944_FND_meeting_Bucharest_(ANEF).jpg",
+   "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Casele Bucureștilor (XXXVII): dispărute la demolări",
+   "autor": "dr. Alexandru Popescu",
+   "an": "",
+   "url": "https://www.zf.ro/ziarul-de-duminica/casele-bucurestilor-xxxvii-disparute-v-la-demolari-uranus-izvor-si-altele-de-dr-alexandru-popescu-15268404",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://b365.ro/wp-content/uploads/2025/07/whatsapp-image-2025-07-28-at-112645-3.jpeg",
+   "url_pagina": "https://b365.ro/ranile-bucurestiului-cum-a-devenit-cel-mai-modern-stadion-din-tara-opera-unui-mare-arhitect-garaj-subteran-pentru-alesii-neamului-din-casa-poporului-573773/",
+   "descriere": "Vedere aeriană: stadionul întreg, tribuna acoperită, fațada exterioară, patru stâlpi de nocturnă, cartierul din jur.",
+   "autor": "credit: uranusacum.ro",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://b365.ro/wp-content/uploads/strawberry/2025/07/whatsapp-image-2025-07-28-at-112645-c-1260x709.webp",
+   "url_pagina": "https://b365.ro/ranile-bucurestiului-cum-a-devenit-cel-mai-modern-stadion-din-tara-opera-unui-mare-arhitect-garaj-subteran-pentru-alesii-neamului-din-casa-poporului-573773/",
+   "descriere": "Tribuna mare cu copertină și pista de atletism, 1982.",
+   "autor": "Andrei Bîrsan",
+   "an": "1982",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://b365.ro/wp-content/uploads/2025/07/whatsapp-image-2025-07-28-at-113248.jpeg",
+   "url_pagina": "https://b365.ro/ranile-bucurestiului-cum-a-devenit-cel-mai-modern-stadion-din-tara-opera-unui-mare-arhitect-garaj-subteran-pentru-alesii-neamului-din-casa-poporului-573773/",
+   "descriere": "Comparație 1982 și 2022.",
+   "autor": "Andrei Bîrsan / Sabin Prodan",
+   "an": "2022",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://b365.ro/wp-content/uploads/2025/07/whatsapp-image-2025-07-28-at-112645-4.jpeg",
+   "url_pagina": "https://b365.ro/ranile-bucurestiului-cum-a-devenit-cel-mai-modern-stadion-din-tara-opera-unui-mare-arhitect-garaj-subteran-pentru-alesii-neamului-din-casa-poporului-573773/",
+   "descriere": "Perspectiva fațadei, Horia Creangă.",
+   "autor": "arhiva Horia Creangă, prin uranusacum.ro",
+   "an": "1933",
+   "licenta": "",
+   "vazuta": false
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/5/50/Ilustrat%C4%83_Stadionul_Republicii.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Ilustrat%C4%83_Stadionul_Republicii.jpg",
+   "descriere": "Ilustrată cu stadionul.",
+   "autor": "necunoscut",
+   "an": "după 1948",
+   "licenta": "domeniu public",
+   "vazuta": false
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Stâlpii de nocturnă",
+    "in_fotografie": "În vederea aeriană sunt stâlpi înalți pe ambele laturi lungi.",
+    "in_randare": "Stâlpi doar pe latura cu tribuna mare; latura opusă nu are.",
+    "imagine": "https://b365.ro/wp-content/uploads/2025/07/whatsapp-image-2025-07-28-at-112645-3.jpeg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Vegetația din jur",
+    "in_fotografie": "Dealul împădurit din spatele tribunei și al peluzei, cu mulți copaci în jur.",
+    "in_randare": "Teren aproape gol, cu iarbă și foarte puține tufe.",
+    "imagine": "https://b365.ro/wp-content/uploads/strawberry/2025/07/whatsapp-image-2025-07-28-at-112645-c-1260x709.webp"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Copertina tribunei",
+    "in_fotografie": "Copertină plată, închisă la culoare, cu o galerie de ferestre sub ea.",
+    "in_randare": "Copertină deschisă, cu nervuri dese; galeria din spate nu se distinge.",
+    "imagine": "https://b365.ro/wp-content/uploads/strawberry/2025/07/whatsapp-image-2025-07-28-at-112645-c-1260x709.webp"
+   }
+  ]
+ }
+}

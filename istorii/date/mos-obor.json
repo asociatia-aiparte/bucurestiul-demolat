@@ -1,0 +1,120 @@
+{
+ "id": "mos-obor",
+ "nume": "Magazinul cu mansardă de la Obor",
+ "rezumat": "Clădire comercială joasă, cu mansardă și lucarne arcuite, la intrarea pe Calea Moșilor dinspre Obor.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul, arhitectul sau primul proprietar.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "O fotografie din 1976 de Dan Vartanian arată capătul străzii văzut dinspre Obor. În stânga apare o clădire cu parter comercial, mansardă cu lucarne arcuite și coșuri. Articolul nu o descrie în text. Identificarea este făcută după fotografie.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "După cutremurul din 1977, strada veche a primit ordin de lărgire. Dărâmările au început dinspre Bucur Obor și au înaintat spre bulevardul Republicii. S-au încheiat spre sfârșitul anului 1982.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În vara anului 1982, arhitectul Peter Derer a recuperat detalii de fațadă și de interior din case demolate pe Calea Moșilor și în Uranus. Fotograful Dan Vartanian a surprins strada înainte și după dărâmare. Sursa nu spune dacă vreun detaliu salvat provine din această clădire.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm numele magazinului, proprietarii din interbelic și data exactă a demolării.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Moșilor, capătul dinspre Bucur Obor",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hoinar pe vechea Cale a Moșilor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Moșilor, septembrie 1982",
+   "autor": "G. Graur",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/05/calea-mosilor-septembrie-1982/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "București desfigurat, episodul 3",
+   "autor": "Europa Liberă",
+   "an": "",
+   "url": "https://romania.rferl.org/a/bucuresti-desfigurat-episod-trei/33030505.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Capătul străzii dinspre Obor, cu clădirea cu mansardă în stânga",
+   "autor": "Dan Vartanian",
+   "an": "1976",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește acoperișul de deasupra mansardei",
+    "in_fotografie": "Învelitoare de tablă în pantă cu coșuri, peste mansardă",
+    "in_randare": "Mansarda se termină drept, fără coșuri",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Colțul spre piață",
+    "in_fotografie": "Fațada se frânge și continuă în jurul colțului",
+    "in_randare": "Fațadă dreaptă, într-un singur plan",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Culoarea mansardei și firmele",
+    "in_fotografie": "Solzi sau plăci cu textură; mai multe firme înguste",
+    "in_randare": "Suprafață aproape neagră; o singură firmă MAGAZIN UNIVERSAL",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-01-e1297798653722.jpg"
+   }
+  ]
+ }
+}

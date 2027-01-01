@@ -1,0 +1,171 @@
+{
+ "id": "alba",
+ "nume": "Biserica Alba-Postăvari",
+ "rezumat": "Una dintre cele mai vechi biserici atestate din București, legată de legenda lui Mihai Viteazul. Demolată în martie 1984.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit ctitorul și anul ridicării. Un blog o dă ca atestată în secolul XVI. O altă listă o menționează încă din anii 1431-1436.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Biserica a fost refăcută între 1855 și 1857. Fotografiile din fototecă arată un turn pătrat de cărămidă cu acoperiș bulbat și o a doua turlă cu cupolă. Pe latura lungă era un pridvor de lemn.",
+   "surse": [
+    "s2",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Legenda spune că în 1592 Mihai, viitor domn, era dus la execuție din ordinul lui Alexandru cel Rău. Ar fi cerut să se roage aici, la icoana Sfântului Nicolae, și ar fi promis o mănăstire dacă scapă. A fost cruțat, iar ctitoria promisă este legată de Mihai Vodă. Newsweek scrie că icoana se păstrează în colecția de artă a Patriarhiei.",
+   "surse": [
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Biserica a fost demolată în martie 1984, pentru Casa Poporului. Lista lui Marius Comper dă data de 18 martie. Un blog amintește că era Duminica Floriilor.",
+   "surse": [
+    "s2",
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Blogul o plasează pe latura de sud a actualei Piețe a Constituției. Lista lui Comper o situează între Palatul Parlamentului și Bulevardul Libertății.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "atestată în sec. XV sau XVI; refăcută 1855-1857",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "strada Bateriilor, lângă colțul cu strada Cazărmii",
+  "an_demolare": "1984",
+  "azi_pe_loc": "zona Pieței Constituției"
+ },
+ "contradictii": [
+  "Prima atestare diferă: secolul XVI (Unknown Bucharest), circa 1431-1436 (Marius Comper)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "La poalele dealului Mihai Vodă (Uranus)",
+   "autor": "blog Unknown Bucharest",
+   "an": "2009",
+   "url": "http://bucharestunknown.blogspot.com/2009/11/la-poalele-dealului-mihai-voda-se-afla.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Bisericile Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Misterul execuției ratate a lui Mihai Viteazul",
+   "autor": "Newsweek România",
+   "an": "",
+   "url": "https://newsweek.ro/istorie/misterul-executiei-ratate-a-lui-mihai-viteazul-inainte-de-a-fi-domn-legenda-icoanei-ce-i-ar-fi-salvat-viata",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Biserica Albă Postăvari, fațada",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-alba-postavari/biserica-alba-postavari-din-bucuresti-1301.html",
+   "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Biserica Albă Postăvari, în anul demolării",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-alba-postavari/biserica-alba-postavari-din-bucuresti-1302.html",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-alba-postavari-din-bucuresti-1303.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-alba-postavari/biserica-alba-postavari-din-bucuresti-1301.html",
+   "descriere": "Fațada cu turnul de cărămidă și turla cu cupolă.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "1936 (după descrierea proiectului)",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-alba-postavari-din-bucuresti-1304.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-alba-postavari/biserica-alba-postavari-din-bucuresti-1302.html",
+   "descriere": "Vedere laterală cu pridvorul de lemn și porticul scund cu arcade.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-alba-postavari-din-bucuresti-inaintea-demolarii-1306.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-alba-postavari/biserica-alba-postavari-din-bucuresti-1302.html",
+   "descriere": "Aceeași vedere, mai clară, cu movile de pământ în față.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "1984",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Porticul de la intrare",
+    "in_fotografie": "În fața turnului iese un portic scund, cu mai multe arcade, mult mai jos decât zidurile bisericii.",
+    "in_randare": "Un corp de intrare înalt până aproape de cornișă, cu un singur arc mare și trepte. Porticul scund cu arcade lipsește.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-alba-postavari-din-bucuresti-inaintea-demolarii-1306.jpg",
+    "stare": "rezolvat"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Copacii din jur",
+    "in_fotografie": "Copaci mari și brazi lipiți de biserică.",
+    "in_randare": "Biserica stă într-o piață pavată, aproape fără vegetație.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-alba-postavari-din-bucuresti-inaintea-demolarii-1306.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Acoperișul turnului",
+    "in_fotografie": "Acoperiș bulbat închis la culoare.",
+    "in_randare": "Acoperiș gri foarte deschis.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-alba-postavari-din-bucuresti-inaintea-demolarii-1306.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Stâlp în fața intrării",
+    "in_fotografie": "Nimic nu acoperă fațada.",
+    "in_randare": "Un stâlp de iluminat taie imaginea în fața intrării.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-alba-postavari-din-bucuresti-1303.jpg"
+   }
+  ]
+ }
+}

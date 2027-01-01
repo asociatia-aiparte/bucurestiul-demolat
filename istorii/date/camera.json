@@ -1,0 +1,138 @@
+{
+ "id": "camera",
+ "nume": "Palatul Camerei Deputaților",
+ "rezumat": "Palat neoclasic din 1907, proiectat de Dimitrie Maimarolu, unde a lucrat Parlamentul. Din 1997 aparține Patriarhiei.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Pe la 1650 dealul era acoperit de vii. Adunările se țineau în chiliile Mitropoliei, fiindcă mitropolitul prezida. În 1881 vechea clădire a primit un amfiteatru după modelul Reichstagului din Berlin. Palatul de azi l-a înlocuit în 1907. Arhitect a fost Dimitrie Maimarolu, iar inginer George Constantinescu.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Aici funcționa Adunarea Deputaților din Regatul României.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În 1932-1935 arhitectul Gheorghe Simotta a adăugat o aripă nouă. În comunism aici a lucrat Marea Adunare Națională, iar după 1989 Camera Deputaților.",
+   "surse": [
+    "s1",
+    "dm"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Înainte de 1907, românii intrau cu semnătura unui deputat, iar străinii cu a ambasadei.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Palatul nu a fost demolat.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "În 1997 deputații au plecat, iar clădirea a trecut la Patriarhie. Azi se numește Palatul Patriarhiei. Are o fațadă de circa 80 de metri, șase coloane ionice la intrare și o cupolă cu vultur.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1907",
+  "arhitect": "Dimitrie Maimarolu; ing. George Constantinescu",
+  "ctitor_sau_comanditar": "statul român",
+  "proprietar_interbelic": "Adunarea Deputaților",
+  "adresa": "Dealul Mitropoliei",
+  "an_demolare": "",
+  "azi_pe_loc": "Palatul Patriarhiei"
+ },
+ "contradictii": [
+  "Wikipedia pune adaosul lui Simotta din 1932-1935 la palatul din 1907; descrierea noastră vorbește separat de Reședința patriarhală 1932-1936."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Palace of the Patriarchate",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Palace_of_the_Patriarchate",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "dm",
+   "titlu": "Dealul Mitropoliei",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Dealul_Mitropoliei",
+   "tip": "enciclopedie",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Palatul_Camerei_Deputatilor1.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Palatul_Camerei_Deputatilor1.jpg",
+   "descriere": "Intrarea cu coloane",
+   "autor": "Pixi",
+   "an": "",
+   "licenta": "CC BY 2.5",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dealul_Patriarhiei_din_Bucure%C8%99ti_2.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Dealul_Patriarhiei_din_Bucure%C8%99ti_2.jpg",
+   "descriere": "Latura cu fronton și cupola mare",
+   "autor": "Dan Mihai Pitea",
+   "an": "",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mitropoliei_Palace.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Mitropoliei_Palace.jpg",
+   "descriere": "Detaliu al cupolei cu vultur",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Cupola sălii e prea netedă",
+    "in_fotografie": "Cupolă cu nervuri groase, tambur cu ferestre rotunde și lanternă mare",
+    "in_randare": "Cupolă netedă, lanternă mică (vizibilă în randarea mitropolia.jpg)",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dealul_Patriarhiei_din_Bucure%C8%99ti_2.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Mansardele nu au lucarnele ovale bogate",
+    "in_fotografie": "Lucarne ovale cu rame sculptate și creastă de fier densă",
+    "in_randare": "Acoperiș aproape neted pe corpul de intrare",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dealul_Patriarhiei_din_Bucure%C8%99ti_2.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Cununile de pe pilonii de la intrare sunt simplificate",
+    "in_fotografie": "Cartușe sculptate la ambele capete",
+    "in_randare": "Cunună simplă",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Palatul_Camerei_Deputatilor1.jpg"
+   }
+  ]
+ }
+}

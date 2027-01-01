@@ -1,0 +1,134 @@
+{
+ "id": "vac-f",
+ "nume": "Foișorul stăreției",
+ "rezumat": "Foișor cu arcade pe coloane de piatră din incinta Văcăreștiului. A fost demolat odată cu ansamblul.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Ansamblul de care ținea a fost ridicat între 1716 și 1736 de Nicolae și Constantin Mavrocordat. Sursele citite nu dau un an separat pentru foișor.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Fotografia din 1906 arată coloane canelate cu capiteluri corintice, baze sculptate și grilaj de fier forjat. Într-o fotografie din anii 1980, un foișor din incintă are baza înaltă cu arcade, trei arce în față și acoperiș scund. Grilajul nu mai apare.",
+   "surse": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Ansamblul a fost demolat în etape între 1984 și 1987. La 2 decembrie 1984, soții Ceaușescu au vizitat locul cu patriarhul Iustin. Wikipedia spune că patriarhul a refuzat să se mute acolo înaintea renovării complete, iar apoi s-a ordonat demolarea. Fotografiile arată foișorul și galeriile deja degradate, cu moloz în curte.",
+   "surse": [
+    "s2",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am verificat dacă fotografiile din 1906 și din anii 1980 arată același foișor. Soarta coloanelor lui nu este cunoscută din surse.",
+   "surse": [
+    "s3",
+    "s4"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "prima jumătate a secolului XVIII",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "statul (închisoare)",
+  "adresa": "incinta Mănăstirii Văcărești",
+  "an_demolare": "1984-1987",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Vacaresti Monastery, a wasted treasure",
+   "autor": "Alexandru Panaitescu, Revista Arhitectura",
+   "an": "2018",
+   "url": "https://arhitectura-1906.ro/en/2018/06/vacaresti-monastery-a-wasted-treasure/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Văcărești Monastery",
+   "autor": "Wikipedia (en)",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/V%C4%83c%C4%83re%C8%99ti_Monastery",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Foișor la Văcărești, fotografie din 1906",
+   "autor": "Wikimedia Commons",
+   "an": "1906",
+   "url": "https://commons.wikimedia.org/wiki/File:Foisor_la_Vacaresti.jpg",
+   "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Galeriile și foișorul curții",
+   "autor": "Fototeca Ortodoxiei Românești, Ziarul Lumina",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/manastirea-vacaresti/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1286.html",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/3/32/Foisor_la_Vacaresti.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Foisor_la_Vacaresti.jpg",
+   "descriere": "Interiorul foișorului: coloane și grilaj.",
+   "autor": "autor necunoscut",
+   "an": "1906",
+   "licenta": "domeniu public",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/18/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1288.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/manastirea-vacaresti/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1286.html",
+   "descriere": "Foișorul văzut din curte.",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "anii 1980",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Forma arcelor din față",
+    "in_fotografie": "Arcele din față par semicirculare, simple.",
+    "in_randare": "Arce polilobate. Fotografia din 1906 arată și lobi, deci trebuie verificat care arce erau în față.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/18/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1288.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Vecinătatea din stânga",
+    "in_fotografie": "În stânga foișorului este un corp plin, tencuit, cu ferestre dreptunghiulare.",
+    "in_randare": "Galerii cu arcade de ambele părți.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/18/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1288.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Cornișa și acoperișul",
+    "in_fotografie": "Antablament cu cornișă profilată și acoperiș de tablă în mai multe ape.",
+    "in_randare": "Streașină simplă și subțire.",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/18/incinta-manastirii-vacaresti-din-bucuresti-inaintea-demolarii-1288.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "id": "mos-21",
+ "nume": "Prăvăliile de la stația lui 21",
+ "rezumat": "Șir scund de prăvălii, fotografiat într-o stare avansată de degradare. Blocul din spate există și azi.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit când și de cine au fost ridicate prăvăliile.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "O fotografie arată un șir cu parter, acoperiș în pantă și calcan cu cărămida dezvelită. Tencuiala căzuse pe mari porțiuni. În spate se vede un bloc cu patru etaje, lângă stația tramvaiului 21.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "După cutremurul din 1977, strada veche a primit ordin de lărgire. Dărâmările au început dinspre Bucur Obor și au înaintat spre bulevardul Republicii. S-au încheiat spre sfârșitul anului 1982.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Blocul cu patru etaje din spate a rămas în picioare.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În vara anului 1982, arhitectul Peter Derer a recuperat detalii de fațadă și de interior din case demolate pe Calea Moșilor și în Uranus. Fotograful Dan Vartanian a surprins strada înainte și după dărâmare. Sursa nu spune dacă vreun detaliu salvat provine din această clădire.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm numele negustorilor, proprietarii din interbelic și data exactă a demolării.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "",
+  "an_demolare": "",
+  "azi_pe_loc": "blocul cu patru etaje din spate există"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hoinar pe vechea Cale a Moșilor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Moșilor, septembrie 1982",
+   "autor": "G. Graur",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/05/calea-mosilor-septembrie-1982/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "București desfigurat, episodul 3",
+   "autor": "Europa Liberă",
+   "an": "",
+   "url": "https://romania.rferl.org/a/bucuresti-desfigurat-episod-trei/33030505.html",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Prăvăliile ruinate, cu blocul în spate",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-11-e1297798993758.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Blocul din spate, în 2010",
+   "autor": "",
+   "an": "2010",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Calcanul ruinat și starea clădirii lipsesc",
+    "in_fotografie": "Calcan triunghiular cu cărămidă dezvelită, tencuială căzută, obloane de lemn",
+    "in_randare": "Șir întreg, curat, fără calcan vizibil",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Blocul din spate are altă siluetă",
+    "in_fotografie": "Bloc îngust cu retrageri și terase la partea de sus",
+    "in_randare": "Bloc lat, drept, cu rânduri egale de ferestre",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Lipsesc antenele și coșul de la capăt",
+    "in_fotografie": "Multe antene pe acoperiș",
+    "in_randare": "Fără antene",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-10-e1297798954704.jpg"
+   }
+  ]
+ }
+}

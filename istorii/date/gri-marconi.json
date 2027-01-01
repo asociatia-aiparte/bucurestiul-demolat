@@ -1,0 +1,149 @@
+{
+ "id": "gri-marconi",
+ "nume": "Cinema Marconi",
+ "rezumat": "Cinematograf art déco din 1926-1930 pe colțul Griviței cu strada Atelierului, monument istoric. După un sfert de secol de paragină a intrat în restaurare.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Arhitectul Constantin Cănănău l-a proiectat în 1926, cu basoreliefuri pe fațadă. S-a deschis în 1930, cu numele lui Guglielmo Marconi.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Proprietarii din interbelic nu sunt numiți în sursele citite. În sală se dădeau filme, piese de teatru și vodeviluri.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Statul l-a naționalizat în 1948. Din 1951 s-a numit Alexandr Popov, iar din 24 septembrie 1963 Dacia. S-a închis în jurul anului 2000. În 2006 a fost retrocedat moștenitorilor foștilor proprietari. Lăsat fără întreținere, a pierdut o mare parte din acoperiș.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Un basorelief inspirat din capitolul 6 al Apocalipsei arată Moartea călare pe un cal palid, urmată de iad.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Clădirea nu a fost demolată.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "În 2025 a fost cumpărată de un proprietar privat, iar în 2026 donată asociației ARCEN. Peste 300 de tone de moloz au fost scoase. Lucrările de punere în siguranță au început în ianuarie 2026. Echipa de proiect e coordonată de biroul francez Drubigny Architectes. Se vor face sala istorică, două săli noi, cam 450 de locuri în total și o terasă. Redeschiderea e planificată pentru 2030-2031.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1926-1930",
+  "arhitect": "Constantin Cănănău",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Griviței 137",
+  "an_demolare": "",
+  "azi_pe_loc": "clădirea există, în restaurare"
+ },
+ "contradictii": [
+  "Numele arhitectului apare Cănănău, Canănău și Cananău.",
+  "Termenul: sfârșitul lui 2029 (Curatorial, 2025) sau 2030-2031 (Wikipedia, 2026)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Cinema Marconi",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://ro.wikipedia.org/wiki/Cinema_Marconi",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Symbols of Bucharest: Cinema Dacia Marconi",
+   "autor": "bucharest.ro",
+   "an": "",
+   "url": "https://www.bucharest.ro/articles/symbols-of-bucharest-cinema-dacia-marconi-calea-grivitei-and-the-relic-left-from-interwar-capital-1304",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Marconi Cinema becomes a cultural space",
+   "autor": "Curatorial",
+   "an": "2025",
+   "url": "https://curatorial.ro/en/society/marconi-cinema-in-bucharest-a-century-old-building-becomes-a-cultural-space-photo-gallery/",
+   "tip": "articol",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/a/ac/137_Calea_Grivi%C8%9Bei%2C_Bucharest_%2803%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:137_Calea_Grivi%C8%9Bei,_Bucharest_(03).jpg",
+   "descriere": "Fațada spre colț, cu ferestrele acoperite",
+   "autor": "Neoclassicism Enthusiast",
+   "an": "2023",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://curatorial.ro/wp-content/uploads/2025/07/01-Cinema-Marconi-Bucuresti.jpg",
+   "url_pagina": "https://curatorial.ro/en/society/marconi-cinema-in-bucharest-a-century-old-building-becomes-a-cultural-space-photo-gallery/",
+   "descriere": "Fațada în lumină de seară",
+   "autor": "",
+   "an": "2025",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://curatorial.ro/wp-content/uploads/2025/07/Cinema-Marconi-Bucuresti-1.jpg",
+   "url_pagina": "https://curatorial.ro/en/society/marconi-cinema-in-bucharest-a-century-old-building-becomes-a-cultural-space-photo-gallery/",
+   "descriere": "Sala fără acoperiș, privită de jos",
+   "autor": "",
+   "an": "2025",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Cornișa de sus a turnului iese prea mult în lateral, ceea ce face vârful să pară prea mare",
+    "in_fotografie": "Cornișa depășește turnul cu aproximativ 10-20% din lățimea lui",
+    "in_randare": "Cornișa depășește turnul cu aproximativ o treime",
+    "imagine": "https://curatorial.ro/wp-content/uploads/2025/07/01-Cinema-Marconi-Bucuresti.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Aripa din stânga pare prea îngustă față de turn",
+    "in_fotografie": "Aripa stângă are cam 80% din lățimea turnului",
+    "in_randare": "Are cam jumătate; o parte poate veni din unghiul de vedere",
+    "imagine": "https://curatorial.ro/wp-content/uploads/2025/07/01-Cinema-Marconi-Bucuresti.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Literele sunt prea groase, albe și ieșite în relief",
+    "in_fotografie": "Litere subțiri de culoarea ruginii, discrete",
+    "in_randare": "Litere masive, care domină turnul",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/a/ac/137_Calea_Grivi%C8%9Bei%2C_Bucharest_%2803%29.jpg"
+   }
+  ]
+ }
+}

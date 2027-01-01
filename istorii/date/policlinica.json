@@ -1,0 +1,81 @@
+{
+ "id": "policlinica",
+ "nume": "Policlinica Bradului, nr. 24",
+ "rezumat": "Fostul sediu al Comunității Evreilor din București și al ziarului „Curierul israelit”, devenit policlinică după naționalizare.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "La Calea Dudești nr. 24 erau sediul Comunității Evreilor din București și cel al ziarului „Curierul israelit”. După naționalizare, localul a fost ocupat de Policlinica Bradului. O scurtă perioadă a funcționat aici și centrul de statistică al Policlinicii Vitan.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În ianuarie 1941, legionarii au devastat proprietățile evreiești de pe Dudești. Autorul seriei despre farmacii spune că sediul a avut aceeași soartă.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Strada veche a dispărut în demolările din anii 1980. Nu am găsit data exactă pentru acest număr.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit nicio fotografie a clădirii, anul construcției sau arhitectul. Un plan al zonei arată doar amprenta, notată „Policlinica Bradului”. Forma din model trebuie socotită presupusă.",
+   "surse": [
+    "m2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "sediul Comunității Evreilor din București (folosință; proprietatea nu e precizată)",
+  "adresa": "Calea Dudești nr. 24",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "m2",
+   "titlu": "Calea Dudești, farmaciile (II)",
+   "autor": "C. D. Mocanu",
+   "an": "2015",
+   "url": "https://www.simplybucharest.ro/?p=32044",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/33.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Plan cu nr. 15, 24, 26 și 28 și amprenta Policlinicii Bradului",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 0,
+  "concluzie": "nu s-a putut verifica",
+  "diferente": []
+ }
+}

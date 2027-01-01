@@ -1,0 +1,101 @@
+{
+ "id": "posta-p",
+ "nume": "Poșta Puișor",
+ "rezumat": "Singura clădire păstrată din vechea Piață Puișor, un imobil modernist cu șapte niveluri vizavi de hotelul Marriott.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "În fotografii vechi, clădirea apare ca reper al Pieței Puișor. Anul construcției și arhitectul nu apar în sursele citite. Imobilul are parter și șase etaje.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "A supraviețuit lărgirii Căii 13 Septembrie, care a șters restul vechii intersecții.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Telekom România a vândut clădirea în 2017. Gersim Impex a obținut în 2019 autorizație de supraetajare și a vândut-o în același an către Forty Management&Investments. Planul era transformarea în birouri, până la parter și nouă etaje. Nu am verificat dacă lucrările s-au încheiat.",
+   "surse": [
+    "s3"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea 13 Septembrie, vizavi de hotelul JW Marriott",
+  "an_demolare": "",
+  "azi_pe_loc": "clădirea există"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Calea 13 Septembrie la Piața Puișor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2018",
+   "url": "https://bucurestiivechisinoi.ro/2018/05/calea-13-septembrie-la-piata-puisor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Întoarcere pe Maidanul Academiei",
+   "autor": "Raiden, Bucureștii Vechi și Noi",
+   "an": "2011",
+   "url": "https://bucurestiivechisinoi.ro/2011/08/intoarcere-pe-maidanul-academiei/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Poșta Puișor va fi transformată în clădire office",
+   "autor": "Profit.ro",
+   "an": "",
+   "url": "https://profit.ro/stiri/exclusiv-posta-puisor-va-fi-transformata-in-cladire-office-forty-management-investments-intra-cu-acest-proiect-pe-segmentul-de-birouri-19312799",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://2.bp.blogspot.com/-L5w8yWI86E4/ThIKgvzX4KI/AAAAAAAAIQk/TEBAcOH7mxw/s1600/IMG_0200.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2011/08/intoarcere-pe-maidanul-academiei/",
+   "descriere": "Clădirea cu antenă, fațada cu grilă de ferestre.",
+   "autor": "",
+   "an": "2011",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://i0.1616.ro/media/2/2621/33206/19312799/4/posta-puisor.jpg?width=640",
+   "url_pagina": "https://profit.ro/stiri/exclusiv-posta-puisor-va-fi-transformata-in-cladire-office-forty-management-investments-intra-cu-acest-proiect-pe-segmentul-de-birouri-19312799",
+   "descriere": "Aceeași clădire acoperită cu o prelată.",
+   "autor": "Profit.ro",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Numărul de etaje și stilul",
+    "in_fotografie": "Bloc modernist cu parter și șase etaje, grilă deasă de ferestre între lamele verticale, antenă pe acoperiș plat.",
+    "in_randare": "Clădire în stil vechi cu parter și două etaje și ferestre rare.",
+    "imagine": "https://2.bp.blogspot.com/-L5w8yWI86E4/ThIKgvzX4KI/AAAAAAAAIQk/TEBAcOH7mxw/s1600/IMG_0200.jpg"
+   }
+  ]
+ }
+}

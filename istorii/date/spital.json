@@ -1,0 +1,176 @@
+{
+ "id": "spital",
+ "nume": "Spitalul Brâncovenesc",
+ "rezumat": "Spital de binefacere întemeiat de Safta Brâncoveanu, deschis în 1838 și refăcut în 1903-1906. A fost demolat în 1984.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Safta Brâncoveanu, văduva lui Grigore Brâncoveanu, a întemeiat spitalul lângă biserica Domnița Bălașa. Testamentul ei din 1835 lega spitalul, biserica și azilul într-o singură administrație. Primul corp a fost proiectat de arhitectul Joseph Hartl și s-a deschis la 14 octombrie 1838, cu 60 de paturi. Terenul era slab, fost prund al Dâmboviței, așa că fundația stătea pe circa 4.500 de piloți de lemn.",
+   "surse": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Spitalul a primit aripi noi în deceniile următoare, între care una pentru chirurgie și farmacie, atribuită lui Julius Freywald. În 1903-1906 a fost reconstruit și mărit. Blogul îi numește pe Cesare Fantoli, C. Cora, Fr. Hartmann și Elie Radu. Inginerul Elie Radu a supravegheat lucrările și a pus planșee de beton armat în sistem Hennebique.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Spitalul ținea de Așezămintele Brâncovenești, conduse de doi epitropi. Reforma agrară din 1921 a expropriat moșiile care îl finanțau. Serviciile au devenit atunci cu plată, în afară de bolnavii fără mijloace. Numărul paturilor a ajuns totuși la circa 500. În 1940 statul și-a impus controlul.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Circulă legenda unui blestem al Saftei Brâncoveanu: cine se atinge de spital moare năprasnic. Europa Liberă o relatează fără să o confirme. Aceeași sursă redă ipoteza arhitectei Dorothee Hasnaș: hotărârea ar fi pornit de la o vizită a lui Ceaușescu după cutremurul din 1977, când l-ar fi speriat o pisică.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "În 1948 spitalul a devenit Spitalul de Stat nr. 2. Fusese restaurat după cutremurul din 1977. A fost demolat în 1984, pentru noul Centru Civic. Bolnavii și personalul au fost mutați într-un weekend. Inginerul Nicolae Noica a salvat două grinzi din planșee, iar una a fost încercată la INCERC. Rezultatele au arătat un beton încă foarte rezistent.",
+   "surse": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe loc este un bloc de locuințe. Pisania spitalului se află la Muzeul Municipiului București, în Palatul Suțu. Biserica Domnița Bălașa a rămas.",
+   "surse": [
+    "s2",
+    "s4"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1835-1838; reconstrucție 1903-1906",
+  "arhitect": "Joseph Hartl (1838); Cesare Fantoli și colaboratori (1903-1906)",
+  "ctitor_sau_comanditar": "Safta Brâncoveanu",
+  "proprietar_interbelic": "Așezămintele Brâncovenești (epitropie)",
+  "adresa": "Piața Unirii, lângă biserica Domnița Bălașa",
+  "an_demolare": "1984 (lucrări până în 1985)",
+  "azi_pe_loc": "bloc de locuințe"
+ },
+ "contradictii": [
+  "Arhitectul apare ca Joseph Hartl sau Iosef Harti.",
+  "Aripile: blogul dă 1842 și 1855-1859; cartea Basilica dă 1844 și 1856.",
+  "Demolarea: martie 1984 (Europa Liberă, carte); aprilie 1984 - februarie 1985 (blog).",
+  "Pentru 1903-1906, blogul numește o echipă cu Fantoli; revista insistă pe rolul lui Elie Radu."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Așezămintele Brâncovenești (octombrie 2015)",
+   "autor": "",
+   "an": "2015",
+   "url": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Spitalul Brâncovenesc. Mărturie peste veacuri a filantropiei creștine",
+   "autor": "Alin Lupu",
+   "an": "2020",
+   "url": "https://domnitabalasa.ro/wp-content/uploads/2022/05/Spitalul-Brancovenesc-WATERMARK-2-low.pdf",
+   "tip": "carte",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Aduceri aminte: monumente de altădată, Spitalul Brâncovenesc",
+   "autor": "Nicolae Noica",
+   "an": "2017",
+   "url": "https://www.revistaconstructiilor.eu/index.php/2017/03/11/aduceri-aminte-monumente-de-altadata-spitalul-brancovenesc/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Demolarea Spitalului Brâncovenesc la ordinul lui Nicolae Ceaușescu",
+   "autor": "Norbert Nemeș",
+   "an": "2025",
+   "url": "https://romania.europalibera.org/a/demolarea-spitalului-brancovenesc-la-ordinul-lui-nicolae-ceausescu-cine-se-incumeta-sa-ridice-blestemul-domnitei-safta-brancoveanu/33581392.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Releveul Spitalului Brâncovenesc, Rv.548 (1961)",
+   "autor": "Daria Roșu și colectivul",
+   "an": "1961",
+   "url": "https://relevee.uauim.ro/m547/",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDTQ7jnPveCP5g_rjsa9GMWn8y853kC_DtrzkvyX6MXg6kYgCJK2TM25erDKGTPKbFGDjax32BEkiwW6ZmYMwZgiAInR0y7ep-F0U0oO0o_8htxTTbUJMcYGnpoPeC6QV3hJEWJC32StWq/s1600/poza-color-1.tif",
+   "url_pagina": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "descriere": "Pavilionul spre piață, vedere colorată cu gard de lemn și pomi",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtXneZJVGFI1n6bH0nJ8x2tL8tuG8pK0Fu2BuBSBytGNqeRxGwpfjBglRbqBJAyYhvgl6Yal-MqUWatpxdAqazgvrIrzUaCsMYZE0hUxCtqdepXar6YFYb0WErsRm_nPyDh1U54wTOqc6p/s1600/50.P7210594.JPG",
+   "url_pagina": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "descriere": "Carte poștală „Spitalul Brâncovenesc” de la începutul secolului XX",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://relevee.uauim.ro/media/relevee/disp/adcc4538516ed952192b89383f756a80f8e59fcc.jpg",
+   "url_pagina": "https://relevee.uauim.ro/m547/",
+   "descriere": "Releveu 1961, fațada principală (un sector)",
+   "autor": "Daria Roșu și colectivul",
+   "an": "1961",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9bXx0FgOxSzm7o74fgdyyyI7V2GGbgq_jUx9kvX9UgSCJXLjoyWqWiX6Zesa4YAyqH_mbhp0m5WRdYScVmIPN_0atLXMwC7-hJQRug1YmOb9g9u_N9ofOcidFmCCjqdFn9odUncweuidl/s1600/9-reconstituire-surse.jpg",
+   "url_pagina": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "descriere": "Reconstituire virtuală a ansamblului și surse",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Coronamentul acoperișului (posibil altă epocă)",
+    "in_fotografie": "Pe cornișă stau lucarne înalte, cu fronton și fereastră arcuită, și ornamente verticale.",
+    "in_randare": "Mansardă joasă cu mici ochiuri rotunde. Releveul din 1961 arată la fel ca randarea, deci diferența pare a fi de epocă.",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtXneZJVGFI1n6bH0nJ8x2tL8tuG8pK0Fu2BuBSBytGNqeRxGwpfjBglRbqBJAyYhvgl6Yal-MqUWatpxdAqazgvrIrzUaCsMYZE0hUxCtqdepXar6YFYb0WErsRm_nPyDh1U54wTOqc6p/s1600/50.P7210594.JPG"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Gardul spre piață (altă epocă)",
+    "in_fotografie": "Gard de lemn din scânduri și un șir des de pomi în fața fațadei.",
+    "in_randare": "Gard de fier pe soclu, fără pomi în fața pavilionului.",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDTQ7jnPveCP5g_rjsa9GMWn8y853kC_DtrzkvyX6MXg6kYgCJK2TM25erDKGTPKbFGDjax32BEkiwW6ZmYMwZgiAInR0y7ep-F0U0oO0o_8htxTTbUJMcYGnpoPeC6QV3hJEWJC32StWq/s1600/poza-color-1.tif"
+   }
+  ]
+ }
+}

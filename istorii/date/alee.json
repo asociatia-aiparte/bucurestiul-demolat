@@ -1,0 +1,89 @@
+{
+ "id": "alee",
+ "nume": "Aleea de la nr. 74-76",
+ "rezumat": "Alee foarte îngustă între două imobile simetrice cu etaj, care intra adânc în curte.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "La numerele 74-76, aproape de intrarea Alămari, două imobile cu etaj stăteau față în față peste un gang deschis, îngust și lung. Fotografia publicată arată șiruri de uși și ferestre pe ambele laturi, streșini late și, la capăt, o altă clădire.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Imaginea provine din cartea lui Gheorghe Leahu „Bucureștiul dispărut”. Autorul articolului a localizat-o pe Calea Dudești.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Aleea a dispărut în demolarea cartierului din anii 1980. Nu am găsit data exactă.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit cine a construit imobilele, când și cui au aparținut.",
+   "surse": [
+    "g"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești nr. 74-76",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Localizarea la nr. 74-76 vine de la autorul articolului, nu apare ca legendă originală a fotografiei."
+ ],
+ "surse": [
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-10-e1297546056580.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Aleea dintre cele două imobile",
+   "autor": "Gheorghe Leahu",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Laturile de pe alee sunt mult prea goale",
+    "in_fotografie": "Șir des de uși și ferestre înalte cu ancadramente, pe toată lungimea, și un balcon",
+    "in_randare": "Câte o fereastră mică pe nivel, pereți aproape netezi",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-10-e1297546056580.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Aleea pare mai largă",
+    "in_fotografie": "Gang foarte strâmt, cât o potecă între trepte",
+    "in_randare": "Alee mai lată, cu copac la intrare",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-10-e1297546056580.jpg"
+   }
+  ]
+ }
+}

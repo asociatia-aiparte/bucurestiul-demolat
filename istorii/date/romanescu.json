@@ -1,0 +1,155 @@
+{
+ "id": "romanescu",
+ "nume": "Școala Romanescu (nr. 124)",
+ "rezumat": "Școală cu turn rotund la colțul străzilor Uranus și Mihai Vodă. A dispărut în demolările pentru Casa Poporului.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul construcției, arhitectul sau cel care a plătit clădirea. Sursele citite o numesc Școala Romanescu, devenită Școala nr. 124. Nu am găsit nici cine a fost Romanescu.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Clădirea era masivă, cu două etaje peste parter, și stătea chiar la colțul cu strada Mihai Vodă. Fotografia de pe Wikimedia Commons arată un turn rotund de colț cu acoperiș conic. La baza lui era un portic semicircular cu arcade pe colonete, sub o streașină curbă de țiglă. Aripile aveau frize în relief și lucarne grupate câte două.",
+   "surse": [
+    "s1",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În 2010, autorul unui articol despre strada Uranus spunea că nu are nicio fotografie a școlii. A publicat o reconstituire digitală, făcută cu ajutorul lui Andrei Popescu. Un alt blog despre zonă amintește școala pentru cupola din colț.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Școala a fost demolată de regimul Ceaușescu pentru a face loc Palatului Parlamentului. Data exactă nu apare în sursele citite.",
+   "surse": [
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Rămân necunoscute anul construcției, arhitectul, proprietarul din perioada interbelică și ziua demolării.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "colțul străzilor Uranus și Mihai Vodă",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Wikimedia Commons datează fotografia circa 1930. În imagine se vede un indicator rutier de tip recent, deci datarea trebuie privită cu rezervă."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Uranus, o stradă pentru eternitate",
+   "autor": "G. Graur (Aventurierul)",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/05/uranus-%E2%80%93-o-strada-pentru-eternitate/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "La poalele dealului Mihai Vodă (Uranus)",
+   "autor": "blog Unknown Bucharest",
+   "an": "2009",
+   "url": "http://bucharestunknown.blogspot.com/2009/11/la-poalele-dealului-mihai-voda-se-afla.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Uranus, tur de orizont",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2013",
+   "url": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "School no. 124, previously named Romanescu (fotografie)",
+   "autor": "autor necunoscut, Wikimedia Commons",
+   "an": "circa 1930 (nesigur)",
+   "url": "https://commons.wikimedia.org/wiki/File:School_no._124%2C_previously_named_Romanescu%2C_in_the_intersection_of_Strada_Uranus_and_Strada_Mihai_Vod%C4%83%2C_in_Bucharest._It_was_demolished_by_the_Ceau%C8%99escu_regime_to_make_space_for_the_Palace_of_Parliment.jpg",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5b/School_no._124%2C_previously_named_Romanescu%2C_in_the_intersection_of_Strada_Uranus_and_Strada_Mihai_Vod%C4%83%2C_in_Bucharest._It_was_demolished_by_the_Ceau%C8%99escu_regime_to_make_space_for_the_Palace_of_Parliment.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/Category:Dealul_Spirii",
+   "descriere": "Fațada de colț: turn rotund, portic cu arcade, lucarne, zid înalt în dreapta.",
+   "autor": "necunoscut",
+   "an": "circa 1930 (nesigur)",
+   "licenta": "domeniu public",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2011/04/scoala-romanescu-1-e1322915250785.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/05/uranus-%E2%80%93-o-strada-pentru-eternitate/",
+   "descriere": "Reconstituire digitală (nu este fotografie).",
+   "autor": "ideiurbane.ro / Andrei Popescu",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Prea multe axe de ferestre pe aripa din stânga",
+    "in_fotografie": "4 axe de ferestre pe etaj pe aripa din stânga turnului.",
+    "in_randare": "6 axe de ferestre pe etaj.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5b/School_no._124%2C_previously_named_Romanescu%2C_in_the_intersection_of_Strada_Uranus_and_Strada_Mihai_Vod%C4%83%2C_in_Bucharest._It_was_demolished_by_the_Ceau%C8%99escu_regime_to_make_space_for_the_Palace_of_Parliment.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Porticul de la intrare",
+    "in_fotografie": "Arcade pe toată curbura porticului, inclusiv deasupra ușii, cu arhivolte ornamentate și colonete.",
+    "in_randare": "Arcade clare doar la capete; în mijloc se văd coloane simple. Zona e parțial ascunsă de un copac.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5b/School_no._124%2C_previously_named_Romanescu%2C_in_the_intersection_of_Strada_Uranus_and_Strada_Mihai_Vod%C4%83%2C_in_Bucharest._It_was_demolished_by_the_Ceau%C8%99escu_regime_to_make_space_for_the_Palace_of_Parliment.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Copacul din fața turnului",
+    "in_fotografie": "În fața intrării nu este niciun copac; turnul și porticul se văd întregi.",
+    "in_randare": "Un copac cu coroană mare acoperă porticul și ferestrele etajului din turn.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5b/School_no._124%2C_previously_named_Romanescu%2C_in_the_intersection_of_Strada_Uranus_and_Strada_Mihai_Vod%C4%83%2C_in_Bucharest._It_was_demolished_by_the_Ceau%C8%99escu_regime_to_make_space_for_the_Palace_of_Parliment.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Latura din dreapta",
+    "in_fotografie": "Un zid înalt de zidărie, cu stâlpi și coronament, stă lipit de școală în dreapta.",
+    "in_randare": "Gard scund și gazon deschis.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5b/School_no._124%2C_previously_named_Romanescu%2C_in_the_intersection_of_Strada_Uranus_and_Strada_Mihai_Vod%C4%83%2C_in_Bucharest._It_was_demolished_by_the_Ceau%C8%99escu_regime_to_make_space_for_the_Palace_of_Parliment.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Demisolul",
+    "in_fotografie": "La baza aripii din stânga se văd ferestre mici de demisol.",
+    "in_randare": "Nu se văd ferestre de demisol.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/5/5b/School_no._124%2C_previously_named_Romanescu%2C_in_the_intersection_of_Strada_Uranus_and_Strada_Mihai_Vod%C4%83%2C_in_Bucharest._It_was_demolished_by_the_Ceau%C8%99escu_regime_to_make_space_for_the_Palace_of_Parliment.jpg"
+   }
+  ]
+ }
+}

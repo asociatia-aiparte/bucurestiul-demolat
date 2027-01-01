@@ -1,0 +1,25 @@
+{
+ "id": "rah-1978",
+ "nume": "Calea Rahovei, spre Petre Ispirescu",
+ "rezumat": "Tronsonul lărgit al Căii Rahovei, cu case mici și ateliere, fotografiat de Dan Vartanian în 1978, înaintea demolărilor. Pe colț stătea o casă cu loggie, fostă cârciumă.",
+ "sectiuni": [
+  {"titlu": "Evoluția", "text": "Casa de colț de la strada Dunavăț, care ieșea în șoseaua Sălaj, avea un corp ieșit cu loggie pe coloane. Lângă ea, în 1978, erau o clădire joasă de cărămidă, cu pereți degradați, și un gard de scânduri. Prima stație de tramvai spre centru se numește Petre Ispirescu.", "surse": ["s1"]},
+  {"titlu": "Povești", "text": "În casa cu loggie a funcționat cândva o cârciumă numită „Strugurelul”. Mai târziu a devenit carmangerie.", "surse": ["s1"]},
+  {"titlu": "Demolarea", "text": "Casele mici de pe tronsonul lărgit au dispărut în anii 1980 și au fost înlocuite cu blocuri. Tot atunci Calea Rahovei a fost întreruptă spre Piața Unirii și tăiată în trei.", "surse": ["s1", "s2"]},
+  {"titlu": "Azi", "text": "Pe tronson sunt blocuri. Câteva imobile mai vechi au rămas, de pildă lângă străzile Bârca și Bârnova.", "surse": ["s1"]},
+  {"titlu": "Ce nu se știe", "text": "Nu am găsit anul construcției, arhitectul sau proprietarii casei cu loggie.", "surse": ["s1"]}
+ ],
+ "fapte": {"an_constructie": "", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Calea Rahovei colț cu strada Dunavăț", "an_demolare": "anii 1980", "azi_pe_loc": "blocuri"},
+ "contradictii": [],
+ "surse": [
+  {"id": "s1", "titlu": "Trecut și prezent pe Calea Rahovei", "autor": "Bucureștii Vechi și Noi", "an": "2010", "url": "https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/", "tip": "blog", "citita": true},
+  {"id": "s2", "titlu": "Piața Chirigiu și Calea Rahovei, ieri și azi", "autor": "Bucureștii Vechi și Noi", "an": "2011", "url": "https://bucurestiivechisinoi.ro/2011/02/piata-chirigiu-si-calea-rahovei-ieri-si-azi/", "tip": "blog", "citita": true}
+ ],
+ "imagini": [
+  {"url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-06-e1298665108711.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2010/03/trecut-si-prezent-pe-calea-rahovei/", "descriere": "Casa de colț cu loggie și clădirile degradate", "autor": "Dan Vartanian", "an": "1978", "licenta": "", "vazuta": true}
+ ],
+ "verificare": {"imagini_comparate": 1, "concluzie": "diferă", "diferente": [
+  {"gravitate": "mare", "ce": "Casa cu loggie are altă formă", "in_fotografie": "Casă de colț cu colț teșit, loggie ieșită în consolă pe coloane, cu arcade mici și balustradă, acoperiș în pante", "in_randare": "Fațadă plată între două case, cu patru arcade oarbe albe, fără colț și fără balcon de loggie", "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-06-e1298665108711.jpg"},
+  {"gravitate": "mare", "ce": "Lipsește șirul de case mici și ateliere", "in_fotografie": "Clădire joasă de cărămidă cu tencuială căzută, ateliere și gard de scânduri, cu trotuar, stâlpi și copaci", "in_randare": "Case cu etaj, îngrijite și simetrice, de o parte și de alta", "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/03/4-foto-06-e1298665108711.jpg"}
+ ]}
+}

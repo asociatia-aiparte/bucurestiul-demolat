@@ -1,0 +1,106 @@
+{
+ "id": "faurari",
+ "nume": "Imobilul de la intrarea Făurari",
+ "rezumat": "Casă de colț cu etaj, cu colțul teșit, balcon și un turnuleț deasupra, la gura intrării Făurari.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Intrarea Făurari se desprindea din Calea Dudești imediat după strada Anton Pann. În fotografia din 16 august 1985, casa de colț are parter și etaj. Colțul teșit are o ușă cu firmă, un balcon cu fereastră arcuită și un mic turn cu acoperiș.",
+   "surse": [
+    "g"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Pe aceeași intrare, la nr. 19, era o casă vagon din secolul XIX. Aici s-au ținut între 1919 și 1921 ședințe ale Partidului Socialist din cartier. Este o altă clădire decât imobilul de colț.",
+   "surse": [
+    "f"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Cartierul din această parte a străzii a fost demolat, iar în spatele blocurilor de pe Bulevardul Unirii a rămas o parcare pe locul curților.",
+   "surse": [
+    "g",
+    "f"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției, arhitectul, proprietarul și data demolării acestei case.",
+   "surse": [
+    "g"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești, colț cu intrarea Făurari",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "f",
+   "titlu": "Intrarea Făurari pornea din Calea Dudești",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2017",
+   "url": "https://bucurestiivechisinoi.ro/2017/07/intrarea-faurari-pornea-din-calea-dudesti-aproape-de-intersectia-cu-str-anton-pann-care-si-a-pastrat-si-azi-traseul-relativ/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-02-e1297545778671.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Casa de colț de la intrarea Făurari, cu turnuleț și balcon",
+   "autor": "Cristian Popescu",
+   "an": "1985",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2017/06/19399527_710461119155479_2801038552227456428_n.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2017/07/intrarea-faurari-pornea-din-calea-dudesti-aproape-de-intersectia-cu-str-anton-pann-care-si-a-pastrat-si-azi-traseul-relativ/",
+   "descriere": "Casa de la intrarea Făurari nr. 19 (altă clădire)",
+   "autor": "arhiva ISISP, prin ANR",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Turnulețul de pe colț are altă formă",
+    "in_fotografie": "Lanternă pătrată cu fereastră arcuită și acoperiș în pantă, ornamentată",
+    "in_randare": "Un bloc cenușiu neted, ca un coș mare, fără fereastră vizibilă",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-02-e1297545778671.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Ancadramentele etajului și ușa de colț nu se pot confrunta din acest unghi",
+    "in_fotografie": "Colț teșit cu ușă, balcon, fereastră arcuită și stucatură bogată",
+    "in_randare": "Randarea arată latura; colțul se vede doar din muchie",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-02-e1297545778671.jpg"
+   }
+  ]
+ }
+}

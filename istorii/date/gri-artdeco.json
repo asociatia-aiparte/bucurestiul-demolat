@@ -1,0 +1,122 @@
+{
+ "id": "gri-artdeco",
+ "nume": "Blocul art déco de pe colț",
+ "rezumat": "Bloc interbelic cu ceas pe colț, la intersecția Griviței cu Buzești, lângă strada Cameliei. A fost condamnat de bulevardul Buzești-Berzei.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "În 1905 pe acest loc era o casă mai veche. În anii 1920 sau 1930 s-a ridicat aici un imobil mai înalt, în stil art déco, cu ceas pe colț. Autorul și comanditarul nu apar în sursele citite.",
+   "surse": [
+    "r1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În fotografiile din anii 1930 colțul poartă firme mari, între care o drogherie. Până în 2009 parterul fusese tencuit simplu, iar fațada acoperită de reclame. Clădirea a stat mult timp în paragină.",
+   "surse": [
+    "r1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "În 2010 clădirea era pe lista celor condamnate pentru noul bulevard. Demolările din zonă au început la sfârșitul aceluiași an și au stârnit opoziția unor organizații civice.",
+   "surse": [
+    "r1",
+    "hn"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit data exactă a demolării, arhitectul sau proprietarul din interbelic.",
+   "surse": []
+  }
+ ],
+ "fapte": {
+  "an_constructie": "anii 1920-1930",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "colț Calea Griviței cu str. Buzești, lângă str. Cameliei",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Identificarea clădirii cu cea cu ceas din sursă e făcută după poziție și aspect; descrierea noastră actuală vorbește de două etaje și loggie, ceea ce se potrivește."
+ ],
+ "surse": [
+  {
+   "id": "r1",
+   "titlu": "Buzești-Berzei: Recviem (1)",
+   "autor": "",
+   "an": "2010",
+   "url": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "hn",
+   "titlu": "Demolările pentru bulevardul Buzești-Berzei-Uranus",
+   "autor": "HotNews",
+   "an": "",
+   "url": "https://hotnews.ro/?p=578468",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg",
+   "url_pagina": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "descriere": "Colțul cu etajul atic și fereastra rotundă, în jur de 2010",
+   "autor": "rezistenta.net",
+   "an": "2010",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "http://4.bp.blogspot.com/_yBuaXM1mcZE/TPP3nfEhKsI/AAAAAAAAHFU/WekupDCyuzk/s1600/10Calea_%2BGrivitei_colt_cu_Str_Buzesti.jpg",
+   "url_pagina": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "descriere": "Intersecția în anii 1930, blocul în stânga",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "http://2.bp.blogspot.com/_yBuaXM1mcZE/TPP3xazndxI/AAAAAAAAHFc/I-TsudAe3Ic/s1600/buzesti-grivitei-1900-anii30-prezent.jpg",
+   "url_pagina": "https://platformamatache.ro/buzesti-berzei-recviem-1/",
+   "descriere": "Trei epoci: 1900-1910, 1930-1940, 2009",
+   "autor": "",
+   "an": "2009",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsește atica înaltă de pe colț, cu ceasul rotund",
+    "in_fotografie": "Deasupra colțului se ridică un etaj suplimentar, poligonal, cu cornișă proprie și un ochi rotund",
+    "in_randare": "Colțul se termină la cornișa obișnuită; în loc de atică e un corp înălțat la mijlocul fațadei",
+    "imagine": "http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Loggiile de sus sunt dispuse altfel",
+    "in_fotografie": "Loggii la ultimul etaj de o parte și de alta a colțului",
+    "in_randare": "O singură loggie la capătul opus colțului",
+    "imagine": "http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Colțul e prea rotunjit",
+    "in_fotografie": "Colț ușor curbat, aproape teșit, cu intrare în ax",
+    "in_randare": "Rotunjire cu ferestre dese, fără intrare pe colț",
+    "imagine": "http://1.bp.blogspot.com/_yBuaXM1mcZE/TPP35WrW1kI/AAAAAAAAHFk/EWOtlPsaeZ4/s1600/IMG_9672.jpg"
+   }
+  ]
+ }
+}

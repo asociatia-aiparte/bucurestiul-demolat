@@ -1,0 +1,151 @@
+{
+ "id": "bradu",
+ "nume": "Biserica Bradu Staicu",
+ "rezumat": "Biserica cu hramul Sfinții Apostoli Petru și Pavel de pe strada Bradului nr. 30, ridicată în jur de 1740 și demolată în octombrie 1987.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Biserica a fost ctitorită în jur de 1740 de logofătul Staicu. Numele se leagă de un brad din apropiere. A devenit lăcașul breslei brutarilor.",
+   "surse": [
+    "z"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În 1809 băcanul Apostol Velicu a refăcut-o din cărămidă. În 1875 a fost restaurată de arhitectul Al. Freiwald. O fotografie publicată în 1939 arată fațada cu fronton curb, cu icoană în mijloc, și turla octogonală deasupra intrării.",
+   "surse": [
+    "z",
+    "ft"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Stâlpul mesei din altar era socotit mai vechi decât biserica. Icoana făcătoare de minuni a Maicii Domnului cu Pruncul a ajuns la biserica Zlătari.",
+   "surse": [
+    "z"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Biserica a fost dărâmată în octombrie 1987; o listă dă ziua de 7 octombrie, o petiție zilele de 7-8. Stâlpul altarului a dispărut atunci. O fotografie din 1987 arată turlele în picioare, cu casele din jur deja sparte.",
+   "surse": [
+    "mc",
+    "pt",
+    "z",
+    "ft"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Terenul este descris în 2026 ca un loc fără clădiri, la est de Biblioteca Națională. În 2017, o petiție cerea ca locul să fie păstrat pentru refacerea bisericii.",
+   "surse": [
+    "mc",
+    "pt"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "circa 1740; refăcută 1809; restaurată 1875",
+  "arhitect": "Al. Freiwald (restaurare 1875)",
+  "ctitor_sau_comanditar": "logofătul Staicu; refacere: Apostol Velicu",
+  "proprietar_interbelic": "",
+  "adresa": "strada Bradului nr. 30",
+  "an_demolare": "1987",
+  "azi_pe_loc": "teren fără clădiri, la est de Biblioteca Națională"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "z",
+   "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare",
+   "autor": "Simply Bucharest",
+   "an": "2012",
+   "url": "https://www.simplybucharest.ro/?p=10816",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "ft",
+   "titlu": "Biserica Bradu Staicu din București (album foto)",
+   "autor": "Fototeca Ortodoxiei Românești",
+   "an": "",
+   "url": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-bradu-staicu/biserica-bradu-staicu-din-bucuresti-1305.html",
+   "tip": "arhivă",
+   "citita": true
+  },
+  {
+   "id": "mc",
+   "titlu": "Bisericile demolate și mutate ale Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "2026",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "pt",
+   "titlu": "Petiție despre terenul bisericii Bradu Staicu",
+   "autor": "petitieonline.com",
+   "an": "2017",
+   "url": "https://www.petitieonline.com/pe_locul_bisericii_bradul_staicu__demolata_in_7-8_octombrie_1987",
+   "tip": "articol",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-bradu-staicu-din-bucuresti-1307.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-bradu-staicu/biserica-bradu-staicu-din-bucuresti-1305.html",
+   "descriere": "Fațada de vest cu fronton curb și icoană",
+   "autor": "Ziarul Lumina / Fototeca",
+   "an": "1939",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://fototecaortodoxiei.ro/thumbs/landscape/2012/01/22/biserica-bradu-staicu-din-bucuresti-inaintea-demolarii-1308.jpg",
+   "url_pagina": "https://fototecaortodoxiei.ro/lacasuri-de-cult/biserici/biserici-demolate-si-mutate/biserici-si-manastiri-demolate-in-secolul-al-xx-lea/biserica-bradu-staicu/biserica-bradu-staicu-din-bucuresti-1305.html",
+   "descriere": "Turlele în timpul demolărilor din jur",
+   "autor": "Ziarul Lumina / Fototeca",
+   "an": "1987",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis5.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=10816",
+   "descriere": "Aceeași imagine din 1987",
+   "autor": "Fototeca Ortodoxiei",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Treptele intrării sunt puse lateral",
+    "in_fotografie": "Trepte largi, centrate în fața ușii",
+    "in_randare": "Câteva trepte în dreapta ușii, lipite de perete",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-bradu-staicu-din-bucuresti-1307.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lipsesc aripile de fronton triunghiular din spatele frontonului curb",
+    "in_fotografie": "Deasupra arcului se văd două fragmente de fronton cu denticuli, în trepte",
+    "in_randare": "Peste arc urmează direct soclul simplu al turlei",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-bradu-staicu-din-bucuresti-1307.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Icoanele sunt schematice",
+    "in_fotografie": "Scenă pictată în panoul din fronton și icoane în firide",
+    "in_randare": "Siluete simple colorate",
+    "imagine": "https://fototecaortodoxiei.ro/thumbs/gallery_wtm/2012/01/22/biserica-bradu-staicu-din-bucuresti-1307.jpg"
+   }
+  ]
+ }
+}

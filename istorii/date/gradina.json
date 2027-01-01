@@ -1,0 +1,105 @@
+{
+ "id": "gradina",
+ "nume": "Grădina cu fântână a spitalului",
+ "rezumat": "Grădină în fața clădirii de spital din secolul XIX, cu fântână cu două cupe. Nu am găsit o istorie scrisă a ei.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit când a fost amenajată grădina și cine a desenat-o. O fotografie din arhiva publicată de blogul Așezămintelor o arată în fața corpului cu fronton și inscripție al spitalului. Se văd o fântână cu două cupe, garduri vii tunse, pomi tineri și borne albe la marginea aleii. Blogul atribuie arhitectului Carol Benisch două bazine cu fântână în curte, fără să arate unde erau.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Spitalul a fost reconstruit în 1903-1906, deci fundalul din fotografie a dispărut atunci. O altă fotografie din același material arată curtea iarna, cu urne și cu un obiect acoperit de o prelată de scânduri în formă de piramidă. Sursa nu spune ce este.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm ce plante erau, cât a durat grădina în forma din fotografie și ce s-a întâmplat cu fântâna. Legătura dintre fântâna fotografiată și bazinele lui Benisch nu este dovedită de sursele citite.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "curtea Spitalului Brâncovenesc, Piața Unirii",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Așezămintele Brâncovenești (octombrie 2015)",
+   "autor": "",
+   "an": "2015",
+   "url": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihA_aOjksBZyPDg4A-jwqD1sib6hKiLrTaWxbOpzjEGkPNKcaA6d3rGneAm6rY2R2JtnO2X6I3LN-6pilg0PSbpzVqCcQIK9Pm0V34lz88gEbNa17fyI5pOXPK3qXEB0Y5MyzAyWb3Ccia/s1600/5+P1031880+as+Smart+Object-1.tif",
+   "url_pagina": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "descriere": "Grădina și fântâna în fața corpului cu inscripție",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjNjWs1OrtgcwsOmNbcZdohehqiVL3JtmGnhZY5Mn7U7W2aa3byxi1xsYaSE1O0nCPyaFJ8mb67l44FFyzntHL8RJNOHth0rVTNH3abXBU1iRSy8onVS842VlgUocFXOYig8QTETTgYJYW/s1600/P1031933.JPG",
+   "url_pagina": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "descriere": "Curtea cu grădina și biserica în fundal",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnZLt6vyrrLoJWw6t1kdZlCSwHZkrrYs4jC1q-S2faVdc3i2MqUpfx3lHdh5eEi5zM7rRLhzBgN4QOynYDCaYi5KCZoO4nX0Ys5ysakwacmmyqTIIO1m9OQLxFED4xs8bNaOihnmSc-QH2/s1600/PC170409.JPG",
+   "url_pagina": "http://asezamintelebrancovenesti.blogspot.com/2015/10/",
+   "descriere": "Curtea iarna, cu urne și piramida de scânduri",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Gardurile vii și bornele lipsesc",
+    "in_fotografie": "Un gard viu înalt și des închide rondul, cu borne albe pe margine și o intrare spre fântână.",
+    "in_randare": "Peluză deschisă cu rondouri de flori și tufe rotunde, fără borne.",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihA_aOjksBZyPDg4A-jwqD1sib6hKiLrTaWxbOpzjEGkPNKcaA6d3rGneAm6rY2R2JtnO2X6I3LN-6pilg0PSbpzVqCcQIK9Pm0V34lz88gEbNa17fyI5pOXPK3qXEB0Y5MyzAyWb3Ccia/s1600/5+P1031880+as+Smart+Object-1.tif"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Clădirea din spatele fântânii este alta",
+    "in_fotografie": "Fântâna stă în fața unui corp cu două niveluri, pilaștri, ferestre arcuite, stemă și inscripție.",
+    "in_randare": "Fundalul este un corp cu trei niveluri și o loggie cu cinci arce. E o alegere declarată (corpul vechi demolat), dar diferă de fotografie.",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjNjWs1OrtgcwsOmNbcZdohehqiVL3JtmGnhZY5Mn7U7W2aa3byxi1xsYaSE1O0nCPyaFJ8mb67l44FFyzntHL8RJNOHth0rVTNH3abXBU1iRSy8onVS842VlgUocFXOYig8QTETTgYJYW/s1600/P1031933.JPG"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Culoarea și mărimea fântânii",
+    "in_fotografie": "Fântână mică, cu cupele în tonuri deschise (fotografie alb-negru).",
+    "in_randare": "Fântână mai masivă, brună ca bronzul.",
+    "imagine": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihA_aOjksBZyPDg4A-jwqD1sib6hKiLrTaWxbOpzjEGkPNKcaA6d3rGneAm6rY2R2JtnO2X6I3LN-6pilg0PSbpzVqCcQIK9Pm0V34lz88gEbNa17fyI5pOXPK3qXEB0Y5MyzAyWb3Ccia/s1600/5+P1031880+as+Smart+Object-1.tif"
+   }
+  ]
+ }
+}

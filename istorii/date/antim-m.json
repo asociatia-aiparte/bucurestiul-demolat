@@ -1,0 +1,151 @@
+{
+ "id": "antim-m",
+ "nume": "Mănăstirea Antim",
+ "rezumat": "Ctitoria din 1713-1715 a mitropolitului Antim Ivireanul, lângă Dealul Mitropoliei. Există și azi, ascunsă după blocurile din anii 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Antim Ivireanul a ridicat mănăstirea între 1713 și 1715, pe locul unei biserici de lemn cu hramul Sfântul Nicolae. Biserica stătea în mijlocul unui patrulater de chilii, cu turnulețe la colțuri. Tradiția spune că sculpturile s-au făcut după schițele ctitorului.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La restaurarea din 1863 s-au adăugat amvonul și cafasul din stejar, lucrate de Carol Storck. Patriarhul Justinian a restaurat clădirile în anii 1960. Ansamblul găzduiește o parte a administrației patriarhale și biblioteca Sfântului Sinod.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Deasupra intrării în biserică este sculptat melcul, emblema lui Antim. Wikipedia consemnează și un episod grav: în ianuarie 1941, călugări de aici, conduși de ieromonahul Nicodem Ioniță, au atacat o sinagogă din apropiere și pe evreii din cartier. În 1958 a fost arestat părintele Daniil (Sandu Tudor), care a murit la Aiud.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Mănăstirea nu a fost demolată. În anii 1980 zona din jur a fost sistematizată, iar palatul sinodal de alături a fost mutat în 1985.",
+   "surse": [
+    "s2",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Este mănăstire în funcțiune, reședință a episcopilor vicari patriarhali.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1713-1715",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Antim Ivireanul",
+  "proprietar_interbelic": "Biserica Ortodoxă",
+  "adresa": "str. Antim",
+  "an_demolare": "",
+  "azi_pe_loc": "mănăstirea"
+ },
+ "contradictii": [
+  "Wikipedia în engleză spune că biserica a fost mutată de inginerul Iordăchescu; descrierea noastră spune că a rămas pe loc. De verificat.",
+  "Wikipedia în engleză scrie că mănăstirea avea șapte călugări în 2005, iar infocaseta română 15 în 1997."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Mănăstirea Antim",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://ro.wikipedia.org/wiki/M%C4%83n%C4%83stirea_Antim",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Antim Monastery",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Antim_Monastery",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Mănăstirea Antim",
+   "autor": "Ziarul de Duminică",
+   "an": "2001",
+   "url": "https://www.zf.ro/ziarul-de-duminica/manastirea-antim-2993461",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "How churches were lifted to safety in communist Bucharest",
+   "autor": "AFP / Basilica",
+   "an": "",
+   "url": "https://basilica.ro/en/?p=181549",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:RO_B_Antim_monastery_belfry.jpg",
+   "descriere": "Turnul de intrare cu turnulețele laterale",
+   "autor": "Andrei Stroe",
+   "an": "2011",
+   "licenta": "CC BY-SA 3.0 ro",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/29/Carol_Popp_de_Szathmari_-_Biserica_Antim_din_Bucuresci.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Carol_Popp_de_Szathmari_-_Biserica_Antim_din_Bucuresci.jpg",
+   "descriere": "Biserica în 1867",
+   "autor": "Carol Szathmari",
+   "an": "1867",
+   "licenta": "domeniu public",
+   "vazuta": false
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsesc cele două turnulețe de pe colțurile turnului de intrare",
+    "in_fotografie": "Doi pilaștri înalți care se termină cu foișoare mici cu cupolă și cruce, de o parte și de alta",
+    "in_randare": "Turnul are colțuri simple, fără turnulețe",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Treapta de sus are streașină și arcaturi diferite",
+    "in_fotografie": "Streașină lată și întunecată, șiruri de arcade oarbe în mai multe registre, ferestre în nișe arcuite",
+    "in_randare": "Cornișă îngustă, o singură friză sub ea, ferestre fără nișe",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Medalionul de deasupra porții e gol",
+    "in_fotografie": "Mozaic rotund colorat cu o icoană",
+    "in_randare": "Disc deschis, fără imagine",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Cupola e mai mare și mai deschisă",
+    "in_fotografie": "Cupolă mică, verde închis, pe jumătate ascunsă de streașină",
+    "in_randare": "Cupolă bulbucată mare, verde pal",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RO_B_Antim_monastery_belfry.jpg"
+   }
+  ]
+ }
+}

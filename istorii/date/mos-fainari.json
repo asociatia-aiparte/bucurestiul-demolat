@@ -1,0 +1,113 @@
+{
+ "id": "mos-fainari",
+ "nume": "Blocul cu balcoane rotunjite",
+ "rezumat": "Bloc de pe colțul cu strada Făinari, singurul rămas din acel tronson.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Fișa proiectului îl datează în perioada interbelică. Nu am găsit o sursă cu anul, arhitectul sau primul proprietar.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Blocul se află pe colțul opus localului Petrila. Fotografiile arată colțul rotunjit cu balcoane curbe, iar la parter spații comerciale.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "În jurul lui casele au fost dărâmate. El a scăpat și a rămas singura clădire păstrată pe acea porțiune. După cutremurul din 1977, strada veche a primit ordin de lărgire. Dărâmările au început dinspre Bucur Obor și au înaintat spre bulevardul Republicii. S-au încheiat spre sfârșitul anului 1982.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Există și în prezent. Într-o fotografie din 2009 are magazine la parter.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu știm cine l-a comandat și cine locuia sau deținea spațiile în interbelic.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Moșilor, colț cu strada Făinari",
+  "an_demolare": "",
+  "azi_pe_loc": "blocul există"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hoinar pe vechea Cale a Moșilor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Calea Moșilor, septembrie 1982",
+   "autor": "G. Graur",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/05/calea-mosilor-septembrie-1982/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-05-e1297798805188.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Blocul în 2009",
+   "autor": "",
+   "an": "2009",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-04-e1297798762927.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/07/hoinar-pe-vechea-cale-a-mosilor/",
+   "descriere": "Marginea blocului, cu magazinul Alimentara, înainte de demolări",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "medie",
+    "ce": "Colțul nu are balcoane deschise",
+    "in_fotografie": "Balcoane curbe retrase, cu parapet plin, la etajele din mijloc; benzi de geam doar la unele niveluri",
+    "in_randare": "Aceeași bandă de ferestre pe fiecare etaj, fără balcoane",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-05-e1297798805188.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Ultimul nivel și culoarea",
+    "in_fotografie": "Ultim nivel retras și tencuială gri-bej",
+    "in_randare": "Volum drept până sus, bej deschis",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/07/14-foto-05-e1297798805188.jpg"
+   }
+  ]
+ }
+}

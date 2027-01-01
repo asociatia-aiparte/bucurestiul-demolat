@@ -1,0 +1,154 @@
+{
+ "id": "pompieri",
+ "nume": "Monumentul Eroilor Pompieri",
+ "rezumat": "Monument de bronz și piatră pentru pompierii care au luptat la 13 septembrie 1848. Dezafectat în 1984 și reinaugurat în 1990.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Sculptorul Wladimir Hegel a realizat monumentul în bronz. Banii au venit dintr-o subscripție publică. Dezvelirea a avut loc la 13 septembrie 1901, pe Dealul Arsenalului, iar ultimii supraviețuitori ai luptei au fost decorați atunci.",
+   "surse": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "În 1848, compania de pompieri a căpitanului Pavel Zăgănescu s-a ciocnit cu trupele otomane comandate de Kerim Pașa. Lupta a pornit pe un pod de lemn peste Dâmbovița și s-a încheiat spre seară cu înfrângerea românilor. În 1860, Cuza a instituit medalia Pro Virtute Militari pentru apărători. În 2008, o firmă de genți de lux a acoperit monumentul cu o valiză uriașă în scop publicitar. Gestul a stârnit un scandal, iar ministrul culturii a cerut rezilierea contractului.",
+   "surse": [
+    "s3",
+    "s2",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Monumentul a fost demontat în 1984, din cauza construirii Casei Poporului.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "A fost dezvelit din nou la 13 septembrie 1990, în fața hotelului Marriott, în zona numită azi Piața Arsenalului. Este monument istoric.",
+   "surse": [
+    "s1",
+    "s5"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Sursele citite nu spun unde a fost ținut între 1984 și 1990.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1901",
+  "arhitect": "Wladimir C. Hegel (sculptor)",
+  "ctitor_sau_comanditar": "subscripție publică",
+  "proprietar_interbelic": "",
+  "adresa": "Dealul Arsenalului; azi Piața Arsenalului, Calea 13 Septembrie",
+  "an_demolare": "1984 (demontat)",
+  "azi_pe_loc": "monumentul, reamplasat în 1990"
+ },
+ "contradictii": [
+  "TVR Info spune că monumentul a fost mutat la intersecția Calea 13 Septembrie cu strada Izvor. Un articol din 2018 despre Piața Puișor spune că a revenit în același loc.",
+  "Articolul din Bursa afirmă că monumentul a supraviețuit demolărilor și nu amintește demontarea din 1984."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "13 septembrie, Ziua pompierilor români",
+   "autor": "TVR Info",
+   "an": "2025",
+   "url": "https://tvrinfo.ro/13-septembrie-ziua-pompierilor-romani-faptele-eroice-cu-care-au-intrat-in-istorie-2/",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Despre eroi și geamantane",
+   "autor": "Ziarul Bursa",
+   "an": "2008",
+   "url": "https://www.bursa.ro/despre-eroi-si-geamantane-6715823",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Pompierii, eroii de la 1848",
+   "autor": "Florian Olteanu, Evenimentul Zilei",
+   "an": "2024",
+   "url": "https://evz.ro/pompierii-eroii-de-la-1848-in-ultima-batalie-cu-turcii-data-la-nord-de-dunare.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Uranus, o stradă pentru eternitate",
+   "autor": "G. Graur (Aventurierul)",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/05/uranus-%E2%80%93-o-strada-pentru-eternitate/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Calea 13 Septembrie la Piața Puișor",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2018",
+   "url": "https://bucurestiivechisinoi.ro/2018/05/calea-13-septembrie-la-piata-puisor/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Statuia_eroilor_pompieri.jpg",
+   "descriere": "Fotografie veche: monumentul cu pompieri în uniformă în jur.",
+   "autor": "necunoscut",
+   "an": "",
+   "licenta": "domeniu public",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Postcard_photo_of_the_Army_Arsenal_Building_and_the_Monument_of_Firefighters_in_Bucharest.png",
+   "descriere": "Monumentul în fața Arsenalului, văzut din lateral.",
+   "autor": "",
+   "an": "circa 1900",
+   "licenta": "CC BY-SA 4.0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Forma aripilor Victoriei",
+    "in_fotografie": "Aripi compacte, pline, ridicate îngust în spatele figurii.",
+    "in_randare": "Aripi foarte larg desfăcute pe orizontală, din pene separate ca niște bare, cu spații între ele.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Volumul statuilor",
+    "in_fotografie": "Grup compact, cu draperii ample și voluminoase.",
+    "in_randare": "Figuri subțiri și netede, draperie aproape dreaptă.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Gardul de fier",
+    "in_fotografie": "În fotografiile vechi nu există gard de fier, doar un mic spațiu verde cu bordură.",
+    "in_randare": "Gard de fier cu stâlpi de piatră în jur.",
+    "imagine": "https://upload.wikimedia.org/wikipedia/commons/7/77/Statuia_eroilor_pompieri.jpg"
+   }
+  ]
+ }
+}

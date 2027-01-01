@@ -1,0 +1,149 @@
+{
+ "id": "cot-biserica",
+ "nume": "Biserica Mănăstirii Cotroceni",
+ "rezumat": "Ctitoria lui Șerban Cantacuzino din 1679-1682, demolată în 1984 și refăcută după 1990 în curtea palatului.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Lucrările au început pe 26 mai 1679 și s-au încheiat în octombrie 1682. Ctitorul a fost domnitorul Șerban Cantacuzino, iar ispravnic fratele său, stolnicul Mihai. Hramul este Sfinții Serghie și Vah, cu al doilea hram Adormirea Maicii Domnului. Înainte era aici un schit.",
+   "surse": [
+    "co",
+    "ds"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Ansamblul a suferit de incendii în 1718 și 1787 și de cutremurul din 1802. Au urmat modificări și reparații după 1940 și 1977. Catapeteasma din 1682 este din 1977 în grija Muzeului Național de Artă.",
+   "surse": [
+    "co"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Șerban Cantacuzino s-ar fi ascuns aici trei zile de domnitorul Gheorghe Duca și ar fi promis să ridice o mănăstire dacă ajunge pe tron.",
+   "surse": [
+    "ds"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Biserica a fost dărâmată în 1984, din ordinul lui Nicolae Ceaușescu. S-au salvat câteva fresce, coloane de piatră, pisania, pietrele de mormânt și osemintele ctitorilor, duse la biserica din Fundenii Doamnei.",
+   "surse": [
+    "co",
+    "mc"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "O biserică refăcută parțial, cu caracter memorial, stă pe vechea fundație, după planurile arhitectului Nicolae Vlădescu. A fost resfințită pe 11 octombrie 2009.",
+   "surse": [
+    "co",
+    "mc"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1679-1682",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Șerban Cantacuzino",
+  "proprietar_interbelic": "",
+  "adresa": "curtea Palatului Cotroceni",
+  "an_demolare": "1984",
+  "azi_pe_loc": "biserica refăcută, pe vechea fundație"
+ },
+ "contradictii": [
+  "Refacerea: o sursă spune că lucrările s-au încheiat în 2004; alta dă reconstrucția 2003-2009."
+ ],
+ "surse": [
+  {
+   "id": "co",
+   "titlu": "Mănăstirea Cotroceni",
+   "autor": "CrestinOrtodox",
+   "an": "",
+   "url": "https://www.crestinortodox.ro/biserici-manastiri/manastirea-cotroceni-121050.html",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "ds",
+   "titlu": "Mănăstirea Cotroceni, istoria zbuciumată a unei ctitorii domnești",
+   "autor": "Dosare Secrete",
+   "an": "",
+   "url": "https://dosaresecrete.ro/manastirea-cotroceni-istoria-zbuciumata-a-unei-ctitorii-domnesti/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "mc",
+   "titlu": "Bisericile demolate și mutate ale Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "2026",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "bc",
+   "titlu": "Fațada bisericii, fotografie de arhivă (INP)",
+   "autor": "București Centenar",
+   "an": "2018",
+   "url": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg",
+   "tip": "arhivă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg",
+   "url_pagina": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg",
+   "descriere": "Fațada de vest, iarna",
+   "autor": "Arhiva Institutului Național al Patrimoniului",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://dosaresecrete.ro/wp-content/uploads/2024/05/02_biserica.jpg",
+   "url_pagina": "https://dosaresecrete.ro/manastirea-cotroceni-istoria-zbuciumata-a-unei-ctitorii-domnesti/",
+   "descriere": "Fațada de vest cu trepte, între arbori",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde în mare",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Turla e prea scundă și aproape ascunsă de acoperiș (o parte poate veni din unghiul apropiat)",
+    "in_fotografie": "Tambur octogonal înalt, bine vizibil, cu acoperiș mare; ocupă aproape cât un registru de fațadă",
+    "in_randare": "Doar o mică parte de tambur și o calotă joasă peste acoperiș",
+    "imagine": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Acoperișul turlei are altă formă",
+    "in_fotografie": "Calotă bulbată în fațete",
+    "in_randare": "Calotă joasă, aproape plată",
+    "imagine": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Crucea turlei e mult prea mică",
+    "in_fotografie": "Cruce mare, ornamentată, ancorată cu tiranți",
+    "in_randare": "Cruce mică simplă",
+    "imagine": "https://www.bucuresti-centenar.ro/wp-content/uploads/2018/02/Biserica-Manastirii-Cotroceni-Bucuresti-Centenar-02.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Treptele par prea puține în raport cu una dintre fotografii",
+    "in_fotografie": "Scară cu multe trepte spre intrare",
+    "in_randare": "Câteva trepte joase",
+    "imagine": "https://dosaresecrete.ro/wp-content/uploads/2024/05/02_biserica.jpg"
+   }
+  ]
+ }
+}

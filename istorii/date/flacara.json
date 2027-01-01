@@ -1,0 +1,110 @@
+{
+ "id": "flacara",
+ "nume": "Cinematograful Flacăra, nr. 22",
+ "rezumat": "Cinematograf mic de cartier, retras într-o curte de pe Calea Dudești, cunoscut pe rând ca Rex, Rio și Flacăra.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Sala stătea la nr. 22, în dreptul străzii Făurari. Numele ei au fost Rex, Rio și Flacăra. Un martor care o frecventa spune că avea puține locuri și era mai curată decât altele. La aceeași adresă era o cofetărie mică, fosta „Lili”.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Sala își împărțea publicul cu cinematograful Edison, aflat vizavi, la nr. 5. Lângă Flacăra era Policlinica Bradului.",
+   "surse": [
+    "m2",
+    "c"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Clădirile au dispărut în toamna anului 1987.",
+   "surse": [
+    "m2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției, arhitectul și proprietarul interbelic.",
+   "surse": [
+    "m2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești nr. 22",
+  "an_demolare": "1987",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Bucureștii Vechi și Noi spune că Flacăra era fostul cinema Edison. C. D. Mocanu spune că Edison era o altă sală, la nr. 5, iar Flacăra fusese Rex, apoi Rio."
+ ],
+ "surse": [
+  {
+   "id": "m2",
+   "titlu": "Calea Dudești, farmaciile (II)",
+   "autor": "C. D. Mocanu",
+   "an": "2015",
+   "url": "https://www.simplybucharest.ro/?p=32044",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "c",
+   "titlu": "Cinema Flacăra",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2016",
+   "url": "https://bucurestiivechisinoi.ro/2016/06/cinema-flacara/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-15-e1300136107719.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Fațada cinematografului cu firma „Cinema Flacăra”",
+   "autor": "Cristian Popescu",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2015/11/23.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=32044",
+   "descriere": "Aceeași fotografie",
+   "autor": "Cristian Popescu",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": [
+   {
+    "gravitate": "mica",
+    "ce": "Lipsește micul element ridicat de deasupra ultimului etaj",
+    "in_fotografie": "Deasupra cornișei de sus se vede o mică supraînălțare",
+    "in_randare": "Acoperiș drept cu două coșuri mici",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-15-e1300136107719.jpg"
+   }
+  ]
+ }
+}

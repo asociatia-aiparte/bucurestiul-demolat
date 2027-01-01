@@ -1,0 +1,23 @@
+{
+ "id": "casa45",
+ "nume": "Casa neoromânească, Văcărești 45",
+ "rezumat": "Casă din Piața Căuzași cu loggie pe coloane deasupra prăvăliilor. Despre istoria ei am găsit foarte puține informații.",
+ "sectiuni": [
+  {"titlu": "Evoluția", "text": "O fotografie a lui Șerban Lăcrițeanu din 1977 arată parterul ocupat de prăvălii, între care un ceasornicar. Deasupra se vede un etaj cu loggie, arcade polilobate, coloane și un balcon cu parapet traforat. Casa stătea lângă curba tramvaielor spre strada Goldfaden.", "surse": ["s1"]},
+  {"titlu": "Demolarea", "text": "Zona Pieței Căuzași a fost demolată în anii 1980, odată cu deschiderea bulevardului Unirii. Nu am găsit data exactă pentru această casă.", "surse": ["s1", "s2"]},
+  {"titlu": "Ce nu se știe", "text": "Sursele citite nu dau anul construcției, arhitectul sau proprietarul. Nu confirmă nici numărul 45 de pe Văcărești.", "surse": ["s1", "s2"]}
+ ],
+ "fapte": {"an_constructie": "", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Piața Căuzași (numărul Văcărești 45 neconfirmat de surse)", "an_demolare": "", "azi_pe_loc": "traseul bulevardului Unirii"},
+ "contradictii": [],
+ "surse": [
+  {"id": "s1", "titlu": "A fost odată strada Avram Goldfaden", "autor": "Bucureștii Vechi și Noi", "an": "2010", "url": "https://bucurestiivechisinoi.ro/2010/05/a-fost-odata-strada-avram-goldfaden/", "tip": "blog", "citita": true},
+  {"id": "s2", "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare", "autor": "Cristian Malide", "an": "2012", "url": "https://www.simplybucharest.ro/?p=10816", "tip": "blog", "citita": true}
+ ],
+ "imagini": [
+  {"url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/05/8-foto-03-e1298409584647.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2010/05/a-fost-odata-strada-avram-goldfaden/", "descriere": "Casa cu loggie în stânga, clădirea rotunjită în fundal", "autor": "Șerban Lăcrițeanu", "an": "1977", "licenta": "toate drepturile autorului (marcaj ©)", "vazuta": true}
+ ],
+ "verificare": {"imagini_comparate": 1, "concluzie": "corespunde în mare", "diferente": [
+  {"gravitate": "mica", "ce": "Coloanele și parapetul loggiei", "in_fotografie": "Coloane zvelte cu capiteluri și parapet cu traforuri mărunte, pe console", "in_randare": "Coloane cu formă umflată, neobișnuită, și parapet cu inele mari repetate", "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/05/8-foto-03-e1298409584647.jpg"},
+  {"gravitate": "mica", "ce": "Firmele de la parter", "in_fotografie": "Mai multe firme mici și tăblițe suprapuse, uși și vitrine înguste", "in_randare": "Două firme mari și vitrine late, moderne ca aspect", "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/05/8-foto-03-e1298409584647.jpg"}
+ ]}
+}

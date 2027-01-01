@@ -1,0 +1,183 @@
+{
+ "id": "treime",
+ "nume": "Biserica Sfânta Treime-Dudești",
+ "rezumat": "Biserică de mahala de la 1804, cu două turle octogonale, demolată în octombrie 1987. Parohia a ridicat mai târziu o biserică nouă pe alt loc.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Pisania era datată 30 septembrie 1804. Biserica fusese zidită de jupan Păun Plugarul și frații săi. Două catagrafii din 1808 dau alți ctitori: una pe Cristea bogasierul și Manul Cavaful, cealaltă breasla șalvaragiilor. Era din cărămidă, pe plan triconic, cu dimensiuni date ca 21 pe 8-10 metri.",
+   "surse": [
+    "p"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În 1887 arhitectul P. Petricu a condus restaurarea: tâmpla de zid a fost înlocuită cu una de lemn și s-a făcut cafasul. În 1900 s-a adăugat în vest un vestibul, cu două coloane și fronton, după planurile arhitectului A. Z. Mingopol. Pictura a fost refăcută în 1933-1936 de Vasile Georgescu. Au urmat reparații în 1950, 1962-1963 și 1969.",
+   "surse": [
+    "p"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Delavrancea își începe nuvela „Hagi Tudose” amintind această biserică, numită Sfânta Troiță. În apropiere era o cruce de piatră care marca hotarul moșiei Pantelimon. De la ea a venit numele mahalalei, Crucea de Piatră. În curte au funcționat de la sfârșitul secolului XIX o școală primară și casa parohială.",
+   "surse": [
+    "p",
+    "z"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Pe 9 octombrie 1987, la ora 6, parohul a fost anunțat că biserica va fi dărâmată, deși primise asigurări contrare. Demolarea a început în noaptea de 9 spre 10 octombrie, în ciuda protestelor enoriașilor. Multe obiecte de cult și cărți au dispărut. O mică parte a ajuns în turnul bisericii Târca, iar tâmpla la biserica cimitirului din Fântânele, Dâmbovița.",
+   "surse": [
+    "p"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe loc se află blocul M108 din ansamblul Unirii. Din 2004 parohia a ridicat o biserică nouă, pe alt amplasament, pe Bulevardul Burebista.",
+   "surse": [
+    "p",
+    "z"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Am găsit o singură fotografie a bisericii vechi, din 18 august 1985, în care se văd mai ales turlele peste case. Nu am găsit o fotografie de aproape a fațadei.",
+   "surse": [
+    "g"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1804 (pisanie din 30 septembrie)",
+  "arhitect": "restaurări: P. Petricu (1887), A. Z. Mingopol (vestibul, 1900)",
+  "ctitor_sau_comanditar": "Păun Plugarul cu frații; în 1808 sunt numiți și Cristea bogasierul, Manul Cavaful, breasla șalvaragiilor",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Dudești nr. 81-83",
+  "an_demolare": "1987",
+  "azi_pe_loc": "blocul M108, ansamblul Unirii"
+ },
+ "contradictii": [
+  "Ctitorii diferă: pisania îl numește pe Păun Plugarul cu frații; catagrafiile din 1808 numesc alte persoane sau breasla șalvaragiilor.",
+  "Data demolării: 9 octombrie 1987 (Comper); noaptea de 9 spre 10 octombrie (textul parohiei); alte surse dau doar luna.",
+  "Arhitectul din 1887 apare scris și Petriciu, și Petricu.",
+  "Descrierea actuală din site spune că nu avem nicio fotografie, iar nota de model spune că forma urmează o fotografie. Există fotografia lui Cristian Popescu din 1985."
+ ],
+ "surse": [
+  {
+   "id": "p",
+   "titlu": "Sfânta Treime Dudești, scurt istoric (text preluat de la parohie)",
+   "autor": "blogul Casa creștinului",
+   "an": "2013",
+   "url": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "z",
+   "titlu": "Toamna 1985. Zona Căuzași, în curs de demolare",
+   "autor": "Simply Bucharest",
+   "an": "2012",
+   "url": "https://www.simplybucharest.ro/?p=10816",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "mc",
+   "titlu": "Bisericile demolate și mutate ale Bucureștilor",
+   "autor": "Marius Comper",
+   "an": "2026",
+   "url": "https://mariuscomper.uk/bisericile-bucurestilor/en/",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "g",
+   "titlu": "Dudești, nostalgia unui cartier dispărut",
+   "autor": "G. Graur",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "bo",
+   "titlu": "Biserica Sf. Treime Dudești, fișă",
+   "autor": "biserici.org",
+   "an": "",
+   "url": "https://www.biserici.org/index.php?menu=BI&code=6163",
+   "tip": "enciclopedie",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-11-e1297546104446.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/10/dudesti-%E2%80%93-nostalgia-unui-cartier-disparut/",
+   "descriere": "Singura fotografie găsită a bisericii vechi: turla mare peste case, lângă fostul han",
+   "autor": "Cristian Popescu",
+   "an": "1985",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://danratziu.wordpress.com/wp-content/uploads/2013/10/20131123_120836.jpg",
+   "url_pagina": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/",
+   "descriere": "Biserica nouă (nu cea demolată)",
+   "autor": "",
+   "an": "2013",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://simplybucharest.ro/wp-content/uploads/2012/11/bis6.jpg",
+   "url_pagina": "https://www.simplybucharest.ro/?p=10816",
+   "descriere": "Biserica nouă în construcție și capela de lemn",
+   "autor": "",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Lipsește vestibulul de vest, cu intrarea între două coloane și fronton",
+    "in_fotografie": "Text de istoric (nu se vede în fotografia din 1985): vestibul adăugat în 1900 în fața pronaosului",
+    "in_randare": "Ușă arcuită direct în peretele de vest, fără portic",
+    "imagine": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/"
+   },
+   {
+    "gravitate": "mare",
+    "ce": "Turla-clopotniță de pe pronaos e prea mică și scundă",
+    "in_fotografie": "Istoricul o descrie mai zveltă și mai înaltă decât turla naosului; în fotografie turla vizibilă are tambur înalt cu ferestre lungi",
+    "in_randare": "Turnuleț mic cu acoperiș ascuțit, lângă un tambur mult mai lat",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-11-e1297546104446.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Acoperișul turlei mari are altă formă",
+    "in_fotografie": "Calotă bulbată turtită, cu lanternă și cruce",
+    "in_randare": "Calotă netedă, joasă, fără lanternă",
+    "imagine": "https://www.bucurestiivechisinoi.ro/wp-content/uploads/2010/10/19-foto-11-e1297546104446.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Fațadele nu urmează descrierea",
+    "in_fotografie": "Istoric: două registre inegale cu panouri dreptunghiulare, cel de sus mai scund; ferestre cu partea de sus semicirculară",
+    "in_randare": "Registru superior înalt cu arcade oarbe, ferestre mici dreptunghiulare",
+    "imagine": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lipsește frontonul de vest cu cruce",
+    "in_fotografie": "Istoric: fronton cu cruce de zidărie pe fațada de vest",
+    "in_randare": "Fațadă de vest terminată cu acoperiș drept în pantă",
+    "imagine": "https://danratziu.wordpress.com/tag/sfanta-treime-dudesti/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "id": "hala",
+ "nume": "Hala Unirii",
+ "rezumat": "Hala Mare de carne, o structură de fier ridicată în timpul lui Cuza și al lui Carol I. A fost demontată în 1986.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Hala Mare, numită și Hala Ghica, a fost începută sub Alexandru Ioan Cuza, pentru vânzarea cărnii. Firma antreprenorului francez Alexis (sau Alfred) Godillot a primit lucrarea, după modelul halelor din Paris. Era făcută din grinzi groase de fontă prinse cu buloane. Surse apropiate dau anul 1872 pentru terminare și un cost de 1.500.000 de franci. Nu am găsit numele unui arhitect.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În jurul ei au apărut, până în 1903, alte hale: de fructe, de pește cu bazine pentru pește viu, de păsări, o fabrică de gheață și pavilioane pentru zarzavaturi și lactate. În anii 1930 Dâmbovița a fost acoperită cu o dală de beton. Celelalte hale din Piața Bibescu au fost demolate din ordinul lui Carol al II-lea, cea mare a rămas.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Proprietari în interbelic",
+   "text": "Sursele citite leagă hala de Primăria Capitalei, care a contractat construcția. Nu am găsit cine închiria tarabele.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Cotidianul o descrie ca rezervă strategică de hrană și medicamente, cu instalații frigorifice în subsol.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Lucrările pentru Centrul Civic au început în zonă în 1985. Hala Mare a fost ultima hală demolată, din vara lui 1986. Întâi a fost scoasă tabla acoperișului, apoi s-a demontat structura de metal.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Azi",
+   "text": "Pe loc este un parc.",
+   "surse": [
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "terminată în 1872",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Primăria Capitalei; antreprenor Godillot",
+  "proprietar_interbelic": "Primăria (dedus din contract, neconfirmat)",
+  "adresa": "Piața Unirii, lângă Hanul lui Manuc",
+  "an_demolare": "1986",
+  "azi_pe_loc": "parc în Piața Unirii"
+ },
+ "contradictii": [
+  "Prenumele antreprenorului: Alexis (Cotidianul) sau Alfred (București Vechi și Noi)."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Hala Unirii",
+   "autor": "",
+   "an": "2010",
+   "url": "https://bucurestiivechisinoi.ro/2010/12/hala-unirii/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Rezerva de război construită de Cuza. Hala Unirii",
+   "autor": "",
+   "an": "2026",
+   "url": "https://www.cotidianul.ro/rezerva-de-razboi-construita-de-cuza-hala-unirii-depozitul-strategic-al-bucurestiului/",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://3.bp.blogspot.com/_iDRlyfXvxlQ/SD0DcBZTzSI/AAAAAAAAAPw/ABAM8eXXY2c/s1600/regularizarea+dambovitei+1880.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/12/hala-unirii/",
+   "descriere": "Hala Mare în timpul regularizării Dâmboviței, anii 1880",
+   "autor": "",
+   "an": "c. 1880",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://3.bp.blogspot.com/_iDRlyfXvxlQ/SDcZ2hZTzCI/AAAAAAAAANQ/HSvNTuRE6Dw/s1600/hala-unirii+1927+.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/12/hala-unirii/",
+   "descriere": "Vedere aeriană 1927 cu hala și Hanul lui Manuc",
+   "autor": "",
+   "an": "1927",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "https://1.bp.blogspot.com/_iDRlyfXvxlQ/SDciNBZTzLI/AAAAAAAAAOY/jhCHadW71Ow/s1600/planseu+beton+la+unirii+anii+30.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2010/12/hala-unirii/",
+   "descriere": "Hala și planșeul peste Dâmbovița, anii 1930",
+   "autor": "",
+   "an": "anii 1930",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Forma acoperișului",
+    "in_fotografie": "Acoperiș mare de tablă în patru pante, care urcă spre un lanternou central retras, cu propriul acoperiș în patru ape.",
+    "in_randare": "Acoperiș aproape plat; lanternoul e o bandă lungă lângă streașină (la fel în an1900-hala.jpg).",
+    "imagine": "https://1.bp.blogspot.com/_iDRlyfXvxlQ/SDciNBZTzLI/AAAAAAAAAOY/jhCHadW71Ow/s1600/planseu+beton+la+unirii+anii+30.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Pereții de la parter",
+    "in_fotografie": "Pereți închiși cu panouri verticale și vitraje; în jurul bazei sunt mici clădiri și tarabe lipite de hală.",
+    "in_randare": "Panouri mari de cărămidă cu romburi roșii și crem, fără anexe. Estimarea spune că provin din fotografiile Halei Ghica; în cele trei imagini văzute nu apar clar.",
+    "imagine": "https://1.bp.blogspot.com/_iDRlyfXvxlQ/SDciNBZTzLI/AAAAAAAAAOY/jhCHadW71Ow/s1600/planseu+beton+la+unirii+anii+30.jpg"
+   },
+   {
+    "gravitate": "mica",
+    "ce": "Forma în plan",
+    "in_fotografie": "Plan aproape pătrat, cu laturi egale.",
+    "in_randare": "Din acest unghi se vede o fațadă foarte lungă; proporția ar trebui verificată pe plan.",
+    "imagine": "https://3.bp.blogspot.com/_iDRlyfXvxlQ/SDcZ2hZTzCI/AAAAAAAAANQ/HSvNTuRE6Dw/s1600/hala-unirii+1927+.jpg"
+   }
+  ]
+ }
+}

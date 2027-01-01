@@ -1,0 +1,25 @@
+{
+ "id": "pann",
+ "nume": "Librăria Anton Pann",
+ "rezumat": "Clădire cu trei etaje de la începutul străzii Avram Goldfaden, în Piața Căuzași, cu librăria la parter. Locul ei este azi pe bulevardul Unirii.",
+ "sectiuni": [
+  {"titlu": "Evoluția", "text": "Strada Goldfaden pornea din Calea Văcărești, în dreptul Pieței Căuzași, cu o curbă strânsă la stânga. Pe colț stătea o clădire cu trei etaje, cu librăria Anton Pann la parter. O fotografie din 1977 arată fațada rotunjită, cu benzi orizontale și un atic curb.", "surse": ["s1"]},
+  {"titlu": "Povești", "text": "Colțul era zgomotos: tramvaiele liniilor 18, 19 și apoi 30 treceau pe aici spre Titan. Strada îngustă, fără copaci, era confundată adesea cu Calea Dudești. Numele ei amintea de Avram Goldfaden, întemeietorul teatrului idiș de la Iași.", "surse": ["s1"]},
+  {"titlu": "Demolarea", "text": "Strada a dispărut în anii demolărilor din anii 1980. Nu am găsit data exactă pentru această clădire.", "surse": ["s1"]},
+  {"titlu": "Azi", "text": "Traseul străzii Goldfaden corespunde laturii de nord a bulevardului Unirii, în dreptul Bibliotecii Naționale.", "surse": ["s1"]},
+  {"titlu": "Ce nu se știe", "text": "Anul construcției, arhitectul și proprietarul nu apar în sursele citite.", "surse": ["s1"]}
+ ],
+ "fapte": {"an_constructie": "", "arhitect": "", "ctitor_sau_comanditar": "", "proprietar_interbelic": "", "adresa": "Colțul străzii Avram Goldfaden cu Piața Căuzași", "an_demolare": "", "azi_pe_loc": "bulevardul Unirii, în dreptul Bibliotecii Naționale"},
+ "contradictii": [],
+ "surse": [
+  {"id": "s1", "titlu": "A fost odată strada Avram Goldfaden", "autor": "Bucureștii Vechi și Noi", "an": "2010", "url": "https://bucurestiivechisinoi.ro/2010/05/a-fost-odata-strada-avram-goldfaden/", "tip": "blog", "citita": true}
+ ],
+ "imagini": [
+  {"url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/05/8-foto-03-e1298409584647.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2010/05/a-fost-odata-strada-avram-goldfaden/", "descriere": "Clădirea rotunjită cu librăria și tramvaiul", "autor": "Șerban Lăcrițeanu", "an": "1977", "licenta": "toate drepturile autorului (marcaj ©)", "vazuta": true},
+  {"url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/05/8-foto-04-e1298409618987.jpg", "url_pagina": "https://bucurestiivechisinoi.ro/2010/05/a-fost-odata-strada-avram-goldfaden/", "descriere": "Intersecția cu balcoanele rotunde ale clădirii în dreapta", "autor": "Cristian Popescu", "an": "", "licenta": "", "vazuta": true}
+ ],
+ "verificare": {"imagini_comparate": 2, "concluzie": "diferă", "diferente": [
+  {"gravitate": "mare", "ce": "Lipsește forma rotunjită", "in_fotografie": "Fațada se curbează continuu, cu brâie și balcoane rotunde pe etaje", "in_randare": "Fațadă plată, dreaptă, cu balcoane dreptunghiulare la un capăt", "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/05/8-foto-03-e1298409584647.jpg"},
+  {"gravitate": "medie", "ce": "Aticul curb de deasupra", "in_fotografie": "Atic rotunjit cu fereastră ovală pe colț", "in_randare": "Acoperiș plat cu cornișă dreaptă", "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2010/05/8-foto-03-e1298409584647.jpg"}
+ ]}
+}

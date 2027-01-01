@@ -1,0 +1,92 @@
+{
+ "id": "rahovei",
+ "nume": "Calea Rahovei 122",
+ "rezumat": "Clădire impunătoare cu etaj și prăvălii, după colțul cu strada Antim. Demolată în anii 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Evoluția",
+   "text": "Articolul descrie clădirea de la nr. 122 ca impunătoare. Fotografia arată o casă lungă cu etaj, cu prăvălii la parter și multe uși înalte. La etaj avea ferestre cu frontoane, cornișă cu denticuli și un balcon mic cu balustradă.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Calea Rahovei a fost afectată de sistematizarea din anii 1980. În fotografie, lângă clădire sunt deja mormane de moloz.",
+   "surse": [
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit anul construcției, proprietarul sau prăvăliile care au funcționat la acest număr.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Calea Rahovei nr. 122",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Descrierea proiectului vorbește despre un balcon lung. În fotografia din articol se vede un balcon mic."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Uranus, tur de orizont",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2013",
+   "url": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Casele Bucureștilor (XXXVII): dispărute la demolări",
+   "autor": "dr. Alexandru Popescu",
+   "an": "",
+   "url": "https://www.zf.ro/ziarul-de-duminica/casele-bucurestilor-xxxvii-disparute-v-la-demolari-uranus-izvor-si-altele-de-dr-alexandru-popescu-15268404",
+   "tip": "presă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-12.jpg",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2013/06/cartierul-uranus-tur-de-orizont/",
+   "descriere": "Calea Rahovei dinspre Antim, cu clădirea de la nr. 122 în dreapta.",
+   "autor": "fotografie de familie publicată în articol",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "diferă",
+  "diferente": [
+   {
+    "gravitate": "mare",
+    "ce": "Clădirea cu prăvălii nu se regăsește",
+    "in_fotografie": "În dreapta, o clădire lungă cu etaj, parter plin de uși de prăvălii, fațadă cu bosaje și balcon mic de piatră.",
+    "in_randare": "În dreapta e o casă parter cu trei ferestre; în stânga o casă cu etaj fără prăvălii. Nu se vede nicio vitrină.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-12.jpg"
+   },
+   {
+    "gravitate": "medie",
+    "ce": "Lățimea străzii",
+    "in_fotografie": "Stradă îngustă, cu clădiri apropiate pe ambele părți.",
+    "in_randare": "Bulevard larg cu linii de tramvai și terenuri libere. Este posibil ca fotografia să arate alt punct al străzii.",
+    "imagine": "https://bucurestiivechisinoi.ro/wp-content/uploads/2013/06/63-foto-12.jpg"
+   }
+  ]
+ }
+}
