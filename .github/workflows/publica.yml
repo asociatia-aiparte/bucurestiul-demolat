@@ -1,0 +1,54 @@
+# Publică site-ul pe serverul propriu, la fiecare modificare a ramurii main.
+# Secrete (Settings > Secrets and variables > Actions): FTP_HOST, FTP_USER, FTP_PASS, FTP_DIR.
+# Variabilă opțională, în același loc, la Variables: FTP_PROTOCOL = sftp (implicit) sau ftps.
+# Pentru sftp mai trebuie secretul FTP_HOSTKEY: rezultatul comenzii „ssh-keyscan adresa-serverului”.
+name: Publică site-ul
+on:
+  push:
+    branches: [main]
+    paths: ['nou/**', 'site/**', 'src/**', 'asam.sh', 'pachet_extra/**', '.github/workflows/publica.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publicare
+  cancel-in-progress: false
+jobs:
+  publica:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Asamblează site-ul
+        run: |
+          bash asam.sh
+          cp pachet_extra/manifest.webmanifest pachet_extra/sw.js pachet_extra/icon-192.png pachet_extra/icon-512.png pub/
+          sed -i "s/__VER__/$(date +%Y%m%d%H%M)/" pub/sw.js
+          sed -i "s/instalabil:false/instalabil:true /" pub/config.js
+          test -s pub/index.html && test -s pub/model.js && test -s pub/zone.js
+      - name: Urcă fișierele
+        env:
+          HOST: ${{ secrets.FTP_HOST }}
+          UTILIZATOR: ${{ secrets.FTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASS }}
+          DOSAR: ${{ secrets.FTP_DIR }}
+          CHEIE: ${{ secrets.FTP_HOSTKEY }}
+          PROTOCOL: ${{ vars.FTP_PROTOCOL || 'sftp' }}
+        run: |
+          if [ -z "$HOST" ] || [ -z "$UTILIZATOR" ] || [ -z "$LFTP_PASSWORD" ] || [ -z "$DOSAR" ]; then
+            echo "::notice::Secretele FTP nu sunt completate, așa că nu urc nimic."; exit 0
+          fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp >/dev/null
+          case "$PROTOCOL" in
+            sftp)
+              [ -n "$CHEIE" ] || { echo "::error::Lipsește secretul FTP_HOSTKEY."; exit 1; }
+              mkdir -p ~/.ssh && printf '%s\n' "$CHEIE" > ~/.ssh/known_hosts
+              URL="sftp://$HOST"; SET='set sftp:connect-program "ssh -a -x -o StrictHostKeyChecking=yes";' ;;
+            ftps)
+              URL="ftp://$HOST"; SET='set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate true;' ;;
+            *) echo "::error::FTP_PROTOCOL trebuie să fie sftp sau ftps."; exit 1 ;;
+          esac
+          # nu șterge nimic de pe server; index.html se urcă ultimul, ca pagina să nu ceară fișiere care lipsesc
+          lftp --env-password -u "$UTILIZATOR" "$URL" -e "set cmd:fail-exit true; set net:max-retries 3; set net:timeout 30; $SET mirror -R --parallel=4 --exclude-glob index.html pub '$DOSAR'; put -O '$DOSAR' pub/index.html; bye"
