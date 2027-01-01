@@ -1192,6 +1192,67 @@
   },
   {
    "type": "Feature",
+   "id": "salvarea",
+   "properties": {
+    "id": "salvarea",
+    "nume": "Societatea „Salvarea”",
+    "stare": "demolat",
+    "an": "din 1905",
+    "demolat": "anii 1980",
+    "zona": "mihai-voda",
+    "centru": [
+     44.431662,
+     26.093627
+    ],
+    "precizie_m": 8,
+    "forma": "contur"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       26.0936471,
+       44.4318357
+      ],
+      [
+       26.0936188,
+       44.4318357
+      ],
+      [
+       26.0933829,
+       44.431694
+      ],
+      [
+       26.0933829,
+       44.4316738
+      ],
+      [
+       26.0936094,
+       44.4314782
+      ],
+      [
+       26.0938642,
+       44.4316198
+      ],
+      [
+       26.0938642,
+       44.4316468
+      ],
+      [
+       26.0937981,
+       44.431721
+      ],
+      [
+       26.0936471,
+       44.4318357
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
    "id": "clopotnita",
    "properties": {
     "id": "clopotnita",

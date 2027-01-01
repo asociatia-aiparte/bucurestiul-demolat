@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-127 de locuri, 371 de trimiteri la surse și 267 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+128 de locuri, 375 de trimiteri la surse și 268 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -459,6 +459,45 @@ Aripile mănăstirii, refăcute în stil românesc la începutul secolului XX pe
 - [Ansamblul peste podul Uranus, iarna](https://photopastfuture.ro/en/images/buc_inst_pub_00152-en), necunoscut, c. 1925-1935
 - [Latura de nord în 1984, cu clopotnița, biserica și foișorul](https://bucurestiivechisinoi.ro/2025/04/manastirea-mihai-voda-2/), Arhivele Naționale, Fototecă, 1984
 - [Ansamblul în timpul demolării](https://commons.wikimedia.org/wiki/File:Mihai_Vod%C4%83_Monastery,_Bucharest,_Romania,_during_its_demolition_in_1986.jpg), Cristian Zaharia, 1986, Public domain
+
+</details>
+
+
+### Societatea „Salvarea”
+
+Azil ridicat de Theodora Cazzavillan pe malul Dâmboviței, devenit primul sediu al ambulanței din București. A fost demolat în anii 1980.
+
+- **Construit:** din 1905
+- **Ctitor sau comanditar:** Theodora Cazzavillan
+- **Proprietar în interbelic:** Societatea „Salvarea”
+- **Adresă:** Splaiul Mihai Vodă, pe malul drept
+- **Demolat:** anii 1980
+- **Azi pe loc:** blocuri de locuințe
+
+**Construcția.** Clădirea a fost ridicată din 1905 ca azil, pe cheltuiala Theodorei Cazzavillan, soția fondatorului ziarului Universul. Avea două aripi spre râu, cu câte o cupolă, și o curte între ele. Numele arhitectului nu l-am găsit. <sup>s1, s3</sup>
+
+**Evoluția.** Doctorul Nicolae Minovici a înființat Societatea „Salvarea” pe 28 iulie 1906. Fondurile nu ajungeau pentru un sediu, așa că azilul a fost pus la dispoziția ei; mutarea s-a făcut în 1908. Mai târziu aici a funcționat Spitalul Sportivilor. <sup>s1, s3</sup>
+
+**Povești.** La parterul aripii din stânga erau camera medicului de gardă, sala de prim ajutor și o clasă în care polițiștii învățau să acorde primul ajutor. Dormitoarele erau la etaj. Prima ambulanță era trasă de cai și a fost făcută în atelierul Rieber. <sup>s1</sup>
+
+**Demolarea.** A fost dărâmată în anii 1980, odată cu malul drept al Splaiului. Pe loc sunt blocuri. <sup>s2, s3</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Articolul de pe bucharest.ro pune distrugerea spitalului de urgență în Primul Război Mondial, la retragerea germană. Postarea despre Societatea Salvarea vorbește despre o aripă nouă bombardată în 1944. Corpul cu cupole apare în fotografii din anii 1970.
+
+<details><summary>Surse</summary>
+
+- `s1` [Societatea Salvarea, Dr. Nicolae Minovici’s Project, and the Story of the First Ambulance in Bucharest](https://www.bucharest.ro/articles/societatea-salvarea-dr-nicolae-minovici-s-project-and-the-story-of-the-first-ambulance-in-bucharest-623), Bucharest Team, bucharest.ro
+- `s2` [Demolarea Spitalului Brâncovenesc, la ordinul lui Nicolae Ceaușescu](https://romania.europalibera.org/a/demolarea-spitalului-brancovenesc-la-ordinul-lui-nicolae-ceausescu-cine-se-incumeta-sa-ridice-blestemul-domnitei-safta-brancoveanu/33581392.html), Europa Liberă România, 2025
+- `s3` Despre Societatea Salvarea (postare pe Facebook, text trimis echipei)
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Aripa din stânga și curtea, cu puțin înainte de demolare](https://stjur.me/wp-content/uploads/2024/09/438108117_989367866526691_6825123885443699823_n.jpg), autor necunoscut, pe stjur.me, anii 1980
 
 </details>
 

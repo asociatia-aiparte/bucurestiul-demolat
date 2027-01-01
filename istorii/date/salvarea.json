@@ -1,0 +1,104 @@
+{
+ "id": "salvarea",
+ "nume": "Societatea „Salvarea”, apoi Spitalul Sportivilor",
+ "rezumat": "Azil ridicat de Theodora Cazzavillan pe malul Dâmboviței, devenit primul sediu al ambulanței din București. A fost demolat în anii 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Clădirea a fost ridicată din 1905 ca azil, pe cheltuiala Theodorei Cazzavillan, soția fondatorului ziarului Universul. Avea două aripi spre râu, cu câte o cupolă, și o curte între ele. Numele arhitectului nu l-am găsit.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Doctorul Nicolae Minovici a înființat Societatea „Salvarea” pe 28 iulie 1906. Fondurile nu ajungeau pentru un sediu, așa că azilul a fost pus la dispoziția ei; mutarea s-a făcut în 1908. Mai târziu aici a funcționat Spitalul Sportivilor.",
+   "surse": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "La parterul aripii din stânga erau camera medicului de gardă, sala de prim ajutor și o clasă în care polițiștii învățau să acorde primul ajutor. Dormitoarele erau la etaj. Prima ambulanță era trasă de cai și a fost făcută în atelierul Rieber.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost dărâmată în anii 1980, odată cu malul drept al Splaiului. Pe loc sunt blocuri.",
+   "surse": [
+    "s2",
+    "s3"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "din 1905",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Theodora Cazzavillan",
+  "proprietar_interbelic": "Societatea „Salvarea”",
+  "adresa": "Splaiul Mihai Vodă, pe malul drept",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": "blocuri de locuințe"
+ },
+ "contradictii": [
+  "Articolul de pe bucharest.ro pune distrugerea spitalului de urgență în Primul Război Mondial, la retragerea germană. Postarea despre Societatea Salvarea vorbește despre o aripă nouă bombardată în 1944. Corpul cu cupole apare în fotografii din anii 1970."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Societatea Salvarea, Dr. Nicolae Minovici’s Project, and the Story of the First Ambulance in Bucharest",
+   "autor": "Bucharest Team, bucharest.ro",
+   "an": "",
+   "url": "https://www.bucharest.ro/articles/societatea-salvarea-dr-nicolae-minovici-s-project-and-the-story-of-the-first-ambulance-in-bucharest-623",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Demolarea Spitalului Brâncovenesc, la ordinul lui Nicolae Ceaușescu",
+   "autor": "Europa Liberă România",
+   "an": "2025",
+   "url": "https://romania.europalibera.org/a/demolarea-spitalului-brancovenesc-la-ordinul-lui-nicolae-ceausescu-cine-se-incumeta-sa-ridice-blestemul-domnitei-safta-brancoveanu/33581392.html",
+   "tip": "presă",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Despre Societatea Salvarea (postare pe Facebook, text trimis echipei)",
+   "autor": "",
+   "an": "",
+   "url": "",
+   "tip": "rețele sociale",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://stjur.me/wp-content/uploads/2024/09/438108117_989367866526691_6825123885443699823_n.jpg",
+   "descriere": "Aripa din stânga și curtea, cu puțin înainte de demolare",
+   "autor": "autor necunoscut, pe stjur.me",
+   "an": "anii 1980",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}
