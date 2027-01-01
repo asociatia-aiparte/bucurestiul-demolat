@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-123 de locuri, 360 de trimiteri la surse și 261 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+127 de locuri, 370 de trimiteri la surse și 265 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -1868,6 +1868,149 @@ Institutul asociat cu Mina Minovici, inaugurat în 1892, pe malul Dâmboviței, 
 
 - [Fațada lungă a clădirii vechi, la 5 august 1985](https://bucurestiivechisinoi.ro/2010/09/fostele-cladiri-de-pe-traseul-bulevardului-unirii-ii/), Cristian Popescu, 1985
 - [Aripa nouă din beton, văzută de pe bloc](https://www.simplybucharest.ro/?p=10816), Cristian Malide, 1985 sau 1987
+
+</details>
+
+
+### Sinagoga Cahal Cicu
+
+Templul Mic Spaniol, al comunității sefarde, pe strada Banu Mărăcine 37. A fost demolat în 1986.
+
+- **Construit:** 1846
+- **Ctitor sau comanditar:** comunitatea sefardă
+- **Adresă:** Strada Banu Mărăcine nr. 37
+- **Demolat:** 1986
+- **Azi pe loc:** zona bulevardului Unirii
+
+**Construcția.** Wikipedia dă anul 1846 pentru începutul folosirii și spune că era o clădire de cărămidă, de rit sefard. Geissbühler notează 300 de locuri. <sup>s1, s2</sup>
+
+**Evoluția.** Legionarii l-au avariat grav în 1941. După cutremurul din 1977 a fost renovat, iar în 1978 s-a redeschis. <sup>s1, s2</sup>
+
+**Demolarea.** A fost dărâmat în 1986, odată cu cartierul, pentru bulevardul Unirii. <sup>s1, s2</sup>
+
+**Ce nu se știe.** Nu am găsit arhitectul, planuri sau o fotografie a interiorului. <sup>s1</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Fotografia de pe Wikimedia Commons este datată 1900, dar data nu este confirmată de o altă sursă.
+
+<details><summary>Surse</summary>
+
+- `s1` [Spanish Small Temple](https://en.wikipedia.org/wiki/Spanish_Small_Temple), Wikipedia
+- `s2` [Die verlorenen Synagogen von Bukarest](https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36), Simon Geissbühler, 2010
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Fațada și latura din dreapta, cu gardul și felinarul](https://commons.wikimedia.org/wiki/File:Spanish_Small_Temple,_%22Ca%27al_Cicu%22_synagogue,_Temlul_Mic_Spaniol,_located_on_located_on_37_Banu_Maracine_Street_in_Bucharest,_Romania,_1900.jpg), Mireille Marseille (încărcare), 1900 (nesigur), CC0
+
+</details>
+
+
+### Templul Fraterna
+
+Sinagogă de breaslă de pe strada Mămulari, demolată în anii 1980. I s-a păstrat desenul de fațadă.
+
+- **Construit:** 1863
+- **Ctitor sau comanditar:** breasla croitorilor
+- **Adresă:** Strada Mămulari nr. 10
+- **Demolat:** 1986
+- **Azi pe loc:** piață, parcări și blocuri
+
+**Construcția.** Radio România Internațional spune că templul a fost construit în 1863 pentru breasla croitorilor. Geissbühler o numește sinagoga croitorilor de dame și dă adresa Mămulari 10. <sup>s1, s2</sup>
+
+**Cum arăta.** Desenul din arhiva Primăriei arată cinci ferestre înalte, cu arce gemene și bolțari în evantai, o friză de arcuțe și un atic ajurat. În stânga era un gard cu poartă și două felinare. <sup>s1</sup>
+
+**Demolarea.** A fost afectată de cutremurul din 1977 și dărâmată în 1986. <sup>s2</sup>
+
+**Ce nu se știe.** Nu am găsit nicio fotografie a clădirii. Nu știm dacă a fost construită întocmai după desen și nici ce culori avea. <sup>s1</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Lista sinagogilor de pe Wikipedia în română dă anii 1884 sau 1887, Radio România Internațional dă 1863.
+- Planul din 1927 arată clădirea mai îngustă la stradă decât lasă să se înțeleagă desenul de fațadă.
+
+<details><summary>Surse</summary>
+
+- `s1` [Die verlorenen Synagogen von Bukarest](https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36), Simon Geissbühler, 2010
+- `s2` [The Lost Synagogues of Bucharest](https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-lost-synagogues-of-bucharest-id169477.html), Radio România Internațional, 2020
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Desenul de fațadă](https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36/7), Arhiva Primăriei București
+
+</details>
+
+
+### Sinagoga Or Chudoș
+
+Sinagogă din Fundătura Sticlari, refăcută în 1903-1904 și demolată în anii 1980. I s-a păstrat desenul de fațadă.
+
+- **Construit:** 1903-1904
+- **Adresă:** Fundătura Sticlari nr. 17-19
+- **Demolat:** 1985-1987
+- **Azi pe loc:** piață, parcări și blocuri
+
+**Construcția.** A existat de la începutul secolului al XIX-lea. Forma finală a primit-o în 1903-1904. <sup>s1</sup>
+
+**Cum arăta.** Desenul din arhiva Primăriei arată trei uși, două turnuri scunde cu globuri și stele, o rozetă cu steaua lui David și un fronton în trepte cu tablele legii. <sup>s1</sup>
+
+**Povești.** Numele înseamnă „lumină nouă”. Pe harta din 1927 stă lipită de altă sinagogă, pe strada Mămulari, iar în jur mai sunt patru. <sup>p27</sup>
+
+**Demolarea.** A fost dărâmată în 1985 sau în 1987. <sup>s1</sup>
+
+**Ce nu se știe.** Nu am găsit nicio fotografie a clădirii și niciun arhitect. Nu știm dacă a fost construită întocmai după desen. <sup>s1</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Sursa dă doi ani posibili pentru demolare: 1985 și 1987.
+
+<details><summary>Surse</summary>
+
+- `s1` [Die verlorenen Synagogen von Bukarest](https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36), Simon Geissbühler, 2010
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Desenul de fațadă](https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36/8), Arhiva Primăriei București
+
+</details>
+
+
+### Spitalul Xenocrat
+
+Spital înființat de frații Xenocrat, în curtea din spatele Căii Văcărești. A fost demolat în 1986-1987.
+
+- **Ctitor sau comanditar:** frații Xenocrat
+- **Proprietar în interbelic:** Societatea Principele Mircea
+- **Adresă:** Strada Haiducul Bujor nr. 5
+- **Demolat:** 1986-1987
+
+**Construcția.** Spitalul a fost înființat de frații Xenocrat. Nu am găsit anul construcției și nici arhitectul. Pe harta din 1927 apare cu numele lui. <sup>s1, p27</sup>
+
+**Evoluția.** A trecut în proprietatea Societății Principele Mircea și a funcționat ca dispensar. În 1948 a fost naționalizat. <sup>s1</sup>
+
+**Povești.** Cinematograful Tomis l-a ascuns de stradă. Până atunci se intra și din Calea Văcărești, apoi numai din strada Haiducul Bujor nr. 5, fostă Epureanu. <sup>s1</sup>
+
+**Demolarea.** A dispărut odată cu zona, în 1986-1987. <sup>s1</sup>
+
+<details><summary>Surse</summary>
+
+- `s1` [Vechea clădire a Spitalului Xenocrat](https://bucurestiivechisinoi.ro/2016/12/vechea-cladire-spitalului-xenocrat/), Bucureștii Vechi și Noi, 2016
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Aripa de sud-est și curtea](https://bucurestiivechisinoi.ro/2016/12/vechea-cladire-spitalului-xenocrat/), Biblioteca Documentară de Istorie a Medicinei, INSP, 1973
 
 </details>
 

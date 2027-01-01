@@ -1,0 +1,90 @@
+{
+ "id": "or-chudos",
+ "nume": "Sinagoga Or Chudoș",
+ "rezumat": "Sinagogă din Fundătura Sticlari, refăcută în 1903-1904 și demolată în anii 1980. I s-a păstrat desenul de fațadă.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "A existat de la începutul secolului al XIX-lea. Forma finală a primit-o în 1903-1904.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Cum arăta",
+   "text": "Desenul din arhiva Primăriei arată trei uși, două turnuri scunde cu globuri și stele, o rozetă cu steaua lui David și un fronton în trepte cu tablele legii.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Numele înseamnă „lumină nouă”. Pe harta din 1927 stă lipită de altă sinagogă, pe strada Mămulari, iar în jur mai sunt patru.",
+   "surse": [
+    "p27"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost dărâmată în 1985 sau în 1987.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit nicio fotografie a clădirii și niciun arhitect. Nu știm dacă a fost construită întocmai după desen.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1903-1904",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "",
+  "adresa": "Fundătura Sticlari nr. 17-19",
+  "an_demolare": "1985-1987",
+  "azi_pe_loc": "piață, parcări și blocuri"
+ },
+ "contradictii": [
+  "Sursa dă doi ani posibili pentru demolare: 1985 și 1987."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Die verlorenen Synagogen von Bukarest",
+   "autor": "Simon Geissbühler",
+   "an": "2010",
+   "url": "https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36/8",
+   "descriere": "Desenul de fațadă",
+   "autor": "Arhiva Primăriei București",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": []
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "fraterna",
+ "nume": "Templul Fraterna",
+ "rezumat": "Sinagogă de breaslă de pe strada Mămulari, demolată în anii 1980. I s-a păstrat desenul de fațadă.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Radio România Internațional spune că templul a fost construit în 1863 pentru breasla croitorilor. Geissbühler o numește sinagoga croitorilor de dame și dă adresa Mămulari 10.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Cum arăta",
+   "text": "Desenul din arhiva Primăriei arată cinci ferestre înalte, cu arce gemene și bolțari în evantai, o friză de arcuțe și un atic ajurat. În stânga era un gard cu poartă și două felinare.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost afectată de cutremurul din 1977 și dărâmată în 1986.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit nicio fotografie a clădirii. Nu știm dacă a fost construită întocmai după desen și nici ce culori avea.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1863",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "breasla croitorilor",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Mămulari nr. 10",
+  "an_demolare": "1986",
+  "azi_pe_loc": "piață, parcări și blocuri"
+ },
+ "contradictii": [
+  "Lista sinagogilor de pe Wikipedia în română dă anii 1884 sau 1887, Radio România Internațional dă 1863.",
+  "Planul din 1927 arată clădirea mai îngustă la stradă decât lasă să se înțeleagă desenul de fațadă."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Die verlorenen Synagogen von Bukarest",
+   "autor": "Simon Geissbühler",
+   "an": "2010",
+   "url": "https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "The Lost Synagogues of Bucharest",
+   "autor": "Radio România Internațional",
+   "an": "2020",
+   "url": "https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-lost-synagogues-of-bucharest-id169477.html",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36/7",
+   "descriere": "Desenul de fațadă",
+   "autor": "Arhiva Primăriei București",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde în mare",
+  "diferente": []
+ }
+}

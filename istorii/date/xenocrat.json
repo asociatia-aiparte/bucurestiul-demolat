@@ -1,0 +1,82 @@
+{
+ "id": "xenocrat",
+ "nume": "Spitalul Xenocrat",
+ "rezumat": "Spital înființat de frații Xenocrat, în curtea din spatele Căii Văcărești. A fost demolat în 1986-1987.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Spitalul a fost înființat de frații Xenocrat. Nu am găsit anul construcției și nici arhitectul. Pe harta din 1927 apare cu numele lui.",
+   "surse": [
+    "s1",
+    "p27"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "A trecut în proprietatea Societății Principele Mircea și a funcționat ca dispensar. În 1948 a fost naționalizat.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Cinematograful Tomis l-a ascuns de stradă. Până atunci se intra și din Calea Văcărești, apoi numai din strada Haiducul Bujor nr. 5, fostă Epureanu.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A dispărut odată cu zona, în 1986-1987.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "frații Xenocrat",
+  "proprietar_interbelic": "Societatea Principele Mircea",
+  "adresa": "Strada Haiducul Bujor nr. 5",
+  "an_demolare": "1986-1987",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Vechea clădire a Spitalului Xenocrat",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2016",
+   "url": "https://bucurestiivechisinoi.ro/2016/12/vechea-cladire-spitalului-xenocrat/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2016/12/vechea-cladire-spitalului-xenocrat/",
+   "descriere": "Aripa de sud-est și curtea",
+   "autor": "Biblioteca Documentară de Istorie a Medicinei, INSP",
+   "an": "1973",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}

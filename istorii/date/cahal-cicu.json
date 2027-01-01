@@ -1,0 +1,95 @@
+{
+ "id": "cahal-cicu",
+ "nume": "Sinagoga Cahal Cicu",
+ "rezumat": "Templul Mic Spaniol, al comunității sefarde, pe strada Banu Mărăcine 37. A fost demolat în 1986.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Wikipedia dă anul 1846 pentru începutul folosirii și spune că era o clădire de cărămidă, de rit sefard. Geissbühler notează 300 de locuri.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Legionarii l-au avariat grav în 1941. După cutremurul din 1977 a fost renovat, iar în 1978 s-a redeschis.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost dărâmat în 1986, odată cu cartierul, pentru bulevardul Unirii.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Ce nu se știe",
+   "text": "Nu am găsit arhitectul, planuri sau o fotografie a interiorului.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1846",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "comunitatea sefardă",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Banu Mărăcine nr. 37",
+  "an_demolare": "1986",
+  "azi_pe_loc": "zona bulevardului Unirii"
+ },
+ "contradictii": [
+  "Fotografia de pe Wikimedia Commons este datată 1900, dar data nu este confirmată de o altă sursă."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Spanish Small Temple",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Spanish_Small_Temple",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Die verlorenen Synagogen von Bukarest",
+   "autor": "Simon Geissbühler",
+   "an": "2010",
+   "url": "https://www.yumpu.com/de/document/read/21217724/simon-geissbuhler-die-verlorenen-synagogen-von-projekt36",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Spanish_Small_Temple,_%22Ca%27al_Cicu%22_synagogue,_Temlul_Mic_Spaniol,_located_on_located_on_37_Banu_Maracine_Street_in_Bucharest,_Romania,_1900.jpg",
+   "descriere": "Fațada și latura din dreapta, cu gardul și felinarul",
+   "autor": "Mireille Marseille (încărcare)",
+   "an": "1900 (nesigur)",
+   "licenta": "CC0",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}
