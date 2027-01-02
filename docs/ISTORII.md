@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-129 de locuri, 378 de trimiteri la surse și 269 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+130 de locuri, 380 de trimiteri la surse și 270 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -2368,6 +2368,37 @@ Clădire cu trei etaje de la începutul străzii Avram Goldfaden, în Piața Că
 <a id="dudesti"></a>
 
 ## Calea Dudești
+
+### Templul Baron Hirsch
+
+Sinagogă de la colțul străzilor Bradului și Asău, ridicată pe la 1900 și demolată în 1987. I se spunea și Ahvat Șuloim.
+
+- **Construit:** în jur de 1900
+- **Proprietar în interbelic:** Comunitatea evreiască
+- **Adresă:** Strada Bradului nr. 59, colț cu Asău
+- **Demolat:** 1987
+
+**Construcția.** A fost construită în jurul anului 1900, în stil neogotic, la Bradului 59. Arhitectul nu este cunoscut. Colțul clădirii era întors spre intersecție, ceea ce îi dădea un aspect neobișnuit. <sup>s1</sup>
+
+**Evoluția.** Gardul dinspre stradă nu era paralel cu zidul: păstra limita unei case de colț mai vechi, dărâmată la sfârșitul secolului al XIX-lea. Între războaie strada a fost lărgită. <sup>s1</sup>
+
+**Povești.** Pe hărți și în vorbirea cartierului, strada Asău a rămas multă vreme Crucea de Piatră. <sup>s1</sup>
+
+**Demolarea.** După cutremurul din 1977 clădirea s-a degradat. A fost demolată în 1987, împreună cu zona din jur. <sup>s1</sup>
+
+<details><summary>Surse</summary>
+
+- `s1` [Templul „Baron Hirsch”](https://bucurestiivechisinoi.ro/2022/04/templul-baron-hirsch-3/), Cartierul Evreiesc, pe Bucureștii Vechi și Noi, 2022
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Templul, văzut de la intersecția Bradului cu Asău](https://bucurestiivechisinoi.ro/2022/04/templul-baron-hirsch-3/), Studiourile Buftea, prin Cartierul Evreiesc, începutul anilor 1970
+
+</details>
+
 
 ### Calea Dudești 1
 

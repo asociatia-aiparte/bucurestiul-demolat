@@ -1,0 +1,81 @@
+{
+ "id": "hirsch",
+ "nume": "Templul Baron Hirsch",
+ "rezumat": "Sinagogă de la colțul străzilor Bradului și Asău, ridicată pe la 1900 și demolată în 1987. I se spunea și Ahvat Șuloim.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "A fost construită în jurul anului 1900, în stil neogotic, la Bradului 59. Arhitectul nu este cunoscut. Colțul clădirii era întors spre intersecție, ceea ce îi dădea un aspect neobișnuit.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Gardul dinspre stradă nu era paralel cu zidul: păstra limita unei case de colț mai vechi, dărâmată la sfârșitul secolului al XIX-lea. Între războaie strada a fost lărgită.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Pe hărți și în vorbirea cartierului, strada Asău a rămas multă vreme Crucea de Piatră.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "După cutremurul din 1977 clădirea s-a degradat. A fost demolată în 1987, împreună cu zona din jur.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "în jur de 1900",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "Comunitatea evreiască",
+  "adresa": "Strada Bradului nr. 59, colț cu Asău",
+  "an_demolare": "1987",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Templul „Baron Hirsch”",
+   "autor": "Cartierul Evreiesc, pe Bucureștii Vechi și Noi",
+   "an": "2022",
+   "url": "https://bucurestiivechisinoi.ro/2022/04/templul-baron-hirsch-3/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2022/04/templul-baron-hirsch-3/",
+   "descriere": "Templul, văzut de la intersecția Bradului cu Asău",
+   "autor": "Studiourile Buftea, prin Cartierul Evreiesc",
+   "an": "începutul anilor 1970",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}
