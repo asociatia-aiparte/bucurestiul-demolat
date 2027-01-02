@@ -1,16 +1,16 @@
-RANDARE PE MAC, BUCUREȘTIUL DEMOLAT, pachetul 3
+RANDARE PE MAC, BUCUREȘTIUL DEMOLAT, pachetul 5
 
-1. Dezarhivează în Descărcări.
+1. Dezarhivează în Descărcări, lângă pachetele mai vechi. Înlocuiește pachetul 4.
 2. Deschide aplicația Terminal, lipește linia de mai jos și apasă Enter:
 
-   bash ~/Downloads/randari-mac-3/porneste.command
+   bash ~/Downloads/randari-mac-5/porneste.command
 
 Ce face:
-- descarcă motorul Blender (circa 400 MB) și 48 de fotografii de epocă libere de drepturi
-- face o imagine de probă și o deschide
-- dacă scrii „da”, face imaginile celor 47 de clădiri schimbate (circa 4 minute fiecare)
-- apoi întreabă dacă le refaci și pe celelalte
+- refolosește uneltele din randari-mac-3 sau randari-mac-4, dacă dosarele mai există; altfel le descarcă (circa 400 MB)
+- face o imagine de probă, Palatul Bragadiru, și o deschide
+- dacă scrii „da”, face imaginile celor 46 de clădiri noi sau refăcute
+- apoi întreabă dacă refaci și alte 69, cu schimbări mai mici
 
-La sfârșit trimite-i lui Claude imagini-3.zip și fotografii.zip.
-Totul se instalează numai în acest dosar. Dacă îl ștergi, nu rămâne nimic în urmă.
+La sfârșit trimite-i lui Claude imagini-5.zip.
+Nu șterge randari-mac-3 până nu se termină.
 Blender este software liber (licență GPL).

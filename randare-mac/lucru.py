@@ -6,8 +6,8 @@ if '--rapid' in sys.argv:W,H,SPP='800','450','24'
 try:from nodejs_wheel import executable as nx;NODE=os.path.join(nx.ROOT_DIR,'bin','node')
 except Exception:NODE=shutil.which('node')
 if not NODE or not os.path.exists(NODE):NODE=shutil.which('node') or sys.exit('Lipsește node')
-os.makedirs('imagini-3',exist_ok=True);C=json.load(open('bl/cadre.json'));NOI=json.load(open('noi.json'));T=[c for c in C if c[0]=='templu'] if proba else [c for c in C if (c[0] in NOI)!=('--restul' in sys.argv)]
-T=[c for c in T if not os.path.exists(f'imagini-3/{c[0]}.jpg')];G={}
+os.makedirs('imagini-5',exist_ok=True);C=json.load(open('bl/cadre.json'));NOI=json.load(open('noi2.json' if '--restul' in sys.argv else 'noi.json'));T=[c for c in C if c[0]=='bragadiru'] if proba else [c for c in C if c[0] in NOI]
+T=[c for c in T if not os.path.exists(f'imagini-5/{c[0]}.jpg')];G={}
 print(len(T),'imagini de făcut') if not proba else None
 for c in T:G.setdefault(c[1],[]).append(c)
 n=0;t0=time.time();rau=[]
@@ -28,10 +28,10 @@ for z,L in G.items():
             o=dict(cam=J['cam'],tinta=J['tinta'],fov=J['fov'],soare=[J.get('el',38),az],isoare=1,lnor=8,nor=J.get('nor',5.1),exp=J.get('exp',0 if md=='noapte' or md.startswith('int') else -3.65),mod=J.get('mod'))
             if md=='noapte':o['ceata']=.012
             print(f'[{n}/{len(T)}] {x} … ',end='',flush=True);t=time.time()
-            r=subprocess.run([sys.executable,'bl/ren.py',f'bl/ies/{x}',json.dumps(o),f'imagini-3/{x}.jpg',W,H,SPP],capture_output=True,text=True,env={**os.environ,'HQ':'1'})
+            r=subprocess.run([sys.executable,'bl/ren.py',f'bl/ies/{x}',json.dumps(o),f'imagini-5/{x}.jpg',W,H,SPP],capture_output=True,text=True,env={**os.environ,'HQ':'1'})
             for l in r.stdout.splitlines():
                 if l.startswith('placa video') and n==1:print(l,end=' … ')
-            ok=os.path.exists(f'imagini-3/{x}.jpg');print(f'{time.time()-t:.0f} secunde' if ok else 'nu a mers: '+r.stderr[-600:],flush=True)
+            ok=os.path.exists(f'imagini-5/{x}.jpg');print(f'{time.time()-t:.0f} secunde' if ok else 'nu a mers: '+r.stderr[-600:],flush=True)
             if not ok:rau.append(x)
             for e in('.bin','.json'):
                 if os.path.exists(f'bl/ies/{x}{e}'):os.remove(f'bl/ies/{x}{e}')
