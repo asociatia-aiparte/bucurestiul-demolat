@@ -41,7 +41,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: {name: 'imagini-${{ matrix.i }}', path: iesire, retention-days: 3}
   aduna:
-    # imaginile ajung pe ramura „randari-noi”, separat de main; de acolo se aleg cele bune
+    # imaginile ajung pe o ramură „randari-noi-număr”, separat de main; de acolo se aleg cele bune
     needs: randeaza
     if: always()
     runs-on: ubuntu-latest
@@ -53,5 +53,5 @@ jobs:
         with: {path: /tmp/noi, merge-multiple: true}
       - run: |
           git config user.name 'asociatia-aiparte'; git config user.email '359840458+asociatia-aiparte@users.noreply.github.com'
-          git checkout --orphan randari-noi && git rm -rfq . && git clean -fdxq
-          cp /tmp/noi/*.jpg . && git add -A && git commit -qm "Imagini randate" && git push -qf origin randari-noi
+          git checkout --orphan "randari-noi-$GITHUB_RUN_ID" && git rm -rfq . && git clean -fdxq
+          cp /tmp/noi/*.jpg . && git add -A && git commit -qm "Imagini randate" && git push -qf origin "randari-noi-$GITHUB_RUN_ID"

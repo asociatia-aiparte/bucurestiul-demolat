@@ -3,6 +3,7 @@ import json,glob,os,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));O={}
 CUV=[('Descrierea proiectului','Fișa de pe pagină'),('descrierea proiectului','fișa de pe pagină'),('Fișa proiectului','Fișa de pe pagină'),('fișa proiectului','fișa de pe pagină'),('Proiectul spune','Fișa de pe pagină spune'),('proiectul spune','fișa de pe pagină spune'),('Proiectul','Fișa de pe pagină')]
 def cur(t):
+    if t.startswith('Proiectul i-a fost') or 'Proiectul este al unui' in t or 'Proiectul i-a fost' in t:return t
     for a,b in CUV:t=t.replace(a,b)
     return t
 for f in sorted(glob.glob(R+'/istorii/date/*.json')):
