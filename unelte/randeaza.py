@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Randează cadrele dintr-o listă, cu Blender Cycles. Merge pe Mac, pe Linux și în GitHub Actions.
 
-python3 unelte/randeaza.py bl/poze.json iesire 1600 900 64 [--parte 0/20] [--doar id1,id2] [--rapid]
+python3 unelte/randeaza.py bl/poze.json iesire 1600 900 64 [--parte 0/20] [--doar id1,id2] [--rapid] [--schita]
+--schita: de trei ori mai mică, pentru proba încadrării.
 --rapid: lumină calculată mai simplu, pentru calculatoare fără placă video.
 
 Un cadru: [id, "zona+zona", [cameră], [țintă], deschidere, {opțiuni}]. Opțiuni: R raza, el și so soarele, exp expunerea, W și H mărimea.
@@ -14,7 +15,7 @@ par,doar=op('--parte'),op('--doar');A=[a for a in A if a not in (par,doar)];LIST
 try:from nodejs_wheel import executable as nx;NODE=os.path.join(nx.ROOT_DIR,'bin','node')
 except Exception:NODE=''
 if not os.path.exists(NODE):NODE=shutil.which('node') or sys.exit('Lipsește node')
-T=json.load(open(LISTA))
+DIV=3 if '--schita' in sys.argv else 1;T=json.load(open(LISTA))
 if doar:T=[c for c in T if c[0] in doar.split(',')]
 T.sort(key=lambda c:c[1])
 if par:i,n=map(int,par.split('/'));k=math.ceil(len(T)/n);T=T[i*k:(i+1)*k]
@@ -37,7 +38,7 @@ for z,L in G.items():
             if md=='noapte':o['ceata']=.012
             for q in('nedrept','dof','ceata','iarba'):
                 if q in e:o[q]=e[q]
-            t=time.time();r=subprocess.run([sys.executable,'bl/ren.py',f'bl/ies/{x}',json.dumps(o),f'{IES}/{x}.jpg',str(e.get('W',W)),str(e.get('H',H)),str(SPP)],capture_output=True,text=True,env={**os.environ,('FIN' if '--rapid' in sys.argv else 'HQ'):'1'})
+            t=time.time();r=subprocess.run([sys.executable,'bl/ren.py',f'bl/ies/{x}',json.dumps(o),f'{IES}/{x}.jpg',str(int(e.get('W',W))//DIV),str(int(e.get('H',H))//DIV),str(SPP)],capture_output=True,text=True,env={**os.environ,('FIN' if '--rapid' in sys.argv else 'HQ'):'1'})
             ok=os.path.exists(f'{IES}/{x}.jpg');print(f'[{n}/{len(T)}] {x}:',f'{time.time()-t:.0f} secunde' if ok else 'nu a mers: '+r.stderr[-600:],flush=True)
             if not ok:rau.append(x)
             for q in('.bin','.json'):
