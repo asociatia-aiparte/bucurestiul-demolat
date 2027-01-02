@@ -21,7 +21,7 @@ P=[
 ('vacaresti-de-sus','vac',[1950,104,3066],[2046,0,2988],44,{'R':260},'Mănăstirea Văcărești','Ansamblul ridicat la 1716-1722','Demolat în 1984-1987',([1962,150,3074],[2044,0,2990],52)),
 ('vacaresti-biserica','vac',[2012.5, 1.9, 2973],[2034, 9.2, 2985],70,{},'Biserica de la Văcărești','Pridvorul cu coloane de piatră sculptată, 1716-1722','Demolată în 1986-1987',None),
 ('vacaresti-foisor','vac',[2075,2,2998],[2088,6.4,3020],64,{},'Foișorul stăreției','Mănăstirea Văcărești, prima jumătate a secolului XVIII','Demolat în 1984-1987',None),
-('templul-mare-spaniol','est',[411.5,2.4,113],[413.5,7.6,152],46,{},'Templul Mare Spaniol','Cahal Grande, strada Negru Vodă nr. 12','Ars în 1941, ruinele înlăturate în anii 1980',([411.5,2.4,113],[415.6,8.4,152],63)),
+('templul-mare-spaniol','est',[411.5,2.4,113],[413.5,7.6,152],46,{},'Templul Mare Spaniol','Cahal Grande, strada Negru Vodă nr. 12','Ars în 1941, ruinele înlăturate în anii 1980',([411.5,2.4,113],[417,8.8,152],66)),
 ('sinagoga-malbim','est',[689,2.2,172],[681.5,7,148],60,{},'Sinagoga Malbim','800 de locuri, la capătul străzii Căuzași','Demolată în 1986-1987',([690,2.2,174],[680,7.4,148],82)),
 ('or-chudos','est',[494.2,2.4,-108.5],[508,8.6,-98],66,{},'Sinagoga Or Chudoș','Fundătura Sticlari, 1903-1904','Demolată în 1985-1987',None),
 ('templul-fraterna','est',[519.6,8.6,-76.2],[530.6,6.2,-83.1],68,{},'Templul Fraterna','Sinagogă de breaslă, strada Mămulari, 1863','Demolat în 1986',None),
