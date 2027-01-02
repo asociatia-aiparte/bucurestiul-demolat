@@ -40,3 +40,18 @@ jobs:
         run: python3 unelte/randeaza.py "$LISTA" iesire $M --parte "$I/$N" $O
       - uses: actions/upload-artifact@v4
         with: {name: 'imagini-${{ matrix.i }}', path: iesire, retention-days: 3}
+  aduna:
+    # imaginile ajung pe ramura „randari-noi”, separat de main; de acolo se aleg cele bune
+    needs: randeaza
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/noi, merge-multiple: true}
+      - run: |
+          git config user.name 'asociatia-aiparte'; git config user.email '359840458+asociatia-aiparte@users.noreply.github.com'
+          git checkout --orphan randari-noi && git rm -rfq . && git clean -fdxq
+          cp /tmp/noi/*.jpg . && git add -A && git commit -qm "Imagini randate" && git push -qf origin randari-noi
