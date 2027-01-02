@@ -3,3 +3,4 @@ for f in $(grep -ohE "randari/[a-z0-9-]+\.jpg" pub/index.html | sort -u); do cp 
 node imgs.cjs | while read n; do cp site/randari/$n.jpg pub/randari/ || echo LIPSA $n; done
 cp site/atlas/*.jpg pub/randari/
 ls pub/randari | wc -l; du -sh pub
+python3 en/face.py pub

@@ -6,7 +6,7 @@ name: Publică site-ul
 on:
   push:
     branches: [main]
-    paths: ['nou/**', 'site/**', 'src/**', 'asam.sh', 'pachet_extra/**', '.github/workflows/publica.yml']
+    paths: ['nou/**', 'en/**', 'site/**', 'src/**', 'asam.sh', 'pachet_extra/**', '.github/workflows/publica.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -28,14 +28,14 @@ jobs:
           cp pachet_extra/manifest.webmanifest pachet_extra/sw.js pachet_extra/icon-192.png pachet_extra/icon-512.png pub/
           # versiunea în adresa fișierelor: după o actualizare, browserul nu mai folosește programul vechi
           V=$(cat pub/*.js | sha256sum | cut -c1-10)
-          sed -i -E "s#src=\"(locuri|surse|config|miniaturi|zone|app)\.js\"#src=\"\1.js?v=$V\"#g" pub/index.html
+          sed -i -E "s#src=\"(locuri|surse|config|miniaturi|zone|en|app)\.js\"#src=\"\1.js?v=$V\"#g" pub/index.html
           sed -i -E "s#'(\./)?(look|model|vechi19|istorii|viewer)\.js'#'\1\2.js?v=$V'#g" pub/app.js
           # la fel pentru imagini: adresa se schimbă doar când se schimbă imaginile
           VI=$(cat pub/randari/* pub/*.png | sha256sum | cut -c1-10)
           sed -i -E "s#(randari/[A-Za-z0-9_\$\{\}.-]+\.jpg)#\1?v=$VI#g; s#('piata'\}\.jpg)#\1?v=$VI#g" pub/app.js pub/index.html
           sed -i -E "s#(pasi|harta)\.png#\1.png?v=$VI#g; s#\+q\.f\+'\.png'#+q.f+'.png?v=$VI'#g" pub/app.js pub/viewer.js
           node --check --input-type=module < pub/viewer.js
-          node --check pub/app.js && test "$(grep -o "js?v=$V" pub/index.html | wc -l)" = 6
+          node --check pub/app.js && test "$(grep -o "js?v=$V" pub/index.html | wc -l)" = 7
           test -s pub/index.html && test -s pub/model.js && test -s pub/zone.js
       - name: Urcă fișierele
         env:

@@ -1,0 +1,83 @@
+{
+ "id": "sf-apostoli",
+ "nume": "Biserica Sf. Apostoli",
+ "rezumat": "Biserică din prima jumătate a secolului XVII, cu pridvor și clopotniță din 1715, rămasă pe loc în spatele blocurilor.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Prima biserică era de lemn, din a doua jumătate a secolului XVI, și ținea de o mănăstire închinată la Târnovo. Cea de piatră a fost ridicată de Matei Basarab. În 1715, Ștefan Cantacuzino a adăugat clopotnița, pridvorul și ușa cu ancadrament sculptat.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Cutremurele din 1802 și 1838 i-au distrus turlele de zid, înlocuite cu una de lemn. La restaurarea din 1936 au fost refăcute din zidărie. Hanul și chiliile din jur au fost dărâmate în anii 1870.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Pisania e înconjurată de portretele ctitorilor: Basarab, Cantacuzino și soțiile lor. Peste ușă se văd stema țării și vulturul cu două capete al Cantacuzinilor. Casa parohială din 1927 a fost proiectată de Cristofi Cerchez.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Nu a fost demolată. Străzile din jurul ei au dispărut aproape toate, iar blocurile din anii 1980 o ascund dinspre râu.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "secolul XVII, pridvor și clopotniță din 1715",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Matei Basarab; Ștefan Cantacuzino",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Sfinții Apostoli nr. 33A",
+  "an_demolare": "",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Unele surse dau pentru biserica de piatră anul 1636, altele doar domnia lui Matei Basarab, 1632-1654."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Church of the Holy Apostles, Bucharest",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Apostles,_Bucharest",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://commons.wikimedia.org/wiki/Category:Apostles_Peter_and_Paul_Church,_Bucharest",
+   "descriere": "Fațada, latura de sud și turlele",
+   "autor": "Wikimedia Commons",
+   "an": "2010-2020",
+   "licenta": "CC BY-SA",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 3,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}

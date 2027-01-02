@@ -1,0 +1,198 @@
+Închide|Close
+O amintire sau o fotografie|A memory or a photograph
+O greșeală din model sau din text|A mistake in the model or the text
+Locul|The place
+Strada și numărul, dacă le știi|Street and number, if you know them
+Din ce an este amintirea sau fotografia|What year the memory or photograph is from
+Locul sau orientarea clădirii|The position or orientation of the building
+Forma clădirii|The shape of the building
+Ferestre, uși, trepte, coloane, ornamente|Windows, doors, steps, columns, ornaments
+Acoperișul|The roof
+Culoarea sau materialul|The colour or material
+Gard, copaci, stradă, felinare|Fence, trees, street, lamps
+Numele, anul sau textul|The name, the year or the text
+Pagina sau 3D-ul nu merge bine|The page or the 3D does not work well
+De unde știi: carte, link, fotografie, amintire|How you know: book, link, photograph, memory
+Fotografii, cel mult 8, câte 15 MB fiecare|Photographs, 8 at most, 15 MB each
+Numele întreg|Full name
+Doar prenumele|First name only
+Fără nume|No name
+Azi|Today
+Atunci|Then
+Povestea|The story
+Mai departe|Next
+Încheie turul|End the tour
+Rotonda spitalului|The hospital rotunda
+Demolat|Demolished
+Mutat|Moved
+Există și azi|Still exists
+Plimbă-te pe aici|Walk around here
+Vezi zona în 3D|See the area in 3D
+Cronologie|Timeline
+Ce găsești aici|What you will find here
+Povești din zonă|Stories from the area
+Istoria completă, cu surse|Full history with sources (in Romanian)
+Văzut din patru părți|Seen from four sides
+din nord|from the north
+din est|from the east
+din sud|from the south
+din vest|from the west
+Toate zonele|All areas
+Plan și surse|Plan and sources
+zonă|area
+tur ghidat|guided tour
+stradă, deschide în 3D|street, opens in 3D
+hartă|map
+Nu am găsit. Încearcă un nume mai scurt sau caută pe|Nothing found. Try a shorter name or look on the
+Mărește harta|Zoom in
+Micșorează harta|Zoom out
+Locul pe planul din 1911|The place on the 1911 plan
+Serviciul Geografic al Armatei, 1:5000 · domeniu public · Wikimedia Commons|Army Geographical Service, 1:5000 · public domain · Wikimedia Commons
+Vezi fotografia originală|See the original photograph
+Planuri, fotografii și surse|Plans, photographs and sources
+Unde găsești mai mult|Where to find more
+Fotografiile din articole au drepturi de autor, de aceea le deschizi la sursă.|The photographs in the articles are under copyright, so you open them at the source.
+Construit|Built
+Arhitect|Architect
+Ctitor sau comanditar|Founder or client
+Proprietar în interbelic|Owner between the wars
+Adresa|Address
+Azi pe loc|On the site today
+Istoria locului|History of the place
+Construcția|Construction
+Evoluția|Later changes
+Povești|Stories
+Demolarea|Demolition
+Mutarea|The move
+Ce nu este sigur|What is uncertain
+Imagini de epocă și fotografii|Period images and photographs
+Aceste imagini se deschid pe site-ul de unde provin.|These images open on the site they come from.
+Surse|Sources
+Istoria completă, cu surse și imagini|Full history, with sources and images (in Romanian)
+Ascunde istoria|Hide the history
+Se încarcă…|Loading…
+Pentru acest loc nu avem încă o istorie scrisă.|We do not have a written history for this place yet.
+Textul nu s-a încărcat. Verifică legătura la internet și apasă din nou.|The text did not load. Check your internet connection and press again.
+Vezi în 3D|See in 3D
+Coboară în stradă|Go down to the street
+Mergi acolo cu Google Maps|Go there with Google Maps
+Semnalează o greșeală|Report a mistake
+Deschide fișa|Open the card
+Vezi din afară|See from outside
+Intră în spital|Enter the hospital
+Istoria completă|Full history (in Romanian)
+Alege un reper de azi|Choose a present-day landmark
+Piața Unirii, la fântâni|Unirii Square, at the fountains
+Palatul Parlamentului, spre Piața Constituției|Palace of Parliament, Constituției Square side
+Piața Constituției|Constituției Square
+Piața Arsenalului, la Marriott|Arsenalului Square, at the Marriott
+Piața Regina Maria|Regina Maria Square
+Palatul Bragadiru|Bragadiru Palace
+Parcul Izvor|Izvor Park
+Piața Națiunilor Unite|Națiunilor Unite Square
+Dealul Mitropoliei|Mitropoliei Hill
+Bulevardul Unirii, la Tribunalul București|Unirii Boulevard, at the Bucharest Tribunal
+Piața Alba Iulia|Alba Iulia Square
+Bulevardul Unirii, la bulevardul Mircea Vodă|Unirii Boulevard, at Mircea Vodă Boulevard
+Piața Sf. Vineri|Sf. Vineri Square
+Km 0, Sf. Gheorghe|Kilometre zero, Sf. Gheorghe
+chiar aici|right here
+Aici era|Here stood
+Aici trecea|This was
+Pe locul acesta erau curți și case fără nume cunoscut.|Yards and houses with no known name stood here.
+Browserul nu are voie să vadă locația. Permite accesul din setările lui sau alege locul pe hartă.|The browser is not allowed to see your location. Allow access in its settings or choose the place on the map.
+Nu primesc semnal GPS acum. Încearcă afară sau alege locul pe hartă.|No GPS signal right now. Try outdoors or choose the place on the map.
+Caut poziția ta…|Finding your position…
+Pornesc…|Starting…
+Browserul nu poate afișa modelul 3D. Povestea și imaginile rămân în pagină.|The browser cannot show the 3D model. The story and the pictures stay on the page.
+Zona, de sus|The area, from above
+Înăuntrul spitalului: rotonda|Inside the hospital: the rotunda
+Înăuntrul spitalului: scara monumentală|Inside the hospital: the grand staircase
+Înăuntrul spitalului: scara, etajul 1|Inside the hospital: the staircase, first floor
+Înăuntrul spitalului: culoarul|Inside the hospital: the corridor
+Înăuntrul spitalului: salonul|Inside the hospital: the ward
+Înăuntrul spitalului: sala de operații|Inside the hospital: the operating theatre
+Tururi ghidate|Guided tours
+Pornește turul|Start the tour
+Trimite|Send
+Numele tău|Your name
+Emailul tău|Your email
+Numele tău, dacă vrei|Your name, if you like
+Emailul, dacă vrei răspuns|Your email, if you want a reply
+Cum era în realitate|What it was really like
+Bifează acordurile ca să poți trimite.|Tick the agreements so you can send.
+Scrie o adresă de email validă.|Enter a valid email address.
+Scrie numele tău.|Enter your name.
+Scrie pe scurt ce este greșit.|Say briefly what is wrong.
+Scrie povestea, măcar câteva cuvinte.|Write the story, a few words at least.
+Alege cel mult 8 fotografii, câte 15 MB fiecare.|Choose 8 photographs at most, 15 MB each.
+Trimit…|Sending…
+Am primit, mulțumim. Verificăm și corectăm.|We have received it, thank you. We will check and correct it.
+Am primit, mulțumim. Îți scriem după ce verificăm.|We have received it, thank you. We will write to you once we have checked.
+Nu s-a putut trimite. Încearcă din nou peste câteva minute.|It could not be sent. Try again in a few minutes.
+Se deschide programul tău de email. Atașează fotografiile și apasă Trimite. Dacă nu s-a deschis nimic, folosește „Copiază textul”.|Your email program is opening. Attach the photographs and press Send. If nothing opened, use "Copy the text".
+Browserul nu a permis copierea. Folosește „Pregătește emailul”.|The browser did not allow copying. Use "Prepare the email".
+Telefonul nu a dat voie la busolă. Reîncarcă pagina și alege „Permite”.|The phone did not allow the compass. Reload the page and choose "Allow".
+Nu am acces la cameră. Permite accesul din setările browserului.|No access to the camera. Allow it in the browser settings.
+Harta|Map
+Casă tipică pentru cartier, pusă ca să se citească strada. Forma ei nu are o sursă, iar firma, dacă are una, este inventată.|A house typical of the district, placed so that the street reads as a street. Its form has no source, and its sign, if it has one, is invented.
+Casă tipică pentru cartier. Strada și cvartalul vin din harta din jurul anului 1970, parcela este presupusă. Firma, dacă are una, este inventată.|A house typical of the district. The street and block come from the map of around 1970, the plot is assumed. Its sign, if it has one, is invented.
+Casă de fundal, desenată schematic.|A background house, drawn schematically.
+Clădire care există și azi, după conturul din OpenStreetMap. Fațada este simplificată.|A building that still exists, from its OpenStreetMap outline. The façade is simplified.
+Clădire fără nume cunoscut|Building with no known name
+Conturul vine din planul cadastral din 1984. Fațada este presupusă, la fel și firma.|The outline comes from the 1984 cadastral plan. The façade is assumed, and so is the sign.
+Conturul vine dintr-un plan sau din clădirile de azi. Fațada este presupusă, la fel și firma.|The outline comes from a plan or from today's buildings. The façade is assumed, and so is the sign.
+Aceasta este o ipoteză, fără o sursă directă.|This is a hypothesis, with no direct source.
+Forma este luată din planșele de proiect.|The form is taken from the project drawings.
+Forma este luată din releveu sau din planșele de proiect.|The form is taken from the survey or the project drawings.
+Forma urmează fotografii sau clădirea de azi.|The form follows photographs or today's building.
+Locul este marcat după hartă și poate fi aproximativ.|The place is marked from a map and may be approximate.
+Azi: Biblioteca Națională|Today: the National Library
+Azi: Bulevardul Libertății|Today: Libertății Boulevard
+Azi: Bulevardul Unirii|Today: Unirii Boulevard
+Azi: Bulevardul Unirii, spre Piața Alba Iulia|Today: Unirii Boulevard, towards Alba Iulia Square
+Azi: Casa Academiei|Today: the Academy House
+Azi: Casa Poporului|Today: the House of the People
+Azi: Catedrala Națională|Today: the National Cathedral
+Azi: Magazinul Unirea|Today: the Unirea store
+Azi: Piața Constituției|Today: Constituției Square
+Ansamblul, dinspre Piața Unirii|The complex, from Unirii Square
+Intrarea principală a spitalului, 1903-1906|The hospital's main entrance, 1903-1906
+Rotonda de la intrare, după fotografie|The entrance rotunda, from a photograph
+Scara monumentală, după secțiunea originală|The grand staircase, from the original section
+Etajul întâi, spre scară|The first floor, towards the staircase
+Culoarul, după fotografia din 1931|The corridor, from the 1931 photograph
+Salon, dimensiuni deduse|A ward, dimensions inferred
+Sala de operații, după fotografie|The operating theatre, from a photograph
+Cartierul Uranus-Izvor, după harta din jurul anului 1970|The Uranus-Izvor district, from the map of around 1970
+Căuzași și Calea Văcărești, cu clădirile din planul cadastral din 1984|Căuzași and Calea Văcărești, with the buildings from the 1984 cadastral plan
+Calea Dudești, după planul cadastral din 1984|Calea Dudești, from the 1984 cadastral plan
+Theodor Speranția și Calea Vitan|Theodor Speranția and Calea Vitan
+Calea Moșilor, de la bulevardul Republicii spre Obor|Calea Moșilor, from Republicii Boulevard to Obor
+Hala Matache, Berzei, Buzești și Calea Griviței|Matache Hall, Berzei, Buzești and Calea Griviței
+Biserica Enei și strada ei, în 1976|Enei Church and its street, in 1976
+Mănăstirea Văcărești: biserica din mijlocul incintei, galeriile cu arcade, paraclisul în fund|Văcărești Monastery: the church in the middle, the arcaded galleries, the chapel at the far end
+Biserica Mănăstirii Cotroceni, în curtea palatului|Cotroceni Monastery church, in the palace courtyard
+Mănăstirea Pantelimon, pe insula ei|Pantelimon Monastery on its island
+Calea Călărașilor, la Hala Traian|Calea Călărașilor, at Traian Hall
+Calea Rahovei, între Chirigiu și Sebastian|Calea Rahovei, between Chirigiu and Sebastian
+Crângași, azi sub Lacul Morii|Crângași, now under Morii Lake
+Podul Grant vechi și liniile spre Gara de Nord|The old Grant Bridge and the tracks to Gara de Nord
+Străzile dintre Popa Nan și Piața Alba Iulia|The streets between Popa Nan and Alba Iulia Square
+Dealul Mitropoliei, cu catedrala și Palatul Camerei Deputaților|Mitropoliei Hill, with the cathedral and the Chamber of Deputies
+Calea Rahovei, bulevardul Coșbuc și Piața Regina Maria, cu Dealul Mitropoliei în dreapta|Calea Rahovei, Coșbuc Boulevard and Regina Maria Square, with Mitropoliei Hill on the right
+Arhivele Statului și mănăstirea Mihai Vodă, văzute dinspre parc, ca în vederea aeriană din 1927|The State Archives and Mihai Vodă monastery seen from the park, as in the 1927 aerial view
+Dâmbovița la Podul Izvor, sub dealul Mihai Vodă|The Dâmbovița at Izvor Bridge, below Mihai Vodă hill
+Rețeaua de străzi, după planul cadastral din 1984|The street network, from the 1984 cadastral plan
+Bucureștiul demolat, model 3D. În modul plimbare folosești săgețile.|Demolished Bucharest, 3D model. In walking mode, use the arrow keys.
+cartierul Uranus|the Uranus district
+Piața Unirii|Unirii Square
+Calea Văcărești și Căuzași|Calea Văcărești and Căuzași
+Calea Dudești și Theodor Speranția|Calea Dudești and Theodor Speranția
+Dealul Mitropoliei și Calea Rahovei|Mitropoliei Hill and Calea Rahovei
+Mănăstirea Văcărești|Văcărești Monastery
+Hanul lui Manuc|Manuc's Inn
+Magazinul Unirea, 1976|Unirea Department Store, 1976
+Biserica Sf. Anton, Curtea Veche|St Anthony Church, Old Court
+Casa Poporului|House of the People
+Biserica Sf. Ilie-Rahova, locul de dinainte de 1984|St Elijah Church, Rahova, where it stood before 1984

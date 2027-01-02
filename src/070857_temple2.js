@@ -6,7 +6,7 @@ const T2={ // ancadrament în arc: fereastră cu bordură, cheie și pervaz
   burlan(k,x,H){k.tube('zinc',[[x,H-.1,.4],[x,H-.7,.1],[x,.3,.1]],.055,6,6)},
   poarta(k,a,b,h){for(const y of [.25,h-.5])k.box('fier',a,b,y,y+.05,-.02,.02);for(let u=a+.06;u<b;u+=.13)k.box('fier',u-.011,u+.011,.12,h-.1+Math.sin((u-a)/(b-a)*Math.PI)*.18,-.011,.011);k.box('fier',(a+b)/2-.03,(a+b)/2+.03,.1,h,-.03,.03)}};
 const T2F=(t,F,W,D,y)=>{const c=F.map(W/2,0,-D/2);REPERE.push({t,c:0,p:[c[0],y,c[2]]});UOC.push([c[0],c[2],[[0,1],[W,1],[0,-D],[W,-D]].map(([x,z])=>{const q=F.map(x,0,z);return[q[0],q[2]]})])};
-function tamplarilor(){const F=SIN_K([-423.4,-12],Math.PI/2),W=10.4,D=13,H=8.3,A=12.2,m='galbenB',g='ornament',t='tablaN',C=[1.95,5.2,8.45];
+function tamplarilor(){const F=SIN_K([-436.1,-7.3],1.138),W=10.4,D=13,H=8.3,A=12.2,m='galbenB',g='ornament',t='tablaN',C=[1.95,5.2,8.45];
   const k=F.face(0,0,W,0),up=[{c:C[0],w:1.35,y0:5.05,ys:6.55,arch:1},{c:C[1]-.42,w:.62,y0:5.05,ys:6.75,arch:1},{c:C[1]+.42,w:.62,y0:5.05,ys:6.75,arch:1},{c:C[2],w:1.35,y0:5.05,ys:6.55,arch:1}],dn=C.map(c=>({c,w:1.35,y0:1.75,ys:3.25,arch:1}));
   k.wall(m,0,W,0,H,0,[...up,...dn],.4);for(const q of dn)T2.arc(k,q.c,q.w,q.y0,q.ys,{cheie:1});for(const q of [up[0],up[3]])T2.arc(k,q.c,q.w,q.y0,q.ys,{cheie:1});for(const q of [up[1],up[2]])T2.arc(k,q.c,q.w,q.y0,q.ys,{b:.1,perv:0});k.prof(g,[[0,0],[.1,.03],[.17,.11],[.17,.16],[0,.2]],C[1]-1,C[1]+1,0,4.85);
   // soclu înalt cu asize, lesene subțiri între travee, cornișă simplă

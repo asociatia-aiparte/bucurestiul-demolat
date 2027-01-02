@@ -115,9 +115,10 @@ Unele unelte folosesc și Google Chrome. Ce face fiecare scrie în [docs/GHID-DE
 | `src/` | modelul 3D: geometrie scrisă în cod, în metri |
 | `site/` | datele paginii: locuri, surse, materiale, hărți, imagini |
 | `nou/` | pagina: `index.html`, `app.js` (interfața), `viewer.js` (3D-ul), `config.js` |
+| `en/` | varianta în engleză: textele traduse, câte un rând, și `face.py`, care le pune în pagină; o traducere mai bună se scrie direct în fișierele `.txt` |
 | `bl/` | imaginile fotorealiste, cu Blender Cycles |
 | `date/`, `hm/` | date de intrare: altitudini, contururi din planuri |
-| `date/locuri.geojson` | cele 135 de locuri cu coordonate GPS: centrul și conturul clădirii (WGS84) |
+| `date/locuri.geojson` | cele 138 de locuri cu coordonate GPS: centrul și conturul clădirii (WGS84) |
 | `site/atlas/` | vederile desenate ale fiecărei zone, din nord, est, sud și vest (`atlas.cjs`) |
 | `istorii/` | istoria fiecărui loc, cu surse și imagini: fișe JSON, tabele CSV și baza de date SQLite; documentul de citit este [docs/ISTORII.md](docs/ISTORII.md). Pagina le citește din `site/istorii.js`, scris de `unelte/pagina_istorii.py` |
 | `docs/` | inventarul surselor, măsurătorile, deciziile, ghidul pentru developeri |
@@ -128,7 +129,7 @@ Unele unelte folosesc și Google Chrome. Ce face fiecare scrie în [docs/GHID-DE
 ## De citit înainte să modifici ceva
 
 1. [docs/GHID-DEVELOPERI.md](docs/GHID-DEVELOPERI.md): cum adaugi sau corectezi o clădire
-2. [docs/MASURATORI.md](docs/MASURATORI.md): sistemul de coordonate, georeferențierea, dimensiunile
+2. [docs/MASURATORI.md](docs/MASURATORI.md): sistemul de coordonate, georeferențierea, dimensiunile; verificarea după harta din 1927 este în [docs/POZITII_1927.md](docs/POZITII_1927.md)
 3. [docs/SURSE.md](docs/SURSE.md): de unde vine fiecare informație
 4. [docs/DECIZII.md](docs/DECIZII.md): ce s-a corectat și de ce
 5. [docs/DE-FACUT.md](docs/DE-FACUT.md): ce lipsește

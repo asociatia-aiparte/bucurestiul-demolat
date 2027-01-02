@@ -1,0 +1,118 @@
+{
+ "id": "spiridon-vechi",
+ "nume": "Biserica Sf. Spiridon Vechi",
+ "rezumat": "Biserică mică din Piața Operetei, zidită în 1747 cu sprijinul patriarhului Silvestru al Antiohiei, demolată în 1987 și refăcută în anii 1990.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Un act de la Șerban Cantacuzino pomenește aici, pe 9 martie 1680, o bisericuță de lemn. Cea de zid a fost terminată în 1747, cu banii domnitorului Constantin Mavrocordat. Lucrarea a fost urmărită de patriarhul Silvestru al Antiohiei, aflat atunci la București.",
+   "surse": [
+    "s1",
+    "s2",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "În jurul ei au fost case și un han, avariate de cutremurele din 1802 și 1838 și dărâmate în a doua jumătate a secolului XIX. După îndreptarea Dâmboviței, în jurul anului 1880, biserica a rămas pe malul drept. În 1929 era pe jumătate ruinată.",
+   "surse": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Pisania era scrisă în greacă și arabă. Coloanele pridvorului aveau baze cu flori, iar sub arce se păstra pictura veche. Trotuarul bisericii rămăsese ca o insulă între cele două sensuri ale străzii, între ștrandul „Ligheanul” și blocul Gioconda.",
+   "surse": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost dărâmată în 1987, pentru bulevardul Națiunile Unite. Coloanele, ancadramentele, pisania și icoanele au fost duse la Cernica. Biserica de azi a fost refăcută pe același loc în anii 1990.",
+   "surse": [
+    "s1",
+    "s2",
+    "s4"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1747",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Constantin Mavrocordat, prin stăruința patriarhului Silvestru al Antiohiei",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Apolodor nr. 2, apoi strada Operetei nr. 1",
+  "an_demolare": "1987",
+  "azi_pe_loc": "Biserica refăcută în anii 1990"
+ },
+ "contradictii": [
+  "Data demolării diferă: noaptea de 13 spre 14 iunie 1987 sau 27 august 1987.",
+  "Pentru dărâmarea vechiului han sursele dau 1862 sau 1868."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Biserica Sfântul Spiridon Vechi din București",
+   "autor": "Wikipedia",
+   "an": "",
+   "url": "https://ro.wikipedia.org/wiki/Biserica_Sf%C3%A2ntul_Spiridon_Vechi_din_Bucure%C8%99ti",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Biserica Sf. Spiridon Vechi de atunci",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2016",
+   "url": "https://bucurestiivechisinoi.ro/2016/12/biserica-sf-spiridon-vechi-de-atunci/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Biserica Sf. Spiridon Vechi",
+   "autor": "Once upon a time in Bucharest",
+   "an": "2017",
+   "url": "http://ouatib.blogspot.com/2017/05/biserica-sf-spiridon-vechi.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "Biserica Sfântul Spiridon Vechi",
+   "autor": "CrestinOrtodox.ro",
+   "an": "",
+   "url": "https://www.crestinortodox.ro/biserici-manastiri/biserica-sfantul-spiridon-vechi-87614.html",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "http://ouatib.blogspot.com/2017/05/biserica-sf-spiridon-vechi.html",
+   "descriere": "Fațada, pridvorul și latura dinspre stradă",
+   "autor": "mai mulți autori",
+   "an": "1957-1974",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 4,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}

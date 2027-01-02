@@ -1,0 +1,240 @@
+7d4147|Demolished Bucharest
+03efcc|Areas
+e47308|Map
+d4d4cc|Tours
+acc09a|The story
+add8aa|About
+ade855|Write to us
+3a4690|Enter 3D
+53d3d5|A 3D reconstruction of the city razed under Ceaușescu: Brâncovenesc Hospital, the State Archives, the Unirii market hall and thousands of houses, rebuilt from old plans and photographs.
+f21c84|Start the 3D tour
+ee5904|Choose an area
+185f91|Search for a street, a building or an area
+f0cc61|Demolished and reconstructed
+a3b254|Old postcard
+03fea4|Reconstructed
+761645|Brâncovenesc Hospital
+884842|A charity hospital founded by Safta Brâncoveanu, opened in 1838, extended and rebuilt until 1906. It filled the corner between the Palace of Justice and Unirii Square. It was demolished in 1984. In the model you can go inside too: the rotunda, the staircase and the wards.
+7adb8c|In photographs from 1901-1904 the mansard had tall windows with pediments. We reconstruct its later form, lower and with round windows. It appears on interwar postcards and in the 1961 survey, and lasted until the demolition.
+5cda4a|The postcard: Neoclassicism Enthusiast collection, public domain
+d06924|History of the building
+88fbb8|State Archives
+97e898|They filled the wings of Mihai Vodă monastery, on the hill by the Dâmbovița. They were demolished and the hill was levelled.
+3a1a51|Photograph: Cristian Zaharia, public domain
+7d6e94|Unirii Market Hall
+14846e|An iron hall, completed in 1872. It was dismantled in 1986.
+6626f2|Photograph: unknown author, public domain
+0bf288|around 1900
+ff69cd|The Arsenal
+159941|The battlemented gate of the army Arsenal, on Spirii Hill. The complex disappeared in the 1980s.
+57980e|Photograph: Neoclassicism Enthusiast collection, CC BY-SA 4.0
+505741|around 1930
+b69d80|Romanescu School
+631689|It stood on the corner of Uranus and Mihai Vodă streets. It disappeared in the demolitions for the House of the People.
+502637|Enei Church
+c16337|Built in 1720-1724, near the University. It had come through the earthquake with light damage. It was demolished in April 1977.
+572abd|Photograph: Radu Ștefănescu, public domain
+a64804|Văcărești Monastery
+3e465a|Built in 1716-1724. The church was demolished in December 1986, while the complex was being restored.
+750260|undated
+2c5d5a|Great Spanish Temple
+155a09|The largest synagogue of Bucharest's Spanish Jews, on Negru Vodă Street. It was wrecked and burned in January 1941, and what was left was demolished in the second half of the 1980s.
+a3f129|Photograph: Mireille Marseille collection, CC0
+02a53a|old photograph
+603dd7|Malbim Synagogue
+2ee64b|On Bravilor Street, in Căuzași, named after Rabbi Malbim. It was demolished in 1987 for Unirii Boulevard.
+05740e|Walk its streets
+22c934|Go down to pavement level and walk around the city, on your phone or computer. Follow a guided tour or go wherever you like.
+44cacf|Walk around the city
+e3a493|View from above
+814af7|Guided tours
+82ee53|Main areas
+ba296f|Each area has its own page, with the history of the place, the reconstructed buildings and pictures.
+d21501|The other areas
+d7a981|Map of lost places
+17dde9|The city around 1984, drawn from the 3D model. Tap a point to see what stood there.
+7e8141|Demolished
+bbfa76|Moved
+56c766|Still exists
+0920e3|What stood near you
+36b7b0|Say where you are and see which buildings stood here, how far away and in which direction.
+a9c6c9|Use my location
+e4bbb5|When you are in the area, open the 3D view and press "Camera": the old city appears over what your phone sees.
+a0874a|Or choose a present-day landmark
+b0ac24|You can also tap the place on the map. On this page the browser gives no access to GPS, so you choose the point yourself.
+26f287|See in 3D what stood here
+b01f33|Choose a route and go from place to place through the 3D model. At each stop you can look around and walk as far as you like, then move on.
+9f86ff|And before that: Bucharest 1900
+cb4a84|Before the Dâmbovița was covered with concrete, in 1934-1935, the river ran in the open through Unirii Square. This layer shows the bridges, the vegetable market, the carriages, the horse tram and people in period dress.
+5f25e8|The river bed, the bridges and the blocks are read from the 1911 plan, the market from period photographs. Houses without a photograph are inferred. The large hospital wing dates from 1906, so the layer shows the years 1895-1911 and no single year. The surrounding districts stay as in 1984.
+8ae529|Start the 1900 tour
+e306b7|Walk freely in 1900
+74a428|A city wiped off the map in seven years
+e98d4f|After the earthquake of 1977, Nicolae Ceaușescu decided to build a new centre: a gigantic building on Spirii Hill and a straight boulevard running beyond Unirii Square.
+b1b474|In the way were hills, a river, three-hundred-year-old churches, a hospital, a stadium and thousands of houses. Some buildings were put on rails and hidden behind apartment blocks. The others disappeared.
+f2fbc0|If you walk along Unirii Boulevard today, you are walking over streets that had names. You will find them here, each in its place.
+1dfc07|Demolition begins in Uranus, on Lăzureanu Street.
+f6324d|Schitul Maicilor is moved 245 metres on rails. Its cells are demolished.
+c5cace|The churches Alba-Postăvari, Spirea Veche and Izvorul Tămăduirii fall. Demolition of Brâncovenesc Hospital begins.
+9e36aa|Mihai Vodă church comes down the hill on rails. In Căuzași and Văcărești 66 hectares are razed, in Dudești 110.
+288492|The Unirii market hall and Jitnița church disappear. New St John is pushed behind an apartment block.
+ffc916|In June, Olteni and St Friday are demolished. In the autumn the last houses on Calea Dudești fall, along with the churches Bradu Staicu and Holy Trinity.
+57f3a3|Then and now
+e8e2a8|In red, the House of the People. In blue, the boulevards and blocks put up after the demolitions, over the lost streets. In 3D you switch the overlay on under "Layers".
+ff5c02|About the project
+4f2f0d|In the 1980s whole areas of central Bucharest were demolished for the House of the People and the new Civic Centre. Hospitals, churches, synagogues, shops and streets full of houses disappeared. Many now survive only in photographs, plans and memories.
+39513b|"Demolished Bucharest" puts them back, in 3D. You can walk the lost streets, see what stood where you are now and read the history of each building.
+961fbc|The project is made by the team at {1}AI Parte{/}, a non-profit association. It is free and open: anyone can use it, check it and add to it.
+293e25|What you will find here
+bc0020|138 reconstructed places in 20 areas. Each has a card with its history, old photographs, sources and its position on today's map. A separate layer shows Unirii Square around 1900.
+ab28aa|How we work
+4e7285|We start from old plans, surveys and dated photographs. We draw the building, set it next to the photograph and count floors, windows and entrances. Where evidence is missing, we say the form is assumed.
+0e9374|What it is made with
+6c4b5a|The model is written in code, in metres. It runs straight in the browser, on phone and computer, with nothing to install.
+0ba695|How you can help
+b06ced|Send us a family photograph, a memory or a mistake you have spotted. Write to us from the {1}Write to us{/} page or at {2}contact@aiparte.ro{/}.
+14a5de|The project on GitHub
+b467f8|GitHub is a site where projects are kept in the open, with every change made to them. There you will find everything behind this page: the 3D model, the building cards, the list of sources and the corrections made so far.
+05e8ab|You do not need an account to look around. With a free account you can report a mistake or take on a building.
+9c48ae|Open the project on GitHub
+326a1f|Building histories
+c665ed|All the cards in one document, with sources, in Romanian. You can also download them as tables or as a database.
+2dac90|Task list
+d84847|The buildings that still need research, a better photograph or modelling.
+409f5c|How to contribute
+02ca3b|What you can do with a photograph, with time for research or with a little code.
+1eadcf|Run it yourself
+81557b|All the steps to have the page on your own computer and change it.
+f96842|The code is under the MIT licence. The model, the rendered images and the texts are under CC BY-SA 4.0: you can use them if you credit the source. Each old photograph has its own author and licence, given on its card.
+ed4f62|How faithful the model is
+591fc7|Surveys and drawings
+fd01b5|The pavilion's façade on the square, the side with the staircase, its internal layout, its ornaments and roofs. The hospital staircase follows a section published at a small size, so its details are approximate.
+400a97|Photographs
+b3d6b8|The façades of the large hospital, the rotunda inside and out, the corridor, the operating theatre, the church, the Palace of Justice and the blocks in Operetei Square. The Unirii hall follows old photographs of Ghica Hall, its name on the 1911 plan. New St John, Bărăția, New St George, the front of 1848 Boulevard, the Institute of Forensic Medicine, St Friday, Olteni, the Uranus churches and six houses there also follow photographs. So do Mihai Vodă church, the State Archives, Romanescu School, the Alexandria Barracks, the Firemen's Monument, Manuc's Inn, the tower and church at Antim, Malbim Synagogue, Pharmacy No. 38, the Operetta, Old St Spyridon, Holy Apostles, the Patriarchal Cathedral, the Chamber of Deputies, the Synod palace, Bragadiru Palace and the Langhaus House, with estimated dimensions. The Dacia 1310 cars and V54 trams are modelled from photographs too.
+2dac08|Inferred
+ea8a33|The courtyard façades, the wards, the fence, the asylum and the small buildings, with footprints from the 1984 plan. Also the façades of the houses in Căuzași and Văcărești, whose outlines and number of floors come from the 1984 plan, and the houses between Unirii Square and St George: surviving ones have OpenStreetMap outlines, with assumed façades. The same goes for the south of Calea Rahovei and the right bank. In Uranus the streets and blocks come from a map of around 1970, and the houses are characteristic types set by us on assumed plots. House and shop labels show the approximate place. <b>The signs on houses without a photograph are invented</b>: they name ordinary kinds of shop, such as "Alimentara" (grocery) or "Croitorie" (tailor), and do not claim that such a shop was there. Signs on buildings with a card come from photographs. Fences, gates, flower beds and sheds in the yards are inferred too.
+98cec8|Hypothesis
+c77138|The use of the inscribed arch as a carriageway: the 1961 plan already shows it closed. The staircase lamps. Coats of arms and painted motifs are simplified drawings; the faces of the busts and the courthouse statues are interpreted. The relief of Uranus and Mitropoliei hills comes from the contour lines of the 1911 plan, read by eye, so slopes may be a metre or two out. Mihai Vodă church is placed from the 1911 plan, about 220 m in a straight line from where it is now; sources give 289 m for the journey on rails. The Bragadiru chimney, the side façades of the palaces and the tower of the patriarchal residence are assumed. The cross-section of the river bed is inferred. East of Unirii Square the ground rises by up to 7 metres, from the European EU-DEM model with today's buildings taken out; the real slope was steeper. The number of bays of the market hall and its side façades are approximate.
+70fe53|The other houses around have approximate footprints and positions from the plan, and schematic façades. Those on the horizon only fill the background. Dimensions come from graphic scales and may be a few per cent out. Coordinates are calculated from the position in the model, and each card says how far out they may be.
+26b3e9|What is still missing
+4c172f|The demolitions were larger than the area rebuilt so far. Missing, among others, are part of Berceni, Pantelimon and Colentina, and the ends of the streets here.
+54a679|Many unnamed houses are filled in with ordinary types. If you have a photograph or an address, the building can be given its true form.
+1c0bbd|Sources
+dba59a|For the 1900 layer: the {1}1911 plan{/}, the photographs of Bibescu Vodă Square on the square's card, the {2}history of the slab over the Dâmbovița{/}, the {3}horse tram{/} and {4}its withdrawal in 1929{/}.
+8eabec|Some articles credit the hospital to the architect Cristofi Cerchez. Research in the archive of the Foundations points to the engineer Cesare Fantoli, the version followed here.
+52f773|The large images on the page are renders of the model with physically calculated light. The sun is placed so that the façade is visible, and not for a particular hour. People and cars are generic figures.
+e1cb89|Each building's card has the 1911 plan, the free photographs we worked from and links to articles.
+fcf665|{1}UAUIM survey archive{/}: the 1961 survey, eight sheets
+1f2583|{1}The Brâncoveanu Foundations, a research project{/}: the drawings of 1903-1906, photographs
+9a0a90|{1}Brâncovenesc Hospital, a monograph, Editura Basilica{/}: the rotunda, the corridor, the operating theatre
+9b735c|{1}Idei Urbane, Andrei Popescu{/}: the 1911 and 1984 plans, the first digital reconstruction of the complex
+3fe5a6|{1}Revista Construcțiilor{/}: the reinforced concrete floors
+8b6054|{1}Bucureștii Vechi și Noi{/}: Unirii Square and {2}Operetei Square{/}
+3ba005|Bucureștii Vechi și Noi: {1}Unirii Square, its streets and the 1959 panorama{/}, {2}the market halls and the boulevard{/}, {3}Sf. Gheorghe Square{/}
+9357a6|Uranus: {1}a tour of the horizon, with the 1969 map{/}, {2}Unknown Bucharest, maps and churches{/}
+d3dc7e|Mihai Vodă: {1}the 1927 aerial view and photographs{/}, {2}the north side in 1984{/}, {3}plan and building phases{/}, {4}measurements of the move{/}
+a66afc|Căuzași and Văcărești: {1}the 1984 cadastral plan and photographs from 1985{/}, {2}buildings on the route of Unirii Boulevard{/}, {3}St Friday{/}
+2c991e|{1}Once upon a time in Bucharest{/}: La Vulturul de Mare cu Peștele în Ghiare
+5b47b0|Wikipedia: {1}Biserica Sf. Ioan Piață{/}
+07a994|Wikipedia and Wikimedia Commons: photographs of the {1}Palace of Justice{/} and the {2}Dacia 1310{/}
+a356bc|{1}OpenStreetMap{/}: footprints of buildings that still exist, from Națiunilor Unite Square to St George, and today's buildings in the overlay
+c7592a|The moves: {1}Basilica.ro, Schitul Maicilor{/}, {2}Marius Comper, the churches of Bucharest{/}
+b6097e|{1}TVR Info{/}: the Monument to the Hero Firemen and its move
+6039b4|Bucureștii Vechi și Noi: {1}a look back at the redevelopment{/}, the areas demolished in 1985
+98145b|Calea Dudești: {1}nostalgia for a lost district{/}, {2}the pharmacies{/}, {3}Avram Goldfaden Street{/}
+3a9314|Vitan and {1}Theodor Speranția{/}: {2}former buildings on the route of Unirii Boulevard{/}
+65d204|Simply Bucharest: {1}the Căuzași area in 1985, with the 1984 plan{/}
+7c6d40|The period photographs used
+452aae|They all come from Wikimedia Commons and can be reused, with the author and licence given under each. We cropped and reduced them.
+36c744|Did you live here, or have you spotted a mistake?
+cfbe46|Send a memory or a family photograph. If it shows a house, a shop or a street, we can rebuild it in the model.
+4425f8|If a building does not look as it really did, stands in the wrong place or has the wrong name, tell us. A photograph, a link or an address helps a lot.
+437c4a|The project is open. The {1}history of each place, with sources{/}, and the {2}guide for contributors{/} are on GitHub, in Romanian.
+b442de|Nothing appears on the page automatically. We read every message, compare it with the plans and write to you before publishing.
+317793|What would you like to send us
+1c41c8|Your name
+631a1c|Your email
+3935f3|Another place, I will describe it below
+b7dc13|What is wrong
+8b8dec|You attach the photographs to the email once it opens.
+595ba3|How your name appears
+7a0632|The photographs are mine or my family's and I have the right to send them. If living people appear in them, they agree.
+4372b3|I agree that the text and photographs may be published on this page after checking. I can ask for them to be removed at any time. My email is used only to reply to me.
+d20a38|Prepare the email
+eff43c|Copy the text
+8dbe9b|The 3D model is large
+da8357|The browser builds a whole area of the city on the spot. The times below are estimated for your device. While it is open, the model uses memory, processor and battery.
+9a6ee6|Fast
+242061|Less detail in the distance. Right for phones and ordinary laptops.
+da95a6|Detailed
+038bd0|Fine shadows and all the ornaments. Needs a computer with a good graphics card.
+fd0834|Stay with the story
+ba9dae|You can change this at any time under "Layers".
+001d1b|Building the city
+2d6c4b|Back to the story
+6539b9|Around 1900
+016745|Drag to look around. Walk with W A S D or the arrow keys, Shift to run.<br>Click a building to find out what it is, or the street to go there.
+082025|Walk with the stick on the left, drag to look around.<br>Tap a building to find out what it is.
+45b72a|Back
+74e505|Next
+32aedd|Places
+c727a0|Layers
+939917|Building names
+49187f|Street names, on the ground
+7fa34c|Sunset light
+045690|Night
+066d24|Today's city, overlaid
+0ee71b|Bucharest 1900, in Unirii Square
+52b0f7|Unirii Square before 1960 (assumed)
+62aa5b|How certain the form is
+d8b248|Detailed graphics (slower)
+7e9a29|<i style="background:#2f7f9a"></i>survey or project drawing
+55ed40|<i style="background:#5fa07c"></i>photographs or today's building
+3de56f|<i style="background:#d9b08c"></i>inferred
+859427|<i style="background:#b0472f"></i>hypothesis
+23cdec|<i style="background:#c9c9c4"></i>schematic background
+ddf46e|Houses without a card are assumed, and the signs on them are invented.
+c35c5b|If it does not line up, drag on the image to turn the old city.
+46878f|Stop the camera
+2d9d5f|Walk
+0c39f9|From above
+4da9c9|Camera
+f87b84|Tap the map to go there
+51f3d3|Close
+7c19a7|Contents
+64bd53|Brâncovenesc Hospital and Unirii Square from above, 3D reconstruction
+d24deb|Uranus, Unirii Market Hall, Strada Sfinții Apostoli
+f2f7af|Brâncovenesc Hospital on an early 20th-century postcard
+ed0838|Brâncovenesc Hospital, 3D reconstruction
+22b7fd|The wings of the State Archives among the rubble in 1986
+32dc35|State Archives, 3D reconstruction
+c24a3f|The Unirii market hall, then called Ghica Hall, 1916-1918
+0bfa3e|Unirii Market Hall, 3D reconstruction
+8f5f33|The Arsenal barracks, postcard from around 1900
+96baf8|The Arsenal, 3D reconstruction
+02fa96|Romanescu School, around 1930
+63a1f5|Romanescu School, 3D reconstruction
+8e62e3|Enei Church being demolished with military vehicles in 1977
+319a0b|Enei Church, 3D reconstruction
+506689|The ruins of Văcărești Monastery, January 1987
+46af8d|Văcărești Monastery, 3D reconstruction
+36f04c|Great Spanish Temple, the façade with its two towers
+f2074f|Great Spanish Temple, 3D reconstruction
+d1a7fa|Malbim Synagogue, on Bravilor Street
+f3355b|Malbim Synagogue, 3D reconstruction
+55efc8|The domed building on Calea Dudești seen from the street, 3D reconstruction
+3adbda|The Stone Bridge over the Dâmbovița with carriages, around 1900, 3D reconstruction
+cccc1d|The Bibescu Vodă vegetable market, with stalls and umbrellas
+142e76|A horse tram next to the Unirii market hall
+498332|The open Dâmbovița, seen from above
+b5c56e|Today's city laid over Uranus
+2e3e48|for example, around 1975
+255d22|Building card
+beb458|3D model
+8abf64|Open the large map
+912541|Zoom in
+f4ba9b|Zoom out
+7ad569|Guided tour
+e2a78a|Stop the tour
+f632e0|Transparency of the old city
+f388db|Mode

@@ -1,0 +1,83 @@
+{
+ "id": "azil",
+ "nume": "Azilul de Noapte",
+ "rezumat": "Primul adăpost de noapte al orașului, înființat în 1889 de primarul Pache Protopopescu, pe malul Dâmboviței.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "A fost înființat în 1889 de primarul Pache Protopopescu.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Împreună cu Ospătăria, cantina săracilor, a oferit adăpost, hrană caldă și baie timp de circa 60 de ani. Din 1909 aici a avut sediul și Biroul de asistență prin muncă.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Harta din 1927 arată tot grupul: azilul, Ospătăria Comunală spre râu, Băile Mitrașewski cu bazinul lor și școala comunală, la capătul dinspre biserica Sf. Apostoli. Strada din față purta numele azilului.",
+   "surse": [
+    "p27"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "Azilul a fost desființat după război. Nu am găsit anul în care a fost dărâmată clădirea.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1889",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Primăria Bucureștiului, primar Pache Protopopescu",
+  "proprietar_interbelic": "",
+  "adresa": "Strada Azilul de Noapte, lângă Splai",
+  "an_demolare": "",
+  "azi_pe_loc": "Blocurile de lângă Piața Națiunilor Unite"
+ },
+ "contradictii": [
+  "HotNews scrie că pe locul azilului s-a ridicat blocul Gioconda. Pe harta din 1927 azilul stă cu circa o sută de metri mai la vest."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Azilul de Noapte, templul sărăciei de pe cheiul Dâmboviței",
+   "autor": "HotNews, B365",
+   "an": "2026",
+   "url": "https://hotnews.ro/azilul-de-noapte-templul-saraciei-de-pe-cheiul-dambovitei-opera-primarului-pache-protopopescu-povestea-fara-sfarsit-a-sarmanilor-bucurestiului-2441361",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Activitatea Biroului de asistență prin muncă",
+   "autor": "Cotidianul",
+   "an": "",
+   "url": "https://www.cotidianul.ro/activitatea-biroului-de-asistenta-prin-munca",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [],
+ "verificare": {
+  "imagini_comparate": 0,
+  "concluzie": "fără fotografie",
+  "diferente": []
+ }
+}

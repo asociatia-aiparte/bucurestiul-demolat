@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-135 de locuri, 398 de trimiteri la surse și 276 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+138 de locuri, 408 de trimiteri la surse și 278 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -355,6 +355,76 @@ Sala Tirului din Piața Senatului, devenită teatru în anii 1920 și sediu al O
 
 - [Corpul de colț, cu literele OPERETA](https://www.huhurez.com/2019/10/poze-vechi-piata-senatului-natiunile.html), autor necunoscut, anii 1960
 - [Sala de gimnastică, bazinul și fațada dinspre Dâmbovița](https://bucurestiivechisinoi.ro/2018/08/societatea-centrala-romana-de-arme-gimnastica-si-dare-la-semn-tirul-din-piata-senatului/), autor necunoscut
+
+</details>
+
+
+### Biserica Sf. Spiridon Vechi
+
+Biserică mică din Piața Operetei, zidită în 1747 cu sprijinul patriarhului Silvestru al Antiohiei, demolată în 1987 și refăcută în anii 1990.
+
+- **Construit:** 1747
+- **Ctitor sau comanditar:** Constantin Mavrocordat, prin stăruința patriarhului Silvestru al Antiohiei
+- **Adresă:** Strada Apolodor nr. 2, apoi strada Operetei nr. 1
+- **Demolat:** 1987
+- **Azi pe loc:** Biserica refăcută în anii 1990
+
+**Construcția.** Un act de la Șerban Cantacuzino pomenește aici, pe 9 martie 1680, o bisericuță de lemn. Cea de zid a fost terminată în 1747, cu banii domnitorului Constantin Mavrocordat. Lucrarea a fost urmărită de patriarhul Silvestru al Antiohiei, aflat atunci la București. <sup>s1, s2, s4</sup>
+
+**Evoluția.** În jurul ei au fost case și un han, avariate de cutremurele din 1802 și 1838 și dărâmate în a doua jumătate a secolului XIX. După îndreptarea Dâmboviței, în jurul anului 1880, biserica a rămas pe malul drept. În 1929 era pe jumătate ruinată. <sup>s1, s2, s3</sup>
+
+**Povești.** Pisania era scrisă în greacă și arabă. Coloanele pridvorului aveau baze cu flori, iar sub arce se păstra pictura veche. Trotuarul bisericii rămăsese ca o insulă între cele două sensuri ale străzii, între ștrandul „Ligheanul” și blocul Gioconda. <sup>s2, s3</sup>
+
+**Demolarea.** A fost dărâmată în 1987, pentru bulevardul Națiunile Unite. Coloanele, ancadramentele, pisania și icoanele au fost duse la Cernica. Biserica de azi a fost refăcută pe același loc în anii 1990. <sup>s1, s2, s4</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Data demolării diferă: noaptea de 13 spre 14 iunie 1987 sau 27 august 1987.
+- Pentru dărâmarea vechiului han sursele dau 1862 sau 1868.
+
+<details><summary>Surse</summary>
+
+- `s1` [Biserica Sfântul Spiridon Vechi din București](https://ro.wikipedia.org/wiki/Biserica_Sf%C3%A2ntul_Spiridon_Vechi_din_Bucure%C8%99ti), Wikipedia
+- `s2` [Biserica Sf. Spiridon Vechi de atunci](https://bucurestiivechisinoi.ro/2016/12/biserica-sf-spiridon-vechi-de-atunci/), Bucureștii Vechi și Noi, 2016
+- `s3` [Biserica Sf. Spiridon Vechi](http://ouatib.blogspot.com/2017/05/biserica-sf-spiridon-vechi.html), Once upon a time in Bucharest, 2017
+- `s4` [Biserica Sfântul Spiridon Vechi](https://www.crestinortodox.ro/biserici-manastiri/biserica-sfantul-spiridon-vechi-87614.html), CrestinOrtodox.ro
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Fațada, pridvorul și latura dinspre stradă](http://ouatib.blogspot.com/2017/05/biserica-sf-spiridon-vechi.html), mai mulți autori, 1957-1974
+
+</details>
+
+
+### Azilul de Noapte
+
+Primul adăpost de noapte al orașului, înființat în 1889 de primarul Pache Protopopescu, pe malul Dâmboviței.
+
+- **Construit:** 1889
+- **Ctitor sau comanditar:** Primăria Bucureștiului, primar Pache Protopopescu
+- **Adresă:** Strada Azilul de Noapte, lângă Splai
+- **Azi pe loc:** Blocurile de lângă Piața Națiunilor Unite
+
+**Construcția.** A fost înființat în 1889 de primarul Pache Protopopescu. <sup>s1</sup>
+
+**Evoluția.** Împreună cu Ospătăria, cantina săracilor, a oferit adăpost, hrană caldă și baie timp de circa 60 de ani. Din 1909 aici a avut sediul și Biroul de asistență prin muncă. <sup>s1, s2</sup>
+
+**Povești.** Harta din 1927 arată tot grupul: azilul, Ospătăria Comunală spre râu, Băile Mitrașewski cu bazinul lor și școala comunală, la capătul dinspre biserica Sf. Apostoli. Strada din față purta numele azilului. <sup>p27</sup>
+
+**Demolarea.** Azilul a fost desființat după război. Nu am găsit anul în care a fost dărâmată clădirea. <sup>s1</sup>
+
+**Unde sursele nu se potrivesc**
+
+- HotNews scrie că pe locul azilului s-a ridicat blocul Gioconda. Pe harta din 1927 azilul stă cu circa o sută de metri mai la vest.
+
+<details><summary>Surse</summary>
+
+- `s1` [Azilul de Noapte, templul sărăciei de pe cheiul Dâmboviței](https://hotnews.ro/azilul-de-noapte-templul-saraciei-de-pe-cheiul-dambovitei-opera-primarului-pache-protopopescu-povestea-fara-sfarsit-a-sarmanilor-bucurestiului-2441361), HotNews, B365, 2026
+- `s2` [Activitatea Biroului de asistență prin muncă](https://www.cotidianul.ro/activitatea-biroului-de-asistenta-prin-munca), Cotidianul
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
 
 </details>
 
@@ -1516,6 +1586,40 @@ Ctitoria din 1713-1715 a mitropolitului Antim Ivireanul, lângă Dealul Mitropol
 
 - [Turnul de intrare cu turnulețele laterale](https://commons.wikimedia.org/wiki/File:RO_B_Antim_monastery_belfry.jpg), Andrei Stroe, 2011, CC BY-SA 3.0 ro
 - [Biserica în 1867](https://commons.wikimedia.org/wiki/File:Carol_Popp_de_Szathmari_-_Biserica_Antim_din_Bucuresci.jpg), Carol Szathmari, 1867, domeniu public
+
+</details>
+
+
+### Biserica Sf. Apostoli
+
+Biserică din prima jumătate a secolului XVII, cu pridvor și clopotniță din 1715, rămasă pe loc în spatele blocurilor.
+
+- **Construit:** secolul XVII, pridvor și clopotniță din 1715
+- **Ctitor sau comanditar:** Matei Basarab; Ștefan Cantacuzino
+- **Adresă:** Strada Sfinții Apostoli nr. 33A
+
+**Construcția.** Prima biserică era de lemn, din a doua jumătate a secolului XVI, și ținea de o mănăstire închinată la Târnovo. Cea de piatră a fost ridicată de Matei Basarab. În 1715, Ștefan Cantacuzino a adăugat clopotnița, pridvorul și ușa cu ancadrament sculptat. <sup>s1</sup>
+
+**Evoluția.** Cutremurele din 1802 și 1838 i-au distrus turlele de zid, înlocuite cu una de lemn. La restaurarea din 1936 au fost refăcute din zidărie. Hanul și chiliile din jur au fost dărâmate în anii 1870. <sup>s1</sup>
+
+**Povești.** Pisania e înconjurată de portretele ctitorilor: Basarab, Cantacuzino și soțiile lor. Peste ușă se văd stema țării și vulturul cu două capete al Cantacuzinilor. Casa parohială din 1927 a fost proiectată de Cristofi Cerchez. <sup>s1</sup>
+
+**Demolarea.** Nu a fost demolată. Străzile din jurul ei au dispărut aproape toate, iar blocurile din anii 1980 o ascund dinspre râu. <sup>s1</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Unele surse dau pentru biserica de piatră anul 1636, altele doar domnia lui Matei Basarab, 1632-1654.
+
+<details><summary>Surse</summary>
+
+- `s1` [Church of the Holy Apostles, Bucharest](https://en.wikipedia.org/wiki/Church_of_the_Holy_Apostles,_Bucharest), Wikipedia
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Fațada, latura de sud și turlele](https://commons.wikimedia.org/wiki/Category:Apostles_Peter_and_Paul_Church,_Bucharest), Wikimedia Commons, 2010-2020, CC BY-SA
 
 </details>
 
