@@ -1,0 +1,42 @@
+# Randează imaginile dintr-o listă de cadre (bl/*.json), pe mai multe mașini deodată. Se pornește de mână, din Actions.
+name: Randează imagini
+on:
+  workflow_dispatch:
+    inputs:
+      lista: {description: 'Lista de cadre', default: 'bl/poze.json'}
+      parti: {description: 'Câte mașini (1-20)', default: '20'}
+      marime: {description: 'Lățime înălțime eșantioane', default: '1600 900 40'}
+      optiuni: {description: 'Opțiuni, de exemplu --rapid sau --doar id1,id2', default: '--rapid'}
+permissions:
+  contents: read
+jobs:
+  parti:
+    runs-on: ubuntu-latest
+    outputs: {p: '${{ steps.p.outputs.p }}'}
+    steps:
+      - id: p
+        env: {N: '${{ inputs.parti }}'}
+        run: python3 -c "import os;n=max(1,min(20,int(os.environ['N'])));print('p='+str(list(range(n))))" >> "$GITHUB_OUTPUT"
+  randeaza:
+    needs: parti
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: {i: '${{ fromJSON(needs.parti.outputs.p) }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - name: Uneltele
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxkbcommon0 libxi6 libxxf86vm1 libxfixes3 libsm6 libgl1 libegl1 > /dev/null
+          pip install -q bpy numpy scipy
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm ci --silent --ignore-scripts || npm i --silent --ignore-scripts
+          npm run build
+      - name: Randarea
+        env: {LISTA: '${{ inputs.lista }}', N: '${{ inputs.parti }}', M: '${{ inputs.marime }}', O: '${{ inputs.optiuni }}', I: '${{ matrix.i }}'}
+        run: python3 unelte/randeaza.py "$LISTA" iesire $M --parte "$I/$N" $O
+      - uses: actions/upload-artifact@v4
+        with: {name: 'imagini-${{ matrix.i }}', path: iesire, retention-days: 3}

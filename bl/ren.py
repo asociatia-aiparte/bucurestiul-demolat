@@ -2,8 +2,8 @@
 import bpy,json,sys,numpy as np,math,os,time
 from mathutils import Vector
 SC,CAMF,OUT=sys.argv[1:4];W,H,SPP=[int(v) for v in (sys.argv[4:7] or (1600,900,64))]
-HQ=os.environ.get('HQ')
-if W<1300 and not HQ:SPP=min(SPP,12)
+HQ=os.environ.get('HQ');FIN_=HQ or os.environ.get('FIN')
+if W<1300 and not FIN_:SPP=min(SPP,12)
 J=json.load(open(SC+'.json'));LK=json.load(open('bl/look.json'));B=np.memmap(SC+'.bin',dtype=np.uint8,mode='r');C=json.load(open(CAMF)) if os.path.exists(CAMF) else json.loads(CAMF)
 bpy.ops.wm.read_factory_settings(use_empty=True);sc=bpy.context.scene
 arr=lambda q,t:np.frombuffer(B[q[0]:q[0]+q[1]*4].tobytes(),dtype=t)
@@ -14,7 +14,7 @@ IMG={}
 def img(n):
     if n not in IMG:IMG[n]=bpy.data.images.load(os.path.abspath(f'bl/tex/{n}.png'))
     return IMG[n]
-PL=set('piatra ornament buciard bosaj soclu tencSp tencC tencuiala socluSp stG stAlb alb casa1 casa2 casa3 casa4 casa5 casa6 piatraJ piatraA ornJ casaG casaH blocG streasina zugraveala carB carG caramida biserica pridvor bordura gradena alba'.split())
+PL=set('piatra beton ornament buciard bosaj soclu tencSp tencC tencuiala socluSp stG stAlb alb casa1 casa2 casa3 casa4 casa5 casa6 piatraJ piatraA ornJ casaG casaH blocG streasina zugraveala carB carG caramida biserica pridvor bordura gradena alba'.split())
 FIN=set('frunze ace'.split());STICLA=set('geam geamT geamA geamTr geamOp cadran'.split())
 def material(m,semn=None):
     M=bpy.data.materials.new(m);M.use_nodes=True;N=M.node_tree;n=N.nodes;L=N.links;n.clear();o=n.new('ShaderNodeOutputMaterial');p=n.new('ShaderNodeBsdfPrincipled');L.new(p.outputs[0],o.inputs[0])
@@ -77,7 +77,7 @@ def material(m,semn=None):
     if m in FIN:
         r=n.new('ShaderNodeRampColor') if False else None;isl=geo.outputs['Random Per Island'];c1=mixc(isl,(.045,.095,.018),(.13,.19,.035));c2=mul(c1,grey(mp(noise(.7,2),.3,.7,.7,1.25)));t=n.new('ShaderNodeBsdfTranslucent');L.new(mul(c2,(1.5,1.7,.7)),t.inputs[0]);L.new(c2,p.inputs['Base Color']);p.inputs['Roughness'].default_value=.42;mx=n.new('ShaderNodeMixShader');mx.inputs[0].default_value=.42;L.new(p.outputs[0],mx.inputs[1]);L.new(t.outputs[0],mx.inputs[2]);L.new(mx.outputs[0],o.inputs[0]);return M
     nr=None;c=col
-    if m in('piatraP',):
+    if m in('piatraP','bolovan'):
         # piatră cubică din fotografie (Poly Haven, CC0), cu relief; variația mare ascunde repetarea
         k=1/2.4;w=scal((k,k,0));t=foto('pavaj_c.jpg',w);hh=foto('pavaj_h.jpg',w,1);rr=foto('pavaj_r.jpg',w,1);c=mul(t,(.60,.615,.64));c=mul(c,grey(mp(noise(.33,5),.3,.7,.7,1.22)));c=mul(c,grey(mp(noise(2.1,4),.3,.7,.88,1.1)));L.new(mp(rr,0,1,.35,.95),p.inputs['Roughness']);nr=bump(noise(60,4),.002,.4,bump(hh,.045,1.0))
     elif m in('trotuar','dalaG'):
@@ -94,12 +94,12 @@ def material(m,semn=None):
         T=LK['TX'].get(m)
         if T and T in LK['D']:
             u=n.new('ShaderNodeUVMap');u.uv_map='UV';s=n.new('ShaderNodeVectorMath');s.operation='MULTIPLY';L.new(u.outputs[0],s.inputs[0]);s.inputs[1].default_value=(1/LK['D'][T][0],1/LK['D'][T][1],1);t=n.new('ShaderNodeTexImage');t.image=img(T);L.new(s.outputs[0],t.inputs[0]);c=mul(t.outputs[0],col)
-            if T in('caramida','carG','olane','solzi','sindrila','buciard','tabla','piatraP','asize','biserica','zincP'):
+            if T in('caramida','carG','olane','solzi','sindrila','buciard','tabla','piatraP','bolovan','asize','biserica','zincP'):
                 bw=n.new('ShaderNodeRGBToBW');L.new(t.outputs[0],bw.inputs[0]);nr=bump(bw.outputs[0],{'olane':.05,'caramida':.012,'carG':.012,'sindrila':.03,'solzi':.02}.get(T,.01),.8)
         if m in PL or T in('olane','tabla','solzi','sindrila','caramida','carG'):
             c=mul(c,grey(mp(noise(.45,8),.28,.74,.78,1.1)));c=mul(c,grey(mp(noise(1,6,scal((2.6,2.6,.22))),.42,.75,1.03,.8)))
             ao=n.new('ShaderNodeAmbientOcclusion');ao.samples=4;ao.inputs['Distance'].default_value=.55;c=mul(c,mixc(mp(ao.outputs[1],.35,.95,0,1),(.55,.49,.41),(1,1,1)))
-            if m=='olane' and HQ:
+            if m=='olane' and FIN_:
                 q=n.new('ShaderNodeUVMap');q.uv_map='UV';z=n.new('ShaderNodeVectorMath');z.operation='MULTIPLY';L.new(q.outputs[0],z.inputs[0]);z.inputs[1].default_value=(1/2.4,1/2.7,1);c=mul(foto('olane_c.jpg',z.outputs[0]),(.86,.74,.68));c=mul(c,grey(mp(noise(.4,6),.3,.7,.75,1.2)));nr=bump(foto('olane_h.jpg',z.outputs[0],1),.06,1.0)
             elif T in('piatra','buciard') or m in PL:
                 w=scal((1/3.1,)*3);t=foto('tenc_c.jpg',w,1,1);c=mul(c,grey(mp(t,.3,.72,.72,1.2)));nr=bump(foto('tenc_h.jpg',w,1,1),.012,.7,nr)
@@ -128,7 +128,7 @@ SOL=[]
 for m,q in J['mat'].items():
     P=arr(q['p'],np.float32);I=arr(q['i'],np.int32);U=arr(q['u'],np.float32)
     if not len(I):continue
-    if m in('piatraP','asfalt','asfaltB','trotuar','curte','iarba','bordura','dalaG','marcaj'):
+    if m in('piatraP','bolovan','asfalt','asfaltB','trotuar','curte','iarba','bordura','dalaG','marcaj'):
         from scipy.sparse import coo_matrix;from scipy.sparse.csgraph import connected_components as CC
         V=P.reshape(-1,3);_,k=np.unique(np.round(V*500).astype(np.int64),axis=0,return_inverse=True);k=k.ravel();T=k[I.reshape(-1,3)];nn=k.max()+1;_,lb=CC(coo_matrix((np.ones(len(T)*2),(np.r_[T[:,0],T[:,1]],np.r_[T[:,1],T[:,2]])),shape=(nn,nn)),directed=False);V=V.copy();V[:,2]+=(lb[k]*7919%29)*.00035;P=V.ravel().astype(np.float32)
     if m in('iarba','curte'):SOL.append((m,P.reshape(-1,3),I.reshape(-1,3)))
