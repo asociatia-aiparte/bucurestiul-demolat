@@ -70,8 +70,6 @@ function natiuni(){const TR=a=>kvart(inset(area(a)>0?[...a].reverse():a,-3.2),2.
   blocTurn();
   const Z=(a,o)=>{const p=a.map(q=>mo(...q));TR(p);bloc(p,{c:'foto',...o})};
   Z([[-3.8,-84.5],[21,-82],[9.3,-12.7],[-17,-17.8]],{h:13.5,fl:3,m:'piatraJ',orn:1,sp:3.6,ri:7,rise:2.6,arch:2,pil:1});
-  // Teatrul de Operetă, demolat în 1986: loc și volum aproximative
-  Z([[-216,-196],[-180,-190],[-184,-160],[-220,-166]],{c:'ipoteza',h:13,fl:2,m:'casa5',orn:1,pil:1,arch:2,sp:4,w:1.7,ri:9,rise:3.5,cos:0});
   {const c=mo(-136,-85.4),k=at(c,0,0,'ipoteza');k.box('alb',-8,6.5,0,7,-3.6,3.6);k.lathe('alb',[[4.2,0],[4.2,7]],1,0,0,24);hip(k,-8,6.5,-3.6,3.6,7,2,.5,'tabla');k.lathe('alb',[[1.7,8],[1.7,12]],1,0,0,10);k.lathe('tabla',[[2.1,12],[1.9,12.6],[1,13.7],[0,14.2]],1,0,0,10);cruce(k,1,14.1,0,1.1,'alama')}
   for(const q of [[[-60,-140],[-6,-129],[-4,-122],[-62,-132]],[[-60,-122],[-4,-112],[-2,-105],[-62,-114]]]){const p=q.map(a=>mo(...a));const e=colt(p,2);kvart(inset(e,-.7),.5);plan('iarba',inset(e,.2),.1,.2)}
   {const c=mo(-100,-140),k=at(c,0);k.lathe('soclu',[[13,0],[13,.15],[12.5,.15]],0,0,0,48);k.lathe('iarba',[[12.6,.16],[0,.5]],0,0,0,48);for(let i=0;i<9;i++){const a=i*.698;tree([c[0]+Math.cos(a)*9,c[1]+Math.sin(a)*9],.55)}}

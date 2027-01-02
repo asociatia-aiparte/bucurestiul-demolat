@@ -1,0 +1,95 @@
+{
+ "id": "unirea-fraterna",
+ "nume": "Templul Unirea Fraternă",
+ "rezumat": "Templul croitorilor de haine gata de pe strada Olteni, întemeiat în 1866, cu forma din 1925, demolat în anii 1980.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Comunitatea s-a format în 1866, în jurul breslei croitorilor care lucrau haine gata. Primul templu era pe strada Olteni, la numărul 72.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Forma din fotografii datează din 1925.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Pe latura lungă avea ferestre înalte cât doi oameni puși unul peste altul, despărțite de pilaștri. În fotografia lui Sorin Vasilescu mai stă singur în picioare, printre dărâmături, cu poarta de fier la locul ei.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A dispărut în anii 1980, împreună cu strada Olteni.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1866, forma actuală 1925",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Breasla croitorilor de haine gata",
+  "proprietar_interbelic": "Comunitatea evreiască",
+  "adresa": "Strada Olteni nr. 72, după altă sursă nr. 84 din 1925",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Hamichlol dă demolarea în 1985, iar Bucureștii Vechi și Noi la sfârșitul anilor 1980.",
+  "Adresa diferă: numărul 72 sau, după 1925, numărul 84."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Templul Unirea Fraternă",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2017",
+   "url": "https://bucurestiivechisinoi.ro/wp-content/uploads/2017/03/15822730_622545501280375_412007578923621120_n.jpg",
+   "tip": "fotografie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Sinagogile din București (în ebraică)",
+   "autor": "Hamichlol",
+   "an": "",
+   "url": "https://www.hamichlol.org.il/%D7%91%D7%AA%D7%99_%D7%9B%D7%A0%D7%A1%D7%AA_%D7%91%D7%91%D7%95%D7%A7%D7%A8%D7%A9%D7%98",
+   "tip": "enciclopedie",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://bucurestiivechisinoi.ro/wp-content/uploads/2017/03/15822730_622545501280375_412007578923621120_n.jpg",
+   "descriere": "Templul în timpul demolărilor",
+   "autor": "Sorin Vasilescu",
+   "an": "anii 1980",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}

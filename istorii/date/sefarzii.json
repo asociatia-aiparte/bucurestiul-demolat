@@ -1,0 +1,90 @@
+{
+ "id": "sefarzii",
+ "nume": "Clădirea comunității sefarde",
+ "rezumat": "Casa de colț a comunității evreilor spanioli, pe strada Negru Vodă, colț cu Sf. Ioan Nou.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Nu am găsit anul construcției și nici arhitectul.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Evreii sefarzi locuiau grupați pe câteva străzi, între care Negru Vodă, Sf. Ioan Nou și Spaniolă. Templul lor mare era la doi pași, pe Negru Vodă 12.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Colțul era partea cea mai bogată: portal în arc, balcon de lemn închis cu geamuri și două turnulețe rotunde care treceau peste cornișă. Vizavi se afla Palatul Mavros.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A dispărut la demolarea cartierului, în anii 1980. Anul exact nu apare în sursele găsite.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "",
+  "proprietar_interbelic": "Comunitatea israelită de rit spaniol",
+  "adresa": "Strada Negru Vodă, colț cu Sf. Ioan Nou",
+  "an_demolare": "anii 1980",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Clădirea comunității sefarde",
+   "autor": "Traian Doman",
+   "an": "",
+   "url": "https://www.facebook.com/photo.php?fbid=770749872020802",
+   "tip": "fotografie",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "How Bucharest's Jewish Quarter Disappeared",
+   "autor": "bucharest.ro",
+   "an": "",
+   "url": "https://www.bucharest.ro/articles/how-bucharest-s-jewish-quarter-disappeared-now-lost-among-interwar-houses-and-the-scent-of-a-bygone-era-692",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://www.facebook.com/photo.php?fbid=770749872020802",
+   "descriere": "Colțul clădirii",
+   "autor": "Traian Doman",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}

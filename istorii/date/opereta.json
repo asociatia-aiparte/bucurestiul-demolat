@@ -1,0 +1,130 @@
+{
+ "id": "opereta",
+ "nume": "Teatrul Regina Maria, apoi Opereta",
+ "rezumat": "Sala Tirului din Piața Senatului, devenită teatru în anii 1920 și sediu al Operetei din 1950, demolată în 1986.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "A început ca sală a Societății centrale de arme, gimnastică și dare la semn, căreia bucureștenii îi spuneau Tirul. Spre Dâmbovița avea o fațadă cu etaj și fronton, iar în curte un bazin de înot.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La sfârșitul anilor 1920 sala a fost transformată în Teatrul Regina Maria. Atunci a primit corpul rotunjit din colț. Teatrul de Stat de Operetă și-a deschis porțile aici pe 7 noiembrie 1950, cu „Vânt de libertate” de Isaak Dunaevski.",
+   "surse": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Bazinul Tirului a ajuns ștrandul Libertății. Era atât de mic încât lumea îi spunea „Ligheanul”. Piața a purtat numele Operetei aproape patruzeci de ani.",
+   "surse": [
+    "s5",
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost demolată în 1986, pentru Centrul Civic. Opereta s-a mutat în Sala Mică a Teatrului Național.",
+   "surse": [
+    "s2",
+    "s4"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "sala veche: nedatată; teatrul: sfârșitul anilor 1920",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Societatea centrală română de arme, gimnastică și dare la semn",
+  "proprietar_interbelic": "",
+  "adresa": "Piața Senatului, apoi Piața Operetei, malul drept al Dâmboviței",
+  "an_demolare": "1986",
+  "azi_pe_loc": "Unul dintre blocurile gemene Sitraco, Piața Națiunilor Unite"
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "Societatea centrală română de arme, gimnastică și dare la semn (Tirul)",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2018",
+   "url": "https://bucurestiivechisinoi.ro/2018/08/societatea-centrala-romana-de-arme-gimnastica-si-dare-la-semn-tirul-din-piata-senatului/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Atunci și acum: Piața Națiunilor Unite",
+   "autor": "Agerpres, pe Bucureștii Vechi și Noi",
+   "an": "2018",
+   "url": "https://bucurestiivechisinoi.ro/2018/12/atunci-si-acum-piata-natiunilor-unite/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s3",
+   "titlu": "Poze vechi: Piața Senatului",
+   "autor": "huhurez.com",
+   "an": "2019",
+   "url": "https://www.huhurez.com/2019/10/poze-vechi-piata-senatului-natiunile.html",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "s4",
+   "titlu": "75 de ani de la inaugurarea Teatrului Național de Operetă",
+   "autor": "Agerpres",
+   "an": "2025",
+   "url": "https://agerpres.ro/documentare/2025/11/07/documentar-75-de-ani-de-la-inaugurarea-teatrului-national-de-opereta-si-musical-ion-dacian-7-noiembr--1500759",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s5",
+   "titlu": "Ștrandul Libertății",
+   "autor": "Bucureștii Vechi și Noi",
+   "an": "2020",
+   "url": "https://bucurestiivechisinoi.ro/2020/04/pana-la-mijlocul-anilor-80-in-bucuresti-exista-amplasat-ultracentral-un-strand-mic/",
+   "tip": "blog",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://www.huhurez.com/2019/10/poze-vechi-piata-senatului-natiunile.html",
+   "descriere": "Corpul de colț, cu literele OPERETA",
+   "autor": "autor necunoscut",
+   "an": "anii 1960",
+   "licenta": "",
+   "vazuta": true
+  },
+  {
+   "url_imagine": "",
+   "url_pagina": "https://bucurestiivechisinoi.ro/2018/08/societatea-centrala-romana-de-arme-gimnastica-si-dare-la-semn-tirul-din-piata-senatului/",
+   "descriere": "Sala de gimnastică, bazinul și fațada dinspre Dâmbovița",
+   "autor": "autor necunoscut",
+   "an": "",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 2,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}

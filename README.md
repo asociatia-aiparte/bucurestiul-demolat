@@ -117,7 +117,7 @@ Unele unelte folosesc și Google Chrome. Ce face fiecare scrie în [docs/GHID-DE
 | `nou/` | pagina: `index.html`, `app.js` (interfața), `viewer.js` (3D-ul), `config.js` |
 | `bl/` | imaginile fotorealiste, cu Blender Cycles |
 | `date/`, `hm/` | date de intrare: altitudini, contururi din planuri |
-| `date/locuri.geojson` | cele 130 de locuri cu coordonate GPS: centrul și conturul clădirii (WGS84) |
+| `date/locuri.geojson` | cele 135 de locuri cu coordonate GPS: centrul și conturul clădirii (WGS84) |
 | `site/atlas/` | vederile desenate ale fiecărei zone, din nord, est, sud și vest (`atlas.cjs`) |
 | `istorii/` | istoria fiecărui loc, cu surse și imagini: fișe JSON, tabele CSV și baza de date SQLite; documentul de citit este [docs/ISTORII.md](docs/ISTORII.md). Pagina le citește din `site/istorii.js`, scris de `unelte/pagina_istorii.py` |
 | `docs/` | inventarul surselor, măsurătorile, deciziile, ghidul pentru developeri |

@@ -1,0 +1,91 @@
+{
+ "id": "tamplarilor",
+ "nume": "Sinagoga Tâmplarilor",
+ "rezumat": "Sinagogă de breaslă de pe strada Emigratului, ridicată în 1842, refăcută în 1895 și demolată în 1984.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Prima clădire a fost ridicată în 1842 de breasla tâmplarilor evrei. Forma cunoscută din fotografii vine din refacerea din 1895.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "Era o clădire cu două niveluri, cu fațada chiar la stradă. În dreapta avea un corp lipit, cu intrare în arc și ferestre dreptunghiulare, iar în stânga o curte închisă cu gard de zidărie.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Panourile gardului purtau steaua lui David, sculptată în câte o firidă cu arc. Legionarii au devastat templul la pogromul din ianuarie 1941. În apropiere era și sinagoga Adath Ieșurim, din 1915.",
+   "surse": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost demolată în 1984, odată cu cartierul. Tot atunci a dispărut și Adath Ieșurim.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1842, refăcută în 1895",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Breasla tâmplarilor evrei",
+  "proprietar_interbelic": "Comunitatea evreiască",
+  "adresa": "Strada Emigratului",
+  "an_demolare": "1984",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "The Lost Synagogues of Bucharest",
+   "autor": "Steliu Lambru, Radio România Internațional",
+   "an": "2020",
+   "url": "https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-lost-synagogues-of-bucharest-id169477.html",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Sinagoga Tâmplarilor, fotografie color",
+   "autor": "Uranus dispărut, prin stjur.me",
+   "an": "",
+   "url": "https://stjur.me/wp-content/uploads/2024/09/15895957_1353632997991726_713138411685289175_o.jpg",
+   "tip": "fotografie",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://stjur.me/wp-content/uploads/2024/09/15895957_1353632997991726_713138411685289175_o.jpg",
+   "descriere": "Fațada și gardul dinspre stradă",
+   "autor": "prin pagina Uranus dispărut",
+   "an": "anii 1980",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}

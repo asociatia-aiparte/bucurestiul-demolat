@@ -32,6 +32,14 @@ manuc,3,Evoluția,"Manuc a murit în 1818. Cutremurul din 1838 a slăbit clădir
 manuc,4,Proprietari în interbelic,"Familia Băicoianu a avut hanul la începutul secolului XX. Prin Elena, fiica Cleopatrei Băicoianu, a trecut în familia Cantacuzino. Sursa nu dă anul exact al trecerii.",s2
 manuc,5,Demolarea,Nu a fost demolat. A fost naționalizat în 1949 sau 1950. Pagina restaurantului spune că la începutul anilor 1980 Ceaușescu voia să-l dărâme pentru Piața Unirii și că insistența arhitectului-șef l-a salvat. Consolidarea a adus planșee de beton în locul celor de lemn.,s1 s2
 manuc,6,Azi,"În 2007 clădirea a fost retrocedată lui Șerban-Constantin Cantacuzino, personaj public prin proces. A fost apoi refăcută. Găzduiește restaurant, baruri și magazine.",s1 s2
+tamplarilor,1,Construcția,Prima clădire a fost ridicată în 1842 de breasla tâmplarilor evrei. Forma cunoscută din fotografii vine din refacerea din 1895.,s1
+tamplarilor,2,Evoluția,"Era o clădire cu două niveluri, cu fațada chiar la stradă. În dreapta avea un corp lipit, cu intrare în arc și ferestre dreptunghiulare, iar în stânga o curte închisă cu gard de zidărie.",s2
+tamplarilor,3,Povești,"Panourile gardului purtau steaua lui David, sculptată în câte o firidă cu arc. Legionarii au devastat templul la pogromul din ianuarie 1941. În apropiere era și sinagoga Adath Ieșurim, din 1915.",s1 s2
+tamplarilor,4,Demolarea,"A fost demolată în 1984, odată cu cartierul. Tot atunci a dispărut și Adath Ieșurim.",s1
+opereta,1,Construcția,"A început ca sală a Societății centrale de arme, gimnastică și dare la semn, căreia bucureștenii îi spuneau Tirul. Spre Dâmbovița avea o fațadă cu etaj și fronton, iar în curte un bazin de înot.",s1
+opereta,2,Evoluția,"La sfârșitul anilor 1920 sala a fost transformată în Teatrul Regina Maria. Atunci a primit corpul rotunjit din colț. Teatrul de Stat de Operetă și-a deschis porțile aici pe 7 noiembrie 1950, cu „Vânt de libertate” de Isaak Dunaevski.",s2 s3 s4
+opereta,3,Povești,Bazinul Tirului a ajuns ștrandul Libertății. Era atât de mic încât lumea îi spunea „Ligheanul”. Piața a purtat numele Operetei aproape patruzeci de ani.,s5 s1
+opereta,4,Demolarea,"A fost demolată în 1986, pentru Centrul Civic. Opereta s-a mutat în Sala Mică a Teatrului Național.",s2 s4
 operetei,1,Construcția,"În anii 1920 s-au ridicat aici două clădiri clasate: Agricola Foncieră, pe Calea Victoriei 2, de Paul Smărăndescu, și sediul societății Adriatica-Trieste, pe Splaiul Independenței 1, de Petre Antonescu. La sfârșitul aceluiași deceniu, Sala de Tir și Gimnastică a devenit Teatrul „Regina Maria”.",s1
 operetei,2,Proprietari în interbelic,"Clădirile de la colțuri țineau de societăți: Agricola Foncieră și Adriatica-Trieste. Palatul Cantacuzino-Brâncoveanu, ajuns în ruină, trecuse la stat în 1912 și a fost demolat. Pe locul lui era plănuit un Palat al Senatului, care nu s-a terminat.",s1
 operetei,3,Evoluția,"Din 1950 sala de pe chei a fost sediul Operetei, iar piața i-a luat numele. La sfârșitul anilor 1950, pe fundațiile Palatului Senatului s-a ridicat blocul „Gioconda”, cu 17 etaje, de Constantin Moșinschi.",s1 s2
@@ -245,6 +253,18 @@ xenocrat,1,Construcția,Spitalul a fost înființat de frații Xenocrat. Nu am g
 xenocrat,2,Evoluția,A trecut în proprietatea Societății Principele Mircea și a funcționat ca dispensar. În 1948 a fost naționalizat.,s1
 xenocrat,3,Povești,"Cinematograful Tomis l-a ascuns de stradă. Până atunci se intra și din Calea Văcărești, apoi numai din strada Haiducul Bujor nr. 5, fostă Epureanu.",s1
 xenocrat,4,Demolarea,"A dispărut odată cu zona, în 1986-1987.",s1
+gaster,1,Construcția,Familia Gaster l-a construit în 1858. În 1903 a fost refăcut.,s1
+gaster,2,Evoluția,La vremea lui trecea drept unul dintre cele mai moderne lăcașuri din oraș și era frecventat de elita evreiască. Cutremurul din 1940 l-a avariat.,s1
+gaster,3,Povești,"Fațada era aproape goală: o ușă sub un arc, două ferestre înguste și, deasupra, o stea mare a lui David cu medalioane mici în jur. Dan Dinescu l-a fotografiat în 1976, cu peretele lateral căzut până la cărămidă.",s2
+gaster,4,Demolarea,A fost dărâmat în 1987.,s1
+unirea-fraterna,1,Construcția,"Comunitatea s-a format în 1866, în jurul breslei croitorilor care lucrau haine gata. Primul templu era pe strada Olteni, la numărul 72.",s2
+unirea-fraterna,2,Evoluția,Forma din fotografii datează din 1925.,s1 s2
+unirea-fraterna,3,Povești,"Pe latura lungă avea ferestre înalte cât doi oameni puși unul peste altul, despărțite de pilaștri. În fotografia lui Sorin Vasilescu mai stă singur în picioare, printre dărâmături, cu poarta de fier la locul ei.",s1
+unirea-fraterna,4,Demolarea,"A dispărut în anii 1980, împreună cu strada Olteni.",s1 s2
+sefarzii,1,Construcția,Nu am găsit anul construcției și nici arhitectul.,s1
+sefarzii,2,Evoluția,"Evreii sefarzi locuiau grupați pe câteva străzi, între care Negru Vodă, Sf. Ioan Nou și Spaniolă. Templul lor mare era la doi pași, pe Negru Vodă 12.",s2
+sefarzii,3,Povești,"Colțul era partea cea mai bogată: portal în arc, balcon de lemn închis cu geamuri și două turnulețe rotunde care treceau peste cornișă. Vizavi se afla Palatul Mavros.",s1
+sefarzii,4,Demolarea,"A dispărut la demolarea cartierului, în anii 1980. Anul exact nu apare în sursele găsite.",s1
 malbim,1,Construcția,"Wikipedia spune că sinagoga a fost terminată în 1864, la inițiativa marelui rabin Meir Leibush Wisser, cunoscut ca Malbim. El a fost mare rabin al Bucureștiului și al României între 1858 și 1864. Era o clădire din cărămidă.",s1
 malbim,2,Evoluția,A fost reconstruită în 1912. În 1941 legionarii au devastat-o. După al Doilea Război Mondial a fost refăcută și a rămas în folosință până în 1987.,s1
 malbim,3,Povești,"Sinagoga stătea la capătul de sus al străzii Căuzași, colț cu strada Bravilor. Lângă ea era o alimentară. În 1985 era una dintre puținele clădiri mari rămase în picioare printre demolări, împreună cu blocul vecin și institutul medico-legal.",s2 s3

@@ -1,0 +1,92 @@
+{
+ "id": "gaster",
+ "nume": "Templul Gaster",
+ "rezumat": "Templul familiei Gaster din Fundătura Sticlari, construit în 1858, refăcut în 1903 și demolat în 1987.",
+ "sectiuni": [
+  {
+   "titlu": "Construcția",
+   "text": "Familia Gaster l-a construit în 1858. În 1903 a fost refăcut.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Evoluția",
+   "text": "La vremea lui trecea drept unul dintre cele mai moderne lăcașuri din oraș și era frecventat de elita evreiască. Cutremurul din 1940 l-a avariat.",
+   "surse": [
+    "s1"
+   ]
+  },
+  {
+   "titlu": "Povești",
+   "text": "Fațada era aproape goală: o ușă sub un arc, două ferestre înguste și, deasupra, o stea mare a lui David cu medalioane mici în jur. Dan Dinescu l-a fotografiat în 1976, cu peretele lateral căzut până la cărămidă.",
+   "surse": [
+    "s2"
+   ]
+  },
+  {
+   "titlu": "Demolarea",
+   "text": "A fost dărâmat în 1987.",
+   "surse": [
+    "s1"
+   ]
+  }
+ ],
+ "fapte": {
+  "an_constructie": "1858, refăcut în 1903",
+  "arhitect": "",
+  "ctitor_sau_comanditar": "Familia Gaster",
+  "proprietar_interbelic": "Familia Gaster, apoi comunitatea evreiască",
+  "adresa": "Fundătura Sticlari nr. 18",
+  "an_demolare": "1987",
+  "azi_pe_loc": ""
+ },
+ "contradictii": [
+  "Radio România Internațional vorbește despre un cutremur care l-ar fi avariat în 1987, anul demolării. Cel mai probabil este vorba de cutremurul din 1977."
+ ],
+ "surse": [
+  {
+   "id": "s1",
+   "titlu": "The Lost Synagogues of Bucharest",
+   "autor": "Steliu Lambru, Radio România Internațional",
+   "an": "2020",
+   "url": "https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-lost-synagogues-of-bucharest-id169477.html",
+   "tip": "articol",
+   "citita": true
+  },
+  {
+   "id": "s2",
+   "titlu": "Templul Gaster, 1976",
+   "autor": "Dan Dinescu, prin Bucureștii Vechi și Noi",
+   "an": "2017",
+   "url": "https://bucurestiivechisinoi.ro/wp-content/uploads/2017/09/13043501_511604979041095_4865472716914427605_n.jpg",
+   "tip": "fotografie",
+   "citita": true
+  },
+  {
+   "id": "p27",
+   "titlu": "Harta Bucureștiului din 1927, suprapusă peste orașul de azi",
+   "autor": "stjur.me",
+   "an": "",
+   "url": "https://stjur.me/photomap-1927/",
+   "tip": "hartă",
+   "citita": true
+  }
+ ],
+ "imagini": [
+  {
+   "url_imagine": "",
+   "url_pagina": "https://bucurestiivechisinoi.ro/wp-content/uploads/2017/09/13043501_511604979041095_4865472716914427605_n.jpg",
+   "descriere": "Templul, văzut dinspre fundătură",
+   "autor": "Dan Dinescu",
+   "an": "1976",
+   "licenta": "",
+   "vazuta": true
+  }
+ ],
+ "verificare": {
+  "imagini_comparate": 1,
+  "concluzie": "corespunde",
+  "diferente": []
+ }
+}

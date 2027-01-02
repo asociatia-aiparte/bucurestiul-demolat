@@ -1,6 +1,6 @@
 # Istoriile locurilor
 
-130 de locuri, 380 de trimiteri la surse și 270 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
+135 de locuri, 398 de trimiteri la surse și 276 la imagini. Documentul e generat din `istorii/date/*.json` cu `python3 unelte/istorii.py`; corecturile se fac în fișele JSON.
 
 Textele sunt parafraze ale surselor citate. Unde o informație lipsește, sursele citite nu o dau. Imaginile sunt doar legături către paginile unde au fost publicate.
 
@@ -285,6 +285,76 @@ Han cu curte și cerdacuri ridicat la începutul secolului XIX de Manuc Bei. Fun
 - [Colțul exterior cu prăvălii la parter](https://commons.wikimedia.org/wiki/File:RO_B_Manuc_Inn.jpg), Andrei Stroe, 2014, CC BY-SA 3.0 ro
 - [Colțul exterior](https://commons.wikimedia.org/wiki/File:RO_B_Manuc_Inn_outside_1.jpg), Andrei Stroe, 2011, CC BY-SA 3.0 ro
 - [Latura lungă spre stradă](https://commons.wikimedia.org/wiki/File:Hanul_Manuc_afara.jpg), CC BY-SA 3.0
+
+</details>
+
+
+### Sinagoga Tâmplarilor
+
+Sinagogă de breaslă de pe strada Emigratului, ridicată în 1842, refăcută în 1895 și demolată în 1984.
+
+- **Construit:** 1842, refăcută în 1895
+- **Ctitor sau comanditar:** Breasla tâmplarilor evrei
+- **Proprietar în interbelic:** Comunitatea evreiască
+- **Adresă:** Strada Emigratului
+- **Demolat:** 1984
+
+**Construcția.** Prima clădire a fost ridicată în 1842 de breasla tâmplarilor evrei. Forma cunoscută din fotografii vine din refacerea din 1895. <sup>s1</sup>
+
+**Evoluția.** Era o clădire cu două niveluri, cu fațada chiar la stradă. În dreapta avea un corp lipit, cu intrare în arc și ferestre dreptunghiulare, iar în stânga o curte închisă cu gard de zidărie. <sup>s2</sup>
+
+**Povești.** Panourile gardului purtau steaua lui David, sculptată în câte o firidă cu arc. Legionarii au devastat templul la pogromul din ianuarie 1941. În apropiere era și sinagoga Adath Ieșurim, din 1915. <sup>s1, s2</sup>
+
+**Demolarea.** A fost demolată în 1984, odată cu cartierul. Tot atunci a dispărut și Adath Ieșurim. <sup>s1</sup>
+
+<details><summary>Surse</summary>
+
+- `s1` [The Lost Synagogues of Bucharest](https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-lost-synagogues-of-bucharest-id169477.html), Steliu Lambru, Radio România Internațional, 2020
+- `s2` [Sinagoga Tâmplarilor, fotografie color](https://stjur.me/wp-content/uploads/2024/09/15895957_1353632997991726_713138411685289175_o.jpg), Uranus dispărut, prin stjur.me
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Fațada și gardul dinspre stradă](https://stjur.me/wp-content/uploads/2024/09/15895957_1353632997991726_713138411685289175_o.jpg), prin pagina Uranus dispărut, anii 1980
+
+</details>
+
+
+### Teatrul Regina Maria, apoi Opereta
+
+Sala Tirului din Piața Senatului, devenită teatru în anii 1920 și sediu al Operetei din 1950, demolată în 1986.
+
+- **Construit:** sala veche: nedatată; teatrul: sfârșitul anilor 1920
+- **Ctitor sau comanditar:** Societatea centrală română de arme, gimnastică și dare la semn
+- **Adresă:** Piața Senatului, apoi Piața Operetei, malul drept al Dâmboviței
+- **Demolat:** 1986
+- **Azi pe loc:** Unul dintre blocurile gemene Sitraco, Piața Națiunilor Unite
+
+**Construcția.** A început ca sală a Societății centrale de arme, gimnastică și dare la semn, căreia bucureștenii îi spuneau Tirul. Spre Dâmbovița avea o fațadă cu etaj și fronton, iar în curte un bazin de înot. <sup>s1</sup>
+
+**Evoluția.** La sfârșitul anilor 1920 sala a fost transformată în Teatrul Regina Maria. Atunci a primit corpul rotunjit din colț. Teatrul de Stat de Operetă și-a deschis porțile aici pe 7 noiembrie 1950, cu „Vânt de libertate” de Isaak Dunaevski. <sup>s2, s3, s4</sup>
+
+**Povești.** Bazinul Tirului a ajuns ștrandul Libertății. Era atât de mic încât lumea îi spunea „Ligheanul”. Piața a purtat numele Operetei aproape patruzeci de ani. <sup>s5, s1</sup>
+
+**Demolarea.** A fost demolată în 1986, pentru Centrul Civic. Opereta s-a mutat în Sala Mică a Teatrului Național. <sup>s2, s4</sup>
+
+<details><summary>Surse</summary>
+
+- `s1` [Societatea centrală română de arme, gimnastică și dare la semn (Tirul)](https://bucurestiivechisinoi.ro/2018/08/societatea-centrala-romana-de-arme-gimnastica-si-dare-la-semn-tirul-din-piata-senatului/), Bucureștii Vechi și Noi, 2018
+- `s2` [Atunci și acum: Piața Națiunilor Unite](https://bucurestiivechisinoi.ro/2018/12/atunci-si-acum-piata-natiunilor-unite/), Agerpres, pe Bucureștii Vechi și Noi, 2018
+- `s3` [Poze vechi: Piața Senatului](https://www.huhurez.com/2019/10/poze-vechi-piata-senatului-natiunile.html), huhurez.com, 2019
+- `s4` [75 de ani de la inaugurarea Teatrului Național de Operetă](https://agerpres.ro/documentare/2025/11/07/documentar-75-de-ani-de-la-inaugurarea-teatrului-national-de-opereta-si-musical-ion-dacian-7-noiembr--1500759), Agerpres, 2025
+- `s5` [Ștrandul Libertății](https://bucurestiivechisinoi.ro/2020/04/pana-la-mijlocul-anilor-80-in-bucuresti-exista-amplasat-ultracentral-un-strand-mic/), Bucureștii Vechi și Noi, 2020
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Corpul de colț, cu literele OPERETA](https://www.huhurez.com/2019/10/poze-vechi-piata-senatului-natiunile.html), autor necunoscut, anii 1960
+- [Sala de gimnastică, bazinul și fațada dinspre Dâmbovița](https://bucurestiivechisinoi.ro/2018/08/societatea-centrala-romana-de-arme-gimnastica-si-dare-la-semn-tirul-din-piata-senatului/), autor necunoscut
 
 </details>
 
@@ -2053,6 +2123,112 @@ Spital înființat de frații Xenocrat, în curtea din spatele Căii Văcăreșt
 <details><summary>Imagini folosite la verificare</summary>
 
 - [Aripa de sud-est și curtea](https://bucurestiivechisinoi.ro/2016/12/vechea-cladire-spitalului-xenocrat/), Biblioteca Documentară de Istorie a Medicinei, INSP, 1973
+
+</details>
+
+
+### Templul Gaster
+
+Templul familiei Gaster din Fundătura Sticlari, construit în 1858, refăcut în 1903 și demolat în 1987.
+
+- **Construit:** 1858, refăcut în 1903
+- **Ctitor sau comanditar:** Familia Gaster
+- **Proprietar în interbelic:** Familia Gaster, apoi comunitatea evreiască
+- **Adresă:** Fundătura Sticlari nr. 18
+- **Demolat:** 1987
+
+**Construcția.** Familia Gaster l-a construit în 1858. În 1903 a fost refăcut. <sup>s1</sup>
+
+**Evoluția.** La vremea lui trecea drept unul dintre cele mai moderne lăcașuri din oraș și era frecventat de elita evreiască. Cutremurul din 1940 l-a avariat. <sup>s1</sup>
+
+**Povești.** Fațada era aproape goală: o ușă sub un arc, două ferestre înguste și, deasupra, o stea mare a lui David cu medalioane mici în jur. Dan Dinescu l-a fotografiat în 1976, cu peretele lateral căzut până la cărămidă. <sup>s2</sup>
+
+**Demolarea.** A fost dărâmat în 1987. <sup>s1</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Radio România Internațional vorbește despre un cutremur care l-ar fi avariat în 1987, anul demolării. Cel mai probabil este vorba de cutremurul din 1977.
+
+<details><summary>Surse</summary>
+
+- `s1` [The Lost Synagogues of Bucharest](https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-lost-synagogues-of-bucharest-id169477.html), Steliu Lambru, Radio România Internațional, 2020
+- `s2` [Templul Gaster, 1976](https://bucurestiivechisinoi.ro/wp-content/uploads/2017/09/13043501_511604979041095_4865472716914427605_n.jpg), Dan Dinescu, prin Bucureștii Vechi și Noi, 2017
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Templul, văzut dinspre fundătură](https://bucurestiivechisinoi.ro/wp-content/uploads/2017/09/13043501_511604979041095_4865472716914427605_n.jpg), Dan Dinescu, 1976
+
+</details>
+
+
+### Templul Unirea Fraternă
+
+Templul croitorilor de haine gata de pe strada Olteni, întemeiat în 1866, cu forma din 1925, demolat în anii 1980.
+
+- **Construit:** 1866, forma actuală 1925
+- **Ctitor sau comanditar:** Breasla croitorilor de haine gata
+- **Proprietar în interbelic:** Comunitatea evreiască
+- **Adresă:** Strada Olteni nr. 72, după altă sursă nr. 84 din 1925
+- **Demolat:** anii 1980
+
+**Construcția.** Comunitatea s-a format în 1866, în jurul breslei croitorilor care lucrau haine gata. Primul templu era pe strada Olteni, la numărul 72. <sup>s2</sup>
+
+**Evoluția.** Forma din fotografii datează din 1925. <sup>s1, s2</sup>
+
+**Povești.** Pe latura lungă avea ferestre înalte cât doi oameni puși unul peste altul, despărțite de pilaștri. În fotografia lui Sorin Vasilescu mai stă singur în picioare, printre dărâmături, cu poarta de fier la locul ei. <sup>s1</sup>
+
+**Demolarea.** A dispărut în anii 1980, împreună cu strada Olteni. <sup>s1, s2</sup>
+
+**Unde sursele nu se potrivesc**
+
+- Hamichlol dă demolarea în 1985, iar Bucureștii Vechi și Noi la sfârșitul anilor 1980.
+- Adresa diferă: numărul 72 sau, după 1925, numărul 84.
+
+<details><summary>Surse</summary>
+
+- `s1` [Templul Unirea Fraternă](https://bucurestiivechisinoi.ro/wp-content/uploads/2017/03/15822730_622545501280375_412007578923621120_n.jpg), Bucureștii Vechi și Noi, 2017
+- `s2` [Sinagogile din București (în ebraică)](https://www.hamichlol.org.il/%D7%91%D7%AA%D7%99_%D7%9B%D7%A0%D7%A1%D7%AA_%D7%91%D7%91%D7%95%D7%A7%D7%A8%D7%A9%D7%98), Hamichlol
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Templul în timpul demolărilor](https://bucurestiivechisinoi.ro/wp-content/uploads/2017/03/15822730_622545501280375_412007578923621120_n.jpg), Sorin Vasilescu, anii 1980
+
+</details>
+
+
+### Clădirea comunității sefarde
+
+Casa de colț a comunității evreilor spanioli, pe strada Negru Vodă, colț cu Sf. Ioan Nou.
+
+- **Proprietar în interbelic:** Comunitatea israelită de rit spaniol
+- **Adresă:** Strada Negru Vodă, colț cu Sf. Ioan Nou
+- **Demolat:** anii 1980
+
+**Construcția.** Nu am găsit anul construcției și nici arhitectul. <sup>s1</sup>
+
+**Evoluția.** Evreii sefarzi locuiau grupați pe câteva străzi, între care Negru Vodă, Sf. Ioan Nou și Spaniolă. Templul lor mare era la doi pași, pe Negru Vodă 12. <sup>s2</sup>
+
+**Povești.** Colțul era partea cea mai bogată: portal în arc, balcon de lemn închis cu geamuri și două turnulețe rotunde care treceau peste cornișă. Vizavi se afla Palatul Mavros. <sup>s1</sup>
+
+**Demolarea.** A dispărut la demolarea cartierului, în anii 1980. Anul exact nu apare în sursele găsite. <sup>s1</sup>
+
+<details><summary>Surse</summary>
+
+- `s1` [Clădirea comunității sefarde](https://www.facebook.com/photo.php?fbid=770749872020802), Traian Doman
+- `s2` [How Bucharest's Jewish Quarter Disappeared](https://www.bucharest.ro/articles/how-bucharest-s-jewish-quarter-disappeared-now-lost-among-interwar-houses-and-the-scent-of-a-bygone-era-692), bucharest.ro
+- `p27` [Harta Bucureștiului din 1927, suprapusă peste orașul de azi](https://stjur.me/photomap-1927/), stjur.me
+
+</details>
+
+<details><summary>Imagini folosite la verificare</summary>
+
+- [Colțul clădirii](https://www.facebook.com/photo.php?fbid=770749872020802), Traian Doman
 
 </details>
 
