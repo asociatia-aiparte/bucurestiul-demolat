@@ -84,6 +84,7 @@ const DUEX=[];function dudesti(){const s0=seed;seed=77123;const W=world('foto'),
   // front pe stradă: N = latura de nord (fațada spre sud), S = latura de sud; X = capătul din vest
   const front=(st,X,len,side,ret=0)=>{const [P,w]=S[st],e=pX(P,X),o=w/2+2.5+ret,u=e.u,n=side==='N'?[u[1],-u[0]]:[-u[1],u[0]],a=[e.p[0]+n[0]*o,e.p[1]+n[1]*o],b=[a[0]+u[0]*len,a[1]+u[1]*len];const k=side==='N'?frame(a[0],a[1],b[0],b[1],'foto'):frame(b[0],b[1],a[0],a[1],'foto');const g=k.sub(0,.13,0);g.L=len;(globalThis.__fr??=[]).push([g.map(len/2,0,0),g.map(len*.1,0,17),X]);return g};
   const OC=[],zona=(k,x0,x1,z0,z1)=>{uocK(k,x0,x1,z0,z1);const g=[[x0,z1],[x1,z1],[x1,z0],[x0,z0]].map(([x,z])=>{const q=k.map(x,0,z);return[q[0],q[2]]});OC.push(g)};
+  caritas(zona);
   const D='CALEA DUDEȘTI';
   { // nr. 28, colț cu Asău, după fotografia lui Cristian Popescu: colț tăiat lat, puțin ieșit, fronton întrerupt cu ochi oval și cupolă joasă în opt laturi, cât tot colțul
     const L=21,De=26,k=front(D,1300,L,'S'),m='stAlb',H=8.9,t=4.6,sk=.53*(De-t),o='ornament',al=(k,a,b,ops)=>{for(let y=.9;y<H-1.5;y+=.52)for(const [p,q] of gaps(a,b,ops.filter(e=>y>e.y0-.25&&y<e.ys+.35).map(e=>({c:e.c,w:e.w+.35}))))k.box('rost',p,q,y,y+.035,.0,.012)};

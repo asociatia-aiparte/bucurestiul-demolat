@@ -45,7 +45,7 @@ function sud(){const s0=seed;SD.st=SD.st.filter(s=>s[0]!=='STR. BRUTUS');for(con
   // liceul de pe malul nordic al străzii, clădire în L
   bloc([[-392,153],[-370,192],[-383,203],[-386,201],[-421,235],[-432,220],[-399,198],[-409,183],[-402,159]],{h:13.6,fl:3,m:'casa1',r:'tabla',ri:4,rise:2.6,orn:1,sp:3.4,w:1.5,wh:2.3,c:'foto'});uocP([[-392,153],[-370,192],[-421,235],[-432,220],[-402,159]]);
   for(const p of [...SD.blA,...SD.blB]){const q=kvart(area(p)>0?[...p].reverse():p,2.2)||p;plan(rnd()<.35?'iarba':'curte',inset(p,3),.1,.2,'foto')}
-  azilul();caseS(SD.csA);caseS(SD.csB);for(const p of [...SD.blA,...SD.blB])perimetru(p,{shop:.22,bloc:SD.blA.includes(p)?.3:.05,pom:.8});
+  adathIesurim();azilul();caseS(SD.csA);caseS(SD.csB);for(const p of [...SD.blA,...SD.blB])perimetru(p,{shop:.22,bloc:SD.blA.includes(p)?.3:.05,pom:.8});
   // aleea de pe deal și străzile de pe pantă
   for(const [n,w,P] of SD.st)if(/MITROPOLIEI/.test(n)){drumH(P,w+2.4,'trotuar',.07,h,2.2);drumH(P,w,'piatraP',.1,h)}
   {const W=world('foto');for(let i=0;i<46;i++){const e=pe(SD.st.find(s=>/ALEEA/.test(s[0]))[2],(i+.5)/46),o=(i%2?1:-1)*7.4;UTR.unshift([e.p[0]-e.u[1]*o,e.p[1]+e.u[0]*o])}for(let i=0;i<150;i++){const p=[-370+rnd()*300,195+rnd()*290],v=h(...p);if(v>.6&&v<9&&!SD.st.some(s=>/MITROP/.test(s[0])&&s[2].some((a,j)=>j&&Math.abs((p[0]-s[2][j-1][0])*(a[1]-s[2][j-1][1])-(p[1]-s[2][j-1][1])*(a[0]-s[2][j-1][0]))/Math.hypot(a[0]-s[2][j-1][0],a[1]-s[2][j-1][1])<7)))UTR.unshift(p)}}
