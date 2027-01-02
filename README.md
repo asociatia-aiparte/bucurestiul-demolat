@@ -121,6 +121,8 @@ Unele unelte folosesc și Google Chrome. Ce face fiecare scrie în [docs/GHID-DE
 | `date/locuri.geojson` | cele 138 de locuri cu coordonate GPS: centrul și conturul clădirii (WGS84) |
 | `site/atlas/` | vederile desenate ale fiecărei zone, din nord, est, sud și vest (`atlas.cjs`) |
 | `istorii/` | istoria fiecărui loc, cu surse și imagini: fișe JSON, tabele CSV și baza de date SQLite; documentul de citit este [docs/ISTORII.md](docs/ISTORII.md). Pagina le citește din `site/istorii.js`, scris de `unelte/pagina_istorii.py` |
+| `unelte/breviar.cjs` | scrie [Breviarul Citadin](https://aiparte.ro/bucuresti/breviar/): lista clădirilor pe zone și câte o pagină pentru fiecare, în română și engleză. Pozele lor stau în `site/poze/` |
+| `unelte/randeaza.py` | randează orice listă de cadre din `bl/` (`cadre.json`, `poze.json`, `promo.json`), pe Mac, pe Linux sau din Actions, cu „Randează imagini” |
 | `docs/` | inventarul surselor, măsurătorile, deciziile, ghidul pentru developeri |
 | `pachet_extra/` | ce intră în plus în pachetul de instalat pe server |
 | `casa-alimanisteanu/` | prima reconstituire, din care a pornit proiectul |

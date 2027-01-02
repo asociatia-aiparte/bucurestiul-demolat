@@ -6,7 +6,7 @@ name: Publică site-ul
 on:
   push:
     branches: [main]
-    paths: ['nou/**', 'en/**', 'site/**', 'src/**', 'asam.sh', 'pachet_extra/**', '.github/workflows/publica.yml']
+    paths: ['nou/**', 'en/**', 'unelte/breviar.*', 'site/**', 'src/**', 'asam.sh', 'pachet_extra/**', '.github/workflows/publica.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -104,5 +104,5 @@ jobs:
             grep -q 'Bucureștiul demolat' /tmp/index_vechi 2>/dev/null || { echo "::error::În dosarul din FTP_DIR este deja alt site. Nu am urcat nimic. Alege un dosar gol."; exit 1; }
           fi
           # 3. urcarea: nu șterge nimic de pe server; index.html se urcă ultimul, ca pagina să nu ceară fișiere care lipsesc
-          conecteaza 1500 "set xfer:use-temp-file true; mirror -R --parallel=3 --ignore-time pub/randari '$DOSAR/randari'; mirror -R --parallel=3 --ignore-time pub/doc '$DOSAR/doc'; mirror -R --parallel=3 --exclude-glob randari/ --exclude-glob doc/ --exclude-glob index.html pub '$DOSAR'; put -O '$DOSAR' pub/index.html"
+          conecteaza 1500 "set xfer:use-temp-file true; mirror -R --parallel=3 --ignore-time pub/randari '$DOSAR/randari'; mirror -R --parallel=3 --ignore-time pub/doc '$DOSAR/doc'; mirror -R --parallel=3 --ignore-time pub/poze '$DOSAR/poze'; mirror -R --parallel=3 --exclude-glob randari/ --exclude-glob doc/ --exclude-glob poze/ --exclude-glob breviar/ --exclude-glob index.html pub '$DOSAR'; mirror -R --parallel=3 pub/breviar '$DOSAR/breviar'; put -O '$DOSAR' pub/index.html"
           echo "Site-ul este urcat: $(find pub -type f | wc -l) fișiere."

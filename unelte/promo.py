@@ -44,4 +44,41 @@ def cadre():
         if v:O.append([i+'-v',z,v[0],v[1],v[2],{**b,**(v[3] if len(v)>3 else {}),'W':1080,'H':1920}])
         else:O.append([i+'-v',z,c,t,round(2*math.degrees(math.atan(1.35*math.tan(math.radians(f/2)))),1),{**b,'W':1080,'H':1920}])
     open('bl/promo.json','w').write('['+',\n'.join(json.dumps(x) for x in O)+']\n');print(len(O),'cadre')
+
+def text(src,out):
+    from PIL import Image,ImageDraw,ImageFont,ImageFilter
+    os.makedirs(out,exist_ok=True);F=lambda n,m:ImageFont.truetype(f'unelte/fonturi/{n}.ttf',m);n=0
+    for i,*_,ti,ce,st,v in P:
+        for o,(W,H) in (('o',(1920,1080)),('v',(1080,1920))):
+            f=f'{src}/{i}-{o}.jpg'
+            if not os.path.exists(f):continue
+            im=Image.open(f).convert('RGB')
+            if im.size!=(W,H):im=im.resize((W,H),Image.LANCZOS)
+            vt=o=='v';mx=72 if vt else 84;baza=1690 if vt else H-78
+            # titlul se micșorează până încape; explicația trece pe două rânduri dacă e lungă
+            m=190 if vt else 158
+            while F('titlu',m).getlength(ti)>W-2*mx-(0 if vt else 560):m-=4
+            FT,FC,FS,FA=F('titlu',m),F('text',42 if vt else 38),F('text',32 if vt else 29),F('text',44 if vt else 38);lat=W-2*mx-(0 if vt else 620);R=[];r=''
+            for w in ce.split():
+                if FC.getlength(r+' '+w)>lat and r:R.append(r);r=w
+                else:r=(r+' '+w).strip()
+            R.append(r)
+            if len(R)==2:# rânduri echilibrate
+                q=ce.split();R=min(([' '.join(q[:k]),' '.join(q[k:])] for k in range(1,len(q))),key=lambda a:max(map(FC.getlength,a)))
+            rl=54 if vt else 50;ph=86;adr='aiparte.ro/bucuresti'
+            y_ce=(baza-ph-46-rl*len(R)) if vt else baza-rl*len(R)+6
+            y_ti=y_ce-int(m*.2)-16;y_st=y_ti-int(m*.74)-34-50
+            # umbră de jos în sus, ca textul să se citească pe orice imagine
+            g=Image.new('L',(1,H));s0=y_st-(330 if vt else 300)
+            for y in range(H):
+                k=max(0,min(1,(y-s0)/(y_ti-s0)));g.putpixel((0,y),int(214*(k*k*(3-2*k))))
+            im.paste(Image.new('RGB',(W,H),(9,17,32)),(0,0),g.resize((W,H)));d=ImageDraw.Draw(im)
+            lw=FS.getlength(st);verde=st.startswith(('Mutat',));alb=st.startswith(('Singura','Se vede'));d.rounded_rectangle((mx,y_st,mx+lw+36,y_st+54),5,fill=(28,117,104) if verde else (20,67,143) if alb else (184,58,33));d.text((mx+18,y_st+27),st,font=FS,fill='white',anchor='lm')
+            d.text((mx-m*.02,y_ti),ti,font=FT,fill='white',anchor='ls')
+            for k,q in enumerate(R):d.text((mx,y_ce+k*rl),q,font=FC,fill='white',anchor='la')
+            # adresa, pe o plăcuță ca acelea de la colțul străzii
+            aw=FA.getlength(adr)+76;x=mx if vt else W-mx-aw;y=baza-ph;d.rounded_rectangle((x,y,x+aw,y+ph),12,fill=(23,84,160));d.rounded_rectangle((x+7,y+7,x+aw-7,y+ph-7),7,outline='white',width=3);d.text((x+aw/2,y+ph/2),adr,font=FA,fill='white',anchor='mm')
+            im.save(f"{out}/{i}-{'orizontala' if o=='o' else 'verticala'}.jpg",quality=92,optimize=True);n+=1
+    print(n,'imagini cu text')
 if sys.argv[1]=='cadre':cadre()
+else:text(sys.argv[2],sys.argv[3])

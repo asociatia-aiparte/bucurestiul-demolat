@@ -4,3 +4,5 @@ node imgs.cjs | while read n; do cp site/randari/$n.jpg pub/randari/ || echo LIP
 cp site/atlas/*.jpg pub/randari/
 ls pub/randari | wc -l; du -sh pub
 python3 en/face.py pub
+mkdir -p pub/poze; cp site/poze/*.webp pub/poze/ 2>/dev/null
+node unelte/breviar.cjs pub

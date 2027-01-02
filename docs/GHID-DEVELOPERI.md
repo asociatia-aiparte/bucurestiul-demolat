@@ -46,7 +46,7 @@ Un `K` este un sistem de axe local: x în lungul fațadei, y în sus, z în afar
    ```
    `V` este o listă de `[nume, cameră, țintă, unghi]`; ultimul număr este raza desenată.
 5. **Fișa.** Adaugă locul în `site/locuri.js` și sursele în `site/surse.js`. Scrie ce este dedus.
-6. **Imaginea.** Adaugă cadrul în `bl/cadre.json`, apoi `QS=1.3 bash bl/randeaza.sh "nume" 1400 788 22` și `bash imagini.sh`. Durează câteva minute de imagine.
+6. **Imaginea.** Adaugă cadrul în `bl/cadre.json`, apoi `QS=1.3 bash bl/randeaza.sh "nume" 1400 788 22` și `bash imagini.sh`. Durează câteva minute de imagine. Vederile din Breviarul Citadin le scrie `node unelte/poze.cjs` în `bl/poze.json`; se randează cu `python3 unelte/randeaza.py bl/poze.json iesire` sau din Actions.
 7. **Mersul pe străzi.** Dacă ai mutat clădiri sau străzi: `npm run pasi`. Dacă ai lucrat lângă Dâmbovița: `npm run rau`; rezultatul normal are două rânduri „V”, la poduri.
 8. **Verificarea.** `npm test`, `npm run inventar`, apoi un rând nou în [DECIZII.md](DECIZII.md).
 

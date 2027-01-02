@@ -238,3 +238,7 @@ f4ba9b|Zoom out
 e2a78a|Stop the tour
 f632e0|Transparency of the old city
 f388db|Mode
+
+5897c9|City Breviary
+b606b9|Every building, by area. Each has its own page, with images from several sides, plans and sources.
+1a2a2c|Open the Breviary
